@@ -76,19 +76,19 @@
       "name": "vital-es-target-evaluation-due-diligence",
       "source": "./vital-es-target-evaluation-due-diligence",
       "version": "0.3.1",
-      "description": "Due Diligence (CF-01.02.06), Draft 0.3.1. Owner test listing, not Released. Nine registers plus an integrated report. Optional vont_ and vvfy_. Recommends nothing."
+      "description": "Due Diligence (CF-01.02.06), Draft 0.3.1. Owner test listing, not Released. Connects Ontology Navigator (vont_) and Ontology Curator (vcur_). Optional Verify (vvfy_)."
     },
     {
       "name": "vital-es-financial-modeling-and-valuation",
       "source": "./vital-es-financial-modeling-and-valuation",
       "version": "0.4.0",
-      "description": "Deal Valuation / Financial Modeling & Valuation (CF-01.02.02), Draft 0.4.0. Owner test listing, not Released. Ranges only. Optional vont_ and vvfy_."
+      "description": "Deal Valuation / Financial Modeling & Valuation (CF-01.02.02), Draft 0.4.0. Owner test listing, not Released. Connects Ontology Navigator (vont_) and Ontology Curator (vcur_). Optional Verify (vvfy_)."
     },
     {
       "name": "vital-launch-navigator",
       "source": "./vital-launch-navigator",
       "version": "0.2.0",
-      "description": "Launch Navigator (CF-04.01.09), Draft 0.2.0. Owner test listing, not Released. Offline skills. No connector key on this pack."
+      "description": "Launch Navigator (CF-04.01.09), Draft 0.2.0. Owner test listing, not Released. Connects Ontology Navigator (vont_) and Ontology Curator (vcur_)."
     }
   ]
 }

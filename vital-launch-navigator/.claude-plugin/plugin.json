@@ -10,6 +10,23 @@
     "vital-core-atoms"
   ],
   "generated_by": "hand-authored from docs/claude-project/launch-navigator (design package)",
+  "skills": "./skills",
+  "userConfig": {
+    "navigator_key": {
+      "type": "string",
+      "title": "Ontology Navigator key",
+      "description": "The vont_ key from your VITAL purchase. The host sends it only to mcp.vital.expert. Optional: every skill runs offline without it.",
+      "required": false,
+      "sensitive": true
+    },
+    "curator_key": {
+      "type": "string",
+      "title": "Ontology Curator key",
+      "description": "The vcur_ key from your VITAL purchase. The host sends it only to mcp.vital.expert. Optional: a missing figure stays [GAP] without it.",
+      "required": false,
+      "sensitive": true
+    }
+  },
   "displayName": "Launch Navigator",
   "icon": "./icon.png"
 }
