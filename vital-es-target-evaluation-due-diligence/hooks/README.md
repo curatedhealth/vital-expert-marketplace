@@ -4,12 +4,12 @@ Two layers with different jobs. Keep them separate.
 
 | File | Host | Job |
 |---|---|---|
-| `hooks.json` | Agent Skills hosts | Phrase routing: a phrase opens a skill; a refusal phrase stops the request |
-| `claude-code-hooks.json` | Claude Code (optional) | Lifecycle: on Stop, run `scripts/preflight_refuse_scan.py --hook`, which reads `transcript_path` from the hook JSON and scans the assistant text of the last turn |
+| `phrase-routing.json` | Agent Skills hosts | Phrase routing: a phrase opens a skill; a refusal phrase stops the request |
+| `hooks.json` | Claude Code | Lifecycle: on Stop, run `scripts/preflight_refuse_scan.py --hook`, which reads `transcript_path` from the hook JSON and scans the assistant text of the last turn |
 
 Rules that must hold every time belong in a hook or a script, not only in instructions. A hook does not replace the named reviewer.
 
-## Routing table (`hooks.json`)
+## Routing table (`phrase-routing.json`)
 
 | Hook id | Route |
 |---|---|

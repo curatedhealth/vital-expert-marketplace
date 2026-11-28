@@ -3,7 +3,7 @@
 ## Standing pattern
 
 1. One intake message, then `templates/workstream-intake.md` (five-question buyer frame), then the named workstream registers, then the integrated report.
-2. Start `templates/red-flag-register.md` and `templates/hitl-raci.md`; phrase routing is in `hooks/hooks.json`.
+2. Start `templates/red-flag-register.md` and `templates/hitl-raci.md`; phrase routing is in `hooks/phrase-routing.json`.
 3. The assembler (`tools/assemble_report.py`) assembles signed skill outputs only and recommends nothing.
 4. The deal lead confirms each proposed status (R-STATUS) and chooses among the options; human only.
 5. Gaps stay gaps; a not-applicable answer is stated as such (practitioner pattern from the IBA legal due diligence guidelines; PRACTITIONER, not a standard).

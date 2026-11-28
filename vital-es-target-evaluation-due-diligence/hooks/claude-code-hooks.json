@@ -1,5 +1,5 @@
 {
-  "_comment": "Optional Claude Code lifecycle hook. On Stop, the host passes hook JSON on stdin; the script opens its transcript_path and scans the assistant text of the last turn for recommendation, decision, opinion and filled-[CHECK] language. Exit 2 shows the findings to the model so it rewrites; when stop_hook_active is true it reports and exits 0. Copy this file to hooks.json only when installing as a Claude Code plugin; phrase routing stays in hooks/hooks.json.",
+  "_comment": "Optional Claude Code lifecycle hook. On Stop, the host passes hook JSON on stdin; the script opens its transcript_path and scans the assistant text of the last turn for recommendation, decision, opinion and filled-[CHECK] language. Exit 2 shows the findings to the model so it rewrites; when stop_hook_active is true it reports and exits 0. Copy this file to hooks.json only when installing as a Claude Code plugin; phrase routing stays in hooks/phrase-routing.json.",
   "hooks": {
     "Stop": [
       {

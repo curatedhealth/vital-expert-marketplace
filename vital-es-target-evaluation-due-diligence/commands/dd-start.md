@@ -11,7 +11,7 @@ Read the capability map first, then route.
 | What the user wants | Next |
 |---|---|
 | A new engagement | `/dd-intake` (fills `templates/workstream-intake.md`) |
-| One workstream | The matching skill F, A, B, C, D, E, G, R or H (the map's "Use when" column; phrase routing in `hooks/hooks.json`) |
+| One workstream | The matching skill F, A, B, C, D, E, G, R or H (the map's "Use when" column; phrase routing in `hooks/phrase-routing.json`) |
 | The integrated report | `/dd-integrated-report` |
 | A check of a draft before it is shared | `/dd-preflight-refuse` |
 | What the plugin may claim about its own tests | README, sections Status and Known-answer status |
