@@ -1,0 +1,223 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Runway calculator input (analyze-financial-statements-and-tax, scripts/runway.py)",
+ "type": "object",
+ "required": [
+  "mode",
+  "period_end",
+  "burn"
+ ],
+ "properties": {
+  "mode": {
+   "enum": [
+    "company",
+    "asset",
+    "investor"
+   ]
+  },
+  "reporting_framework": {
+   "enum": [
+    "US",
+    "IFRS"
+   ]
+  },
+  "period_end": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "filing_date": {
+   "type": "string"
+  },
+  "issuance_date": {
+   "type": "string"
+  },
+  "cash": {
+   "type": "object",
+   "properties": {
+    "cash_and_equivalents": {
+     "type": "number"
+    },
+    "marketable_securities": {
+     "type": "number"
+    },
+    "restricted": {
+     "type": "number"
+    }
+   }
+  },
+  "burn": {
+   "type": "object",
+   "properties": {
+    "basis": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "basis_source": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "monthly_burn": {
+     "type": [
+      "number",
+      "string",
+      "null"
+     ]
+    },
+    "chosen_by_buyer": {
+     "type": "boolean"
+    },
+    "candidates": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "basis": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "monthly_burn": {
+        "type": [
+         "number",
+         "string",
+         "null"
+        ]
+       },
+       "source": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      }
+     }
+    }
+   }
+  },
+  "scenarios": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "name"
+    ],
+    "properties": {
+     "name": {
+      "type": "string"
+     },
+     "burn_multiplier": {
+      "type": "number"
+     },
+     "multiplier_source": {
+      "type": "string",
+      "description": "E-R13: the input field or cited rule the burn multiplier comes from; required when burn_multiplier is not 1.0, otherwise the scenario is an open item and is not computed"
+     },
+     "include_contingent_outflows": {
+      "type": "boolean"
+     },
+     "include_expected_inflows": {
+      "type": "boolean"
+     }
+    }
+   }
+  },
+  "outflows": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "name",
+     "amount",
+     "status"
+    ],
+    "properties": {
+     "status": {
+      "enum": [
+       "scheduled",
+       "contingent"
+      ]
+     },
+     "amount": {
+      "type": "number"
+     }
+    }
+   }
+  },
+  "inflows": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "name",
+     "amount",
+     "status"
+    ],
+    "properties": {
+     "status": {
+      "enum": [
+       "closed",
+       "expected"
+      ]
+     },
+     "amount": {
+      "type": "number"
+     }
+    }
+   }
+  },
+  "debt": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "name",
+     "amount"
+    ],
+    "properties": {
+     "amount": {
+      "type": "number"
+     },
+     "minimum_liquidity_covenant": {
+      "type": [
+       "number",
+       "null"
+      ]
+     },
+     "covenant_status": {
+      "enum": [
+       "compliant",
+       "breach",
+       "waived",
+       "not supplied"
+      ]
+     }
+    }
+   }
+  },
+  "dilution": {
+   "type": "object",
+   "required": [
+    "shares_outstanding_start"
+   ],
+   "properties": {
+    "overhang": {
+     "type": "object",
+     "required": [
+      "source"
+     ]
+    }
+   }
+  },
+  "tax": {
+   "type": "object"
+  }
+ },
+ "description": "Shape of the runway.py input. The script first checks mode and period_end with its own codes (E_MODE, E_DATE), then this schema (E_SCHEMA). A missing burn basis is a GAP, not a schema error."
+}

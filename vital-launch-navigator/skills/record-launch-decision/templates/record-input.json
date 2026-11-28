@@ -1,0 +1,22 @@
+{"settings": {"set_by": "", "premortem_gates": [], "red_team_gates": []},
+ "record": {
+  "identity": {"decision_id": "", "decision_type": "", "gate_code": "", "version": ""},
+  "frame": {"statement": "", "scope": "", "out_of_scope": "", "why_now": ""},
+  "decision_rights": {"decide": "", "advise": [], "inform": [], "implement": [], "reversibility": ""},
+  "options": [{"name": "", "kind": "chosen"}, {"name": "", "kind": "alternative"}, {"name": "", "kind": "do nothing"}, {"name": "", "kind": "defer"}],
+  "criteria": [{"name": "", "weight": "", "weight_set_by": ""}],
+  "scores": [{"criterion": "", "by": "", "value": 0}],
+  "evidence": [{"text": "", "source": ""}],
+  "choice": "", "rationale": "",
+  "verdict": "", "verdict_by": "",
+  "predicted": {"low": null, "mid": null, "high": null, "metric": "", "date": ""},
+  "confidence_pct": null,
+  "conditions": [{"text": "", "owner": ""}],
+  "assumptions": [{"text": "", "signal": "", "threshold": "", "owner": ""}],
+  "premortem": [{"failure": "", "early_signal": "", "mitigation": "", "owner": "", "raised_by": ""}],
+  "red_team": {"team": "", "view": "", "response_by_decider": ""},
+  "bias_check": {"result": ""},
+  "dissent": [{"person_name": "", "text": ""}],
+  "journal": {"most_confident": "", "most_worried": "", "chose_to_ignore": "", "would_change_mind": ""},
+  "signers": ["", ""]
+ }}

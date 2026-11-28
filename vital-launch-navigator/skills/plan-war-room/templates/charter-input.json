@@ -1,0 +1,30 @@
+{
+  "asset": "[name]",
+  "sponsor": "[name or null]",
+  "decider": "[name or null]",
+  "activation": [
+    {
+      "criterion": "",
+      "rule": "",
+      "evidence": "",
+      "set_by": ""
+    }
+  ],
+  "members": [
+    {
+      "function": "",
+      "person": ""
+    }
+  ],
+  "kpis": [
+    {
+      "kpi": "",
+      "feed_owner": "",
+      "rhythm": ""
+    }
+  ],
+  "exit": {
+    "criteria": [],
+    "closed_by": ""
+  }
+}

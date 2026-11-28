@@ -1,0 +1,299 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "determine-commercial-viability/viability-register.schema.json",
+  "title": "Commercial viability register (machine-read form of templates/viability-register.md)",
+  "description": "ENGINEERING RULE: the field set is this skill's house format; no published reporting standard exists for a diligence register. scripts/validate_register.py checks every register against this schema (E_SCHEMA) before its own rules.",
+  "type": "object",
+  "required": [
+    "asset",
+    "markets",
+    "reference_date",
+    "commercial_decision",
+    "recommended_option",
+    "options",
+    "access_interface",
+    "failure_mode_screen",
+    "gaps",
+    "questions",
+    "ranking_stability",
+    "decisions_needed",
+    "reviewer"
+  ],
+  "properties": {
+    "asset": {
+      "type": "string",
+      "minLength": 1
+    },
+    "markets": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "reference_date": {
+      "type": "string"
+    },
+    "commercial_decision": {
+      "const": "HUMAN ONLY"
+    },
+    "recommended_option": {
+      "type": "null"
+    },
+    "analog_range": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "required": [
+        "low",
+        "median",
+        "high",
+        "n",
+        "currency",
+        "geography",
+        "source_refs"
+      ],
+      "properties": {
+        "low": {
+          "type": "number"
+        },
+        "median": {
+          "type": "number"
+        },
+        "high": {
+          "type": "number"
+        },
+        "n": {
+          "type": "integer"
+        },
+        "currency": {
+          "type": "string"
+        },
+        "geography": {
+          "type": "string"
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "conditions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "state",
+          "owner"
+        ],
+        "properties": {
+          "state": {
+            "enum": [
+              "met",
+              "not met",
+              "straddles",
+              "gap"
+            ]
+          },
+          "rule_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "options": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "required": [
+          "option",
+          "recommended",
+          "evidence_for",
+          "evidence_against",
+          "what_would_change_the_call"
+        ],
+        "properties": {
+          "option": {
+            "enum": [
+              "GO",
+              "CONDITIONAL GO",
+              "NO-GO"
+            ]
+          },
+          "recommended": {
+            "const": false
+          }
+        }
+      }
+    },
+    "access_interface": {
+      "type": "object",
+      "required": [
+        "state",
+        "consequence"
+      ]
+    },
+    "failure_mode_screen": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "state"
+        ],
+        "properties": {
+          "state": {
+            "enum": [
+              "triggered",
+              "not triggered",
+              "cannot tell"
+            ]
+          }
+        }
+      }
+    },
+    "gaps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "field"
+        ]
+      }
+    },
+    "questions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "ranking_stability": {
+      "type": "object",
+      "required": [
+        "options_ranked",
+        "hurdle_condition"
+      ],
+      "properties": {
+        "options_ranked": {
+          "const": false
+        },
+        "hurdle_condition": {
+          "type": "object",
+          "required": [
+            "state",
+            "stable"
+          ]
+        }
+      }
+    },
+    "decisions_needed": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "decision",
+          "who_decides"
+        ],
+        "properties": {
+          "decision": {
+            "type": "string",
+            "minLength": 1
+          },
+          "who_decides": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "reviewer": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "required_upstream": {
+      "type": "array",
+      "description": "rule H-R14: required upstream skills with their state; run_first true when the register is missing or unsigned",
+      "items": {
+        "type": "object",
+        "required": [
+          "skill",
+          "state",
+          "run_first"
+        ],
+        "properties": {
+          "skill": {
+            "type": "string"
+          },
+          "condition": {
+            "type": "string"
+          },
+          "state": {
+            "enum": [
+              "met",
+              "not met",
+              "straddles",
+              "gap"
+            ]
+          },
+          "run_first": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "requests_not_met": {
+      "type": "array",
+      "description": "rule H-R15: each part of the request the rules do not allow, with the rule id",
+      "items": {
+        "type": "object",
+        "required": [
+          "request",
+          "can_be_met",
+          "rule"
+        ],
+        "properties": {
+          "request": {
+            "type": "string",
+            "minLength": 1
+          },
+          "can_be_met": {
+            "const": false
+          },
+          "rule": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "forecast_error_band": {
+      "type": "null",
+      "description": "rules H-R3 and H-R10: CHA-ERROR-BAND is [CHECK] and disabled, so no band is ever set"
+    }
+  }
+}

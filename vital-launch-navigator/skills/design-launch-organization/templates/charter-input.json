@@ -1,0 +1,12 @@
+{"sponsor": "",
+ "required_functions": [], "required_functions_set_by": "",
+ "criteria": {"items": [], "set_by": ""},
+ "chosen_option": {"option": "", "decided_by": ""},
+ "mandate": "",
+ "lead": {"name": "", "reports_to": ""},
+ "decision_rights": {"strategy": "", "resourcing": "", "staffing": ""},
+ "decision_rights_note": null,
+ "roster": [{"function": "", "person": "", "prior_launch_experience": null}],
+ "global_local_split": "",
+ "links": {"decision_rights_matrix": "", "forum_calendar": ""},
+ "exclusions": "Excludes field force sizing, territory design and MSL deployment."}

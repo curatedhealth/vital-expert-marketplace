@@ -1,0 +1,118 @@
+{
+  "description": "Verbatim passages relied on by anchor-forecast-to-reference-class. External quotes are character for character from text extracted locally from raw downloads (whitespace collapsed); LEX quotes are from the LEX note files (class V).",
+  "skill": "anchor-forecast-to-reference-class",
+  "checked_on": "2026-11-08",
+  "passages": [
+    {
+      "id": "VP-E-001",
+      "source_id": "S1",
+      "kind": "external",
+      "section": "Reference class forecasting, the three steps",
+      "page": "arXiv PDF page 7 of 32",
+      "text": "(1) Identification of a relevant reference class of past, similar projects. The class must be broad enough to be statistically meaningful but narrow enough to be truly comparable with the specific project. (2) Establishing a probability distribution for the selected reference class. This requires access to credible, empirical data for a sufficient number of projects within the reference class to make statistically meaningful conclusions. (3) Comparing the specific project with the reference class distribution, in order to establish the most likely outcome for the specific project.",
+      "url": "https://arxiv.org/pdf/1302.3642",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw PDF + pypdf",
+      "cue": "must",
+      "note": "Journal page numbers are not shown in the arXiv copy. Source is about infrastructure projects, not pharma launches."
+    },
+    {
+      "id": "VP-E-002",
+      "source_id": "S1",
+      "kind": "external",
+      "section": "Reference class forecasting, the three steps (following paragraph)",
+      "page": "arXiv PDF page 7 of 32",
+      "text": "Thus reference class forecasting does not try to forecast the specific uncertain events that will affect the particular project, but instead places the project in a statistical distribution of outcomes from the class of reference projects.",
+      "url": "https://arxiv.org/pdf/1302.3642",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw PDF + pypdf",
+      "cue": "none"
+    },
+    {
+      "id": "VP-E-003",
+      "source_id": "S1",
+      "kind": "external",
+      "section": "Reference class forecasting, the outside view",
+      "page": "arXiv PDF page 2 of 32",
+      "text": "Reference class forecasting promises more accuracy in forecasts by taking a so-called \"outside view\" on prospects being forecasted, while conventional forecasting takes an inside view.",
+      "url": "https://arxiv.org/pdf/1302.3642",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw PDF + pypdf",
+      "cue": "none"
+    },
+    {
+      "id": "VP-E-004",
+      "source_id": "S1",
+      "kind": "external",
+      "section": "Reference class forecasting, statistical statement",
+      "page": "arXiv PDF page 7 of 32",
+      "text": "reference class forecasting consists of regressing forecasters' best guess toward the average of the reference class and expanding their estimate of credible interval toward the corresponding interval for the class",
+      "url": "https://arxiv.org/pdf/1302.3642",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw PDF + pypdf",
+      "cue": "none"
+    },
+    {
+      "id": "VP-E-005",
+      "source_id": "S1",
+      "kind": "external",
+      "section": "Notes, note i",
+      "page": "arXiv PDF page 32 of 32",
+      "text": "Inaccuracy is measured in percent as (actual outcome/forecast outcome -1)x100.",
+      "url": "https://arxiv.org/pdf/1302.3642",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw PDF + pypdf",
+      "cue": "none"
+    },
+    {
+      "id": "VP-E-006",
+      "source_id": "S2",
+      "kind": "external",
+      "section": "Section 5.1, Biases are collective",
+      "page": null,
+      "text": "However, even within the studies we examined, clear evidence for the existence of optimism bias, particularly as a precursor to cost underestimation and benefit overestimation, was mixed. While the majority of studies found it a plausible explanation, based on evidence from their research, others either found no evidence or, in fact, determined that the opposite was the case; that is, evidence of pessimism bias.",
+      "url": "https://doi.org/10.1080/09537287.2025.2578708",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw HTML (doi.org landing resolved to publisher full text) + html.parser",
+      "cue": "none",
+      "note": "Cantarelli, Davis, Pinto and Turner, \"Reference class forecasting: promises, problems, and a research agenda moving forward\", Production Planning & Control (2025). The review concerns project cost estimation, not pharma sales."
+    },
+    {
+      "id": "VP-E-007",
+      "source_id": "S2",
+      "kind": "external",
+      "section": "Abstract",
+      "page": null,
+      "text": "questions remain about its validity, applicability and limitations.",
+      "url": "https://doi.org/10.1080/09537287.2025.2578708",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw HTML (doi.org landing resolved to publisher full text) + html.parser",
+      "cue": "none"
+    },
+    {
+      "id": "VP-L-001",
+      "source_id": "LEX Notion page \"P1 Architecture + PRD\" (notes: inputs/notion_p1_p2_notes.md, section PRD acceptance criteria)",
+      "kind": "LEX",
+      "section": "PRD, acceptance criteria",
+      "page": null,
+      "text": "archetype validated vs reference class n≥10",
+      "url": "docs/claude-project/launch-navigator/inputs/notion_p1_p2_notes.md",
+      "access_date": "2026-11-08",
+      "access_method": "LEX note file",
+      "cue": "none",
+      "note": "LEX gives n of at least 10 here and a different n in a legacy page (conflict C-LEX-11). The team sets n."
+    },
+    {
+      "id": "VP-L-002",
+      "source_id": "LEX Notion page \"LEX - Layer 5: Organisational Intelligence\" (notes: inputs/notion_system_layer_notes.md, reference class database fields)",
+      "kind": "LEX",
+      "section": "Reference class forecasting database fields",
+      "page": null,
+      "text": "Reference class forecasting database fields: Launch archetype (A1–A8); Competitive position; Geography tier (Tier 1–4); Year 1 revenue vs forecast (Actual/P50 %); Year 3 revenue vs forecast; Key success/failure factors (top 3); Source (company, TA, year).",
+      "url": "docs/claude-project/launch-navigator/inputs/notion_system_layer_notes.md",
+      "access_date": "2026-11-08",
+      "access_method": "LEX note file",
+      "cue": "none"
+    }
+  ]
+}

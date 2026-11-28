@@ -1,0 +1,7 @@
+Input:    the list prices from task 02 and the deal team's statement of net-to-list ratios (intake items 6 and 10)
+Atom:     extract-requirements-from-source (the deal team's own statement is the source; one row per country: ratio low, mid and high, the name of the person who set it, the date)
+Tool:     none
+Template: none
+Output:   per country: net-to-list ratio range labelled ASSUMPTION with the setter's name and date, and the gross-to-net elements it reflects (US: whether the Medicaid basic rebate is reflected, VP-R-090, VP-R-091); a country without a statement is GAP and its net revenue is not computed
+Check:    no ratio is above 1 or below 0; no default ratio is used (rule FC-NET-DEFAULT-RATIO is [CHECK]); the reason net is not public is written in words with its passages, not only as an id, keeping only the clauses for countries in this run (confidential arrangements in Europe, VP-R-021, VP-R-022, with any of DE, FR, IT, ES, UK; German negotiations confidential by statute, VP-R-040, with DE only; US net is list after discounts and rebates, VP-R-024, with the US only) [R-R5, R-R19]; the US Medicaid flag is carried in full, including "the greater of AMP minus best price or the minimum rebate percentage of AMP, 23.1 percent" [R-R20]; with no US net assumption, no statement is made about what it reflects [R-R19]. Rule: net is an assumption, never a fact
+Human:    the named deal-team member sets the ratios; the deal lead confirms

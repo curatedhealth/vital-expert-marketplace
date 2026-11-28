@@ -1,0 +1,30 @@
+# Intake
+
+Ask for every missing item in one message. Do not start on assumptions. After intake, ask one thing per turn (references/facilitation.md).
+
+| # | Input | If missing |
+|---|---|---|
+| 1 | Buyer mode (bd or investor), unit (asset, or company with the list of pipeline assets; one run per asset, then a roll-up), markets in scope (US, EU or both; another market is a [GAP] [H-R8]), and the `reference_date` (never taken from the run date; [GAP] if not given [H-R18]). | ask in the one message; do not start on an assumption; record a [GAP] if it cannot be supplied |
+| 2 | The signed market register (skill G), the clinical evidence register (A), the mechanism register (F), the development risk and timeline ranges (B), the exclusivity register (C) with the all-patents and composition-only effective dates, and the pathway map (D). Which of them exist and are signed. | ask in the one message; do not start on an assumption; record a [GAP] if it cannot be supplied |
+| 3 | The buyer's thresholds, each in the buyer's own words: the peak-sales hurdle (amount, currency, nominal), the years of exclusivity wanted after the expected launch date, the expected launch date (from B and D, or the buyer's), and the minimum number of supported differentiation claims. | ask in the one message; do not start on an assumption; record a [GAP] if it cannot be supplied |
+| 4 | Analog launches: each with name, indication class, modality, route, line of therapy, peak annual sales and the year it was reached, currency, geography (US, EU or worldwide), the eligible population if known, why it is comparable, and the source with its date. Say which analogs the person supplies and which were sourced. Analogs to exclude, with reasons. | ask in the one message; do not start on an assumption; record a [GAP] if it cannot be supplied |
+| 5 | The asset's addressable population (central) from skill G, if the buyer wants the scaled comparison view. | ask in the one message; do not start on an assumption; record a [GAP] if it cannot be supplied |
+| 6 | The state of the Market Access pack (draft or Released) and the records it holds for this asset: assumed listing date, restrictions, share of eligible patients with access, price corridor, access barriers. If none, say so. | ask in the one message; do not start on an assumption; record a [GAP] if it cannot be supplied |
+| 7 | The limit on the spread of peak years among analogs, if the buyer has one. | ask in the one message; do not start on an assumption; record a [GAP] if it cannot be supplied |
+| 8 | The name of the decision owner, of the reviewer who will sign the register and, if exclusivity is in question, of the IP reviewer (supplied to the script as `buyer.named_deciders`). | ask in the one message; the work can start; each decision in "Decisions needed" shows the role and "[GAP] not named", and the register stays UNSIGNED |
+| 9 | The signed revenue and price register of skill forecast-revenue-and-price-ranges [H-R6]: per country ranges, state, and whether it is signed. If none, say so. | the condition C-RV is not evaluated when no block is supplied; supply the block as `revenue_inputs` (signed, countries) so that a missing or unsigned register shows as a GAP |
+
+Rules: if 1 to 3 are missing, ask. The market register of evaluate-market-opportunity-and-competitive-position (skill G) is a required upstream input: if it is missing or unsigned, say it is the required upstream skill to run first [H-R14]. A value the person marks [CHECK] or [GAP] is recorded as such and never used in a computation [H-R10]. A threshold you were not given is a [GAP] and the condition stays "gap". An analog you cannot source with a date is not used [H-R2]. Amounts stay nominal; a price index or exchange rate is asked for only if the decision owner wants one [H-R17, H-GOV8]. Never estimate a peak-sales figure from memory. In outputs, cite these rules by id, never as "intake row n".
+
+## Engine field names (hard stops)
+
+These names are what the scripts read. Ask for each missing item with its allowed values. A missing or invalid value stops the script with the listed code.
+
+| Field | Code | Allowed values | Example |
+|---|---|---|---|
+| `asset.name` | E_ASSET | non-empty asset name | Compound X |
+| `reference_date` | E_DATE | YYYY-MM-DD from intake; never the run date | 2026-10-01 |
+| 10 | Analog keys (item 4), per entry of `analogs`: `similarity_basis` (text: why it is comparable), `analogs[].source.ref` and `analogs[].source.date` (YYYY-MM-DD, not after `reference_date`), `origin` (`supplied_by_person` or `sourced`), `analogs[].geography` (`US`, `EU` or `worldwide`), `peak_annual_sales` (a number, zero or more), `peak_year` (YYYY, not after the reference year, or left empty), `exclusion_reason` (text, needed when an analog is left out with `included` `false`), and one `analogs[].currency` and one geography across all included analogs. Example: `origin` `sourced`, `analogs[].geography` `US`, `peak_annual_sales` `850000000`. | analog_range.py stops with E_ANALOG, E_GEO or E_BASIS; an analog without a dated source is not used [H-R2] |
+| 11 | Buyer threshold keys (item 3), under `buyer`: `buyer.hurdle_peak_sales`, `buyer.required_exclusivity_years_after_launch` and `buyer.min_supported_differentiation_claims` (numbers, or `[GAP]` / `[CHECK]` when not known) and `buyer.expected_launch_date` (YYYY-MM-DD, or `[GAP]`). Example: `buyer.hurdle_peak_sales` `500000000`, `buyer.expected_launch_date` `2029-01-01`. | option_set.py stops with E_NUMBER or E_DATE on a value that is neither a number or date nor `[GAP]` / `[CHECK]`; a missing threshold is a [GAP] and the condition stays gap |
+| 12 | Upstream register keys (item 2), under `upstream`: `class_flags` (number; mechanism register F), `supported_claims` (number; market register G), `effective_end_all` and `effective_end_composition` (YYYY-MM-DD; exclusivity register C). Example: `supported_claims` `2`, `effective_end_all` `2036-06-30`. | option_set.py stops with E_NUMBER or E_DATE on a value that is neither a number or date nor `[GAP]` / `[CHECK]` |
+

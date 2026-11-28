@@ -1,0 +1,128 @@
+{
+ "_comment": "Rules of skill H. A rule is applied only when its status is VERIFIED (the primary text was opened and the passage is registered in references/verbatim-passages.json); an ENGINEERING RULE states that it rests on no external source and gives the gap; a [CHECK] rule is disabled and never applied. No published standard exists for analog-based peak-sales ranges. Status vocabulary retagged 9 November 2026 (VERIFIED-REOPENED -> VERIFIED).",
+ "rules": [
+  {
+   "id": "MKT-OVERESTIMATE-CONTEXT",
+   "kind": "context",
+   "source": "H1",
+   "passage": "Cha, Rifai and Sarraf, Nat Rev Drug Discov 2013, supplementary Box S1 (supplement read 7 November 2026): \"Of the 260 drugs used in the analysis above, 54 'outliers' - drugs whose consensus forecasts were >160% higher than actual revenues - were excluded from subsequent analyses.\" Context only; sell-side consensus on marketed drugs.",
+   "status": "VERIFIED",
+   "computed": false,
+   "passage_ids": [
+    "VP-H-010"
+   ]
+  },
+  {
+   "id": "CHA-ERROR-BAND",
+   "kind": "band",
+   "source": "H1a",
+   "passage": "The error results of Cha, Rifai and Sarraf 2013 are in the article body, which is behind a paywall and was not read; the supplement gives method and an outlier count only. No forecast-error band is applied to any range. Gap stated: the article body is behind a paywall; Kossmeier 2021 (open access, Austria only) is context, not a replacement band.",
+   "status": "[CHECK]",
+   "disabled_message": "[CHECK] no forecast-error band is applied; the primary results were not read",
+   "passage_ids": []
+  },
+  {
+   "id": "ANALOG-MIN-3",
+   "kind": "engineering",
+   "n": 3,
+   "source": "none",
+   "passage": "ENGINEERING RULE of this skill: fewer than three included analogs gives no range. Gap stated: no published source sets this number; practitioner guidance on analog selection (VP-H-030 to VP-H-032) names criteria and no count. It is a floor against a range drawn from one or two launches.",
+   "status": "ENGINEERING RULE",
+   "engineering": true,
+   "passage_ids": []
+  },
+  {
+   "id": "KOSSMEIER-CONTEXT",
+   "status": "VERIFIED",
+   "source": "H1b",
+   "passage": "Kossmeier et al., Front Pharmacol 2021 (PMC8414520, open access): 102 drugs in Austrian reimbursement applications 2005 to 2014; median overestimation of actual sales by 33%; 55.9% of forecasts more than 100% too high or more than 50% too low; saturated markets median accuracy ratio 2.15 [1.63; 3.50]; accuracy ratio 1.18 in year 1 to 1.34 in year 3. SCOPE: one country; context only, no error band.",
+   "passage_ids": [
+    "VP-H-001",
+    "VP-H-002",
+    "VP-H-003",
+    "VP-H-004",
+    "VP-H-005"
+   ]
+  },
+  {
+   "id": "BRODER-CONTEXT",
+   "kind": "context",
+   "status": "VERIFIED",
+   "source": "H8",
+   "computed": false,
+   "passage": "Broder et al., Curr Med Res Opin 2018 (peer-reviewed; funded by Amgen): accuracy is the ratio of the pre-launch estimate to actual sales (VP-H-061); pre-launch predictions of new drugs' US budget impact were on average about 5.5 times actual sales (VP-H-060); formal, documented quantitative methods were no more accurate than informal sources (VP-H-062). SCOPE: US only; small non-random sample of 8% of new molecular entities (VP-H-063); industry-funded (VP-H-064). Context only, no band. The paper states the direction of the population effect differently in its abstract and its discussion, so no population effect is used.",
+   "passage_ids": [
+    "VP-H-060",
+    "VP-H-061",
+    "VP-H-062",
+    "VP-H-063",
+    "VP-H-064"
+   ]
+  },
+  {
+   "id": "HURDLE-LOO-STABILITY",
+   "kind": "engineering",
+   "source": "none",
+   "status": "ENGINEERING RULE",
+   "engineering": true,
+   "passage": "ENGINEERING RULE of this skill: the hurdle test (C-HU) is rechecked on each leave-one-out range. Gap stated: no published standard for testing an option set's stability.",
+   "passage_ids": []
+  },
+  {
+   "id": "PER-ANALOG-HURDLE",
+   "kind": "engineering",
+   "source": "none",
+   "status": "ENGINEERING RULE",
+   "engineering": true,
+   "passage": "ENGINEERING RULE of this skill: when no leave-one-out range exists (exactly three analogs, ANALOG-MIN-3), each included analog's peak sales is shown at or above, or below, the buyer's hurdle. A comparison of inputs with the buyer's threshold; not a range, a median or a stability test. Gap stated: no published source.",
+   "passage_ids": []
+  },
+  {
+   "id": "SCALED-VIEW-LINEAR",
+   "kind": "engineering",
+   "source": "none",
+   "status": "ENGINEERING RULE",
+   "engineering": true,
+   "passage": "ENGINEERING RULE of this skill: the optional scaled view assumes sales scale linearly with the addressable population. Gap stated: no source on file validates this; comparison only, never the headline.",
+   "passage_ids": []
+  },
+  {
+   "id": "NO-PRODUCT-ADJUSTMENT",
+   "kind": "context",
+   "source": "H1b",
+   "status": "VERIFIED",
+   "computed": false,
+   "passage": "Rule H-R11: no uplift or haircut for a product feature. Registered evidence: forecast accuracy in Austrian reimbursement dossiers was not discernibly influenced by reimbursement status, the degree of therapeutic benefit or the therapeutic area (VP-H-005). Scope: one country, 102 drugs.",
+   "passage_ids": [
+    "VP-H-005"
+   ]
+  },
+  {
+   "id": "RUNWAY-AFTER-LAUNCH",
+   "alias": "H-ENG6",
+   "kind": "engineering",
+   "status": "ENGINEERING RULE",
+   "computed": true,
+   "passage": "When C-EX is tested, each effective end is stated as calendar years, months and days after (or before) the expected launch; decimal years = whole months / 12, two decimals. House convention; no published source. Never computed from a [CHECK] or [GAP] date (H-R10).",
+   "passage_ids": []
+  },
+  {
+   "id": "GAPS-BY-SOURCE",
+   "alias": "H-ENG7",
+   "kind": "engineering",
+   "status": "ENGINEERING RULE",
+   "computed": true,
+   "passage": "Each missing input source is listed with the condition ids it leaves as a gap; the register lists the ids and never states a count of conditions a source blocks.",
+   "passage_ids": []
+  },
+  {
+   "id": "TIME-BASIS-GAP",
+   "alias": "H-R17",
+   "kind": "engineering",
+   "status": "ENGINEERING RULE",
+   "computed": false,
+   "passage": "Amounts stay nominal in the source currency; no price index or exchange rate is registered, so the time basis is a [GAP]; the decision owner chooses an index, rate and rate date as inputs (gate H-GOV8).",
+   "passage_ids": []
+  }
+ ]
+}

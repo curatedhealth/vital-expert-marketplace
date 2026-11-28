@@ -1,0 +1,50 @@
+{
+  "asset": "FICTIONAL AX-9",
+  "buyer_mode": "bd",
+  "unit": "asset",
+  "markets": ["US", "EU"],
+  "families": [],
+  "ownership": [],
+  "disputes": [],
+  "search_scope_for_counsel": {
+    "product_features": ["FICTIONAL"],
+    "jurisdictions": ["US", "EU"],
+    "claim_types": ["composition"],
+    "date_cutoff": "2026-01-01",
+    "known_third_party_families": [],
+    "results_from_counsel": []
+  },
+  "failure_mode_screen": [],
+  "gaps": [],
+  "questions_for_counsel": [],
+  "options": [{"option": "seek counsel search", "recommended": false}],
+  "decisions_needed": [{"decision": "which view informs erosion", "deciding_role": "deal lead"}],
+  "ranking_stability": "FICTIONAL",
+  "fto_opinion": "HUMAN ONLY",
+  "status": "SIGNED",
+  "reviewer": {"name": "IP Example", "date": "2026-06-02"},
+  "pointers": [],
+  "scope_statement": "This register is a patent and exclusivity landscape, not a freedom-to-operate report",
+  "effective_dates": [
+    {
+      "market": "US",
+      "view": "all_patents",
+      "date": "2036-03-15",
+      "rule_ids": ["C-R10", "VP-C-001"]
+    },
+    {
+      "market": "US",
+      "view": "composition_only",
+      "date": "2034-08-01",
+      "rule_ids": ["C-R5", "C-R10"]
+    },
+    {
+      "market": "EU",
+      "view": "all_patents",
+      "date": null,
+      "rule_ids": ["C-R10"],
+      "gap_ref": "FICTIONAL missing SPC date"
+    }
+  ],
+  "next_skill": [{"skill": "forecast-revenue-and-price-ranges", "needs_from_this_register": "effective exclusivity end"}]
+}

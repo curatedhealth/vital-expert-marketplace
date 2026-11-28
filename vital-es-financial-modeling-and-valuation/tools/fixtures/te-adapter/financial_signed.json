@@ -1,0 +1,24 @@
+{
+  "company": "FICTIONAL AX-9 Co",
+  "mode": "asset",
+  "buyer_mode": "bd",
+  "markets": ["US"],
+  "going_concern": {"filed_language_present": false},
+  "runway_scenarios": [{"name": "base", "runway_months": 18, "burn_multiplier": 1.0, "multiplier_source": "FICTIONAL team"}],
+  "licensor_obligations": [{"type": "royalty", "trigger": "net sales", "passes_to_buyer": true, "source": "FICTIONAL agreement"}],
+  "contingent_commitments": [{"description": "FICTIONAL milestone", "source": "FICTIONAL note"}],
+  "claims_crosscheck": [],
+  "failure_mode_screen": [],
+  "gaps": [],
+  "options": [{"option": "extend runway", "recommended": false}],
+  "ranking_stability": "FICTIONAL",
+  "questions": [],
+  "human_only": {
+    "quality_of_earnings": "HUMAN ONLY",
+    "net_debt_definition": "HUMAN ONLY",
+    "accounting_opinion": "HUMAN ONLY",
+    "tax_opinion": "HUMAN ONLY"
+  },
+  "status": "SIGNED",
+  "reviewer": {"name": "F. Example", "date": "2026-06-02"}
+}

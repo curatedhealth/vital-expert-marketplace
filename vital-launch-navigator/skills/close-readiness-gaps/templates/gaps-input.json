@@ -1,0 +1,22 @@
+{
+ "bars": {},
+ "bars_set_by": "",
+ "gaps": [
+  {
+   "id": "",
+   "dimension": "",
+   "score": null,
+   "scored_by": "",
+   "outcome_when_closed": "",
+   "options": [],
+   "chosen_option": null,
+   "chosen_by": "",
+   "owner": "",
+   "status": "open",
+   "closure_evidence": [],
+   "critical_path": false,
+   "escalated_to": "",
+   "accepted_by": null
+  }
+ ]
+}

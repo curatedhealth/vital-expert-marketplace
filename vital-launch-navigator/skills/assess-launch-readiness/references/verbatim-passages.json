@@ -1,0 +1,98 @@
+{
+  "description": "Verbatim passages read in the original sources for the method standards and failure modes of assess-launch-readiness. Quotes are exact; line-break joins are noted.",
+  "skill": "assess-launch-readiness",
+  "checked_on": "2026-11-08",
+  "passages": [
+    {
+      "id": "VP-E-001",
+      "source_id": "S5",
+      "kind": "external",
+      "section": "Introduction (first page, free excerpt)",
+      "page": null,
+      "text": "We call it the Mediating Assessments Protocol (MAP), and we’ll describe it here, after discussing the underpinning research.",
+      "url": "https://sloanreview.mit.edu/article/a-structured-approach-to-strategic-decisions/",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw HTML",
+      "cue": "none",
+      "note": "Only the introduction was reachable; the protocol steps themselves were not read in the original. The excerpt names the protocol and nothing more."
+    },
+    {
+      "id": "VP-E-002",
+      "source_id": "S6",
+      "kind": "external",
+      "section": "Factor 4, Continuous readiness assessments",
+      "page": 3,
+      "text": "Importantly, the readiness reviews should not be “tick the box” audits, but rather high-value sessions that ensure overall alignment regarding progress and next steps.",
+      "url": "https://www.lek.com/sites/default/files/insights/pdf-attachments/2177-Successful-Biopharma-Product-Launch-v2.pdf",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw PDF + pypdf",
+      "cue": "should",
+      "note": "Line breaks inside the sentence were joined with a space."
+    },
+    {
+      "id": "VP-E-003",
+      "source_id": "S6",
+      "kind": "external",
+      "section": "Factor 4, Continuous readiness assessments",
+      "page": 3,
+      "text": "To help participating countries prepare for launch and facilitate collaboration with global representatives, the team should conduct regular in-depth readiness reviews around key milestones such as the decision to file, filing and marketing authorization.",
+      "url": "https://www.lek.com/sites/default/files/insights/pdf-attachments/2177-Successful-Biopharma-Product-Launch-v2.pdf",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw PDF + pypdf",
+      "cue": "should",
+      "note": "Line breaks inside the sentence were joined with a space."
+    },
+    {
+      "id": "VP-E-004",
+      "source_id": "S7",
+      "kind": "external",
+      "section": "Archetype \"Go for gold\"",
+      "page": 1,
+      "text": "Companies must avoid the “good data trap” by seeking out possible barriers to prescription and focus on capturing the potential as quickly as possible by creating maximum early exposure to the product, closely monitoring launch uptake, and correcting course if necessary.",
+      "url": "https://www.mckinsey.com/~/media/McKinsey/Industries/Healthcare%20Systems%20and%20Services/Our%20Insights/The%20secret%20of%20successful%20drug%20launches/The_secret_of_successful_drug_launches.pdf",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw PDF + pypdf (Internet Archive copy of the publisher PDF)",
+      "cue": "must",
+      "note": "The passage concerns strongly differentiated launches in high-burden disease areas, not access scoring in general."
+    },
+    {
+      "id": "VP-E-005",
+      "source_id": "S7",
+      "kind": "external",
+      "section": "Introduction",
+      "page": 1,
+      "text": "About two-thirds of new drugs fail to meet prelaunch consensus sales expectations for their first year on the market,",
+      "url": "https://www.mckinsey.com/~/media/McKinsey/Industries/Healthcare%20Systems%20and%20Services/Our%20Insights/The%20secret%20of%20successful%20drug%20launches/The_secret_of_successful_drug_launches.pdf",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw PDF + pypdf (Internet Archive copy of the publisher PDF)",
+      "cue": "none",
+      "note": "Sample: 210 new molecular entities per the PDF footnote (footnote text partly truncated in extraction; not quoted)."
+    },
+    {
+      "id": "VP-E-006",
+      "source_id": "S8",
+      "kind": "external",
+      "section": "Release body, first paragraph",
+      "page": null,
+      "text": "finds that nearly half of all launches over the past eight years have under-performed compared with analyst expectations—and 25 percent failed to reach even 50 percent of external revenue forecasts.",
+      "url": "https://www.bain.com/about/media-center/press-releases/2017/bain-research-finds-nearly-half-of-all-drug-launches-under-perform/",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw HTML",
+      "cue": "none",
+      "note": ""
+    },
+    {
+      "id": "VP-E-007",
+      "source_id": "S9",
+      "kind": "external",
+      "section": "Body, first research paragraph",
+      "page": null,
+      "text": "of the 284 drugs launched (new indications for both small molecule drugs and biologics) in the US between 2012 and 2021, a third missed their expected sales impact.",
+      "url": "https://www.deloitte.com/uk/en/blogs/thoughts-from-the-centre/drug-launches-reflect-overall-company-performance.html",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw HTML",
+      "cue": "none",
+      "note": ""
+    }
+  ]
+}

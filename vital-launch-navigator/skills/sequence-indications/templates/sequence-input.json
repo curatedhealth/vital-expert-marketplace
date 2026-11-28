@@ -1,0 +1,6 @@
+{"asset": "", "portfolio_lead": "",
+ "indications": {"": {"low": null, "base": null, "high": null, "value_set_by": "",
+                      "rule_flags": [{"rule": "", "source": "", "effective_date_cited": ""}]}},
+ "cannibalization": {"combine": "multiplicative or additive (the team chooses)", "set_by": "",
+                     "pairs": [{"earlier": "", "later": "", "coefficient": null}]},
+ "sequences": [{"name": "", "order": [], "doctrine": ""}]}

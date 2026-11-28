@@ -1,0 +1,33 @@
+{
+ "band_set": {
+  "id": "<band set id>",
+  "frozen_by": "<named person>",
+  "horizon": "<text>"
+ },
+ "bands": [
+  {
+   "metric": "<metric>",
+   "period": "<period label>",
+   "low": null,
+   "mid": null,
+   "high": null
+  }
+ ],
+ "actuals": [
+  {
+   "metric": "<metric>",
+   "period": "<period label>",
+   "value": null
+  }
+ ],
+ "open_signals": [
+  "<rule_id>"
+ ],
+ "pv_pointers": [
+  {
+   "metric": "<safety metric>",
+   "note": "handled by pharmacovigilance"
+  }
+ ],
+ "note": "Template only. Every value is entered by the team; the script supplies no default band."
+}

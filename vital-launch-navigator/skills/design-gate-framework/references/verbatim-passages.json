@@ -1,0 +1,109 @@
+{
+  "description": "Verbatim passages the design-gate-framework skill relies on, quoted character for character from the sources named in each row. External rows were read in the original as described in access_method; LEX rows quote the extraction note file and are class V, never external method evidence.",
+  "skill": "design-gate-framework",
+  "checked_on": "2026-11-08",
+  "passages": [
+    {
+      "id": "VP-E-001",
+      "source_id": "Cooper, \"Perspective: The Stage-Gate Idea-to-Launch Process - Update, What's New, and NexGen Systems\", J Prod Innov Manag 25(3):213-232 (2008)",
+      "kind": "external",
+      "section": "Abstract (abstract only; full text not reachable)",
+      "page": null,
+      "text": "Solutions are offered, including better governance methods such as “gates with teeth,” clearly defined gatekeepers, and gatekeeper rules of engagement, as well as ways to deal with bureaucracy, including leaner gates.",
+      "url": "https://experts.mcmaster.ca/display/publication319828",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw HTML (abstract only)",
+      "cue": "none",
+      "note": "Abstract only; the Wiley full text returned HTTP 403. DOI 10.1111/j.1540-5885.2008.00296.x; Crossref record carries the same abstract."
+    },
+    {
+      "id": "VP-E-002",
+      "source_id": "Cooper, \"Perspective: The Stage-Gate Idea-to-Launch Process - Update, What's New, and NexGen Systems\", J Prod Innov Manag 25(3):213-232 (2008)",
+      "kind": "external",
+      "section": "Abstract (abstract only; full text not reachable)",
+      "page": null,
+      "text": "Additionally, Stage‐Gate now incorporates better decision‐making practices including scorecards, success criteria, self‐managed gates, electronic and virtual gates, and integration with portfolio management.",
+      "url": "https://experts.mcmaster.ca/display/publication319828",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw HTML (abstract only)",
+      "cue": "none",
+      "note": "Abstract only; hyphens in the source are U+2010 characters and are kept."
+    },
+    {
+      "id": "VP-E-003",
+      "source_id": "Bain & Company, Rogers and Blenko, \"Who has the D?\" (28 June 2006 web version of HBR January 2006)",
+      "kind": "external",
+      "section": "body, paragraph beginning \"In the end\"",
+      "page": null,
+      "text": "In the end, it comes down to one person who must decide—the single point of accountability who commits the organization to action.",
+      "url": "https://www.bain.com/insights/who-has-the-d/",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw HTML",
+      "cue": "must"
+    },
+    {
+      "id": "VP-L-001",
+      "source_id": "LEX Notion page System Layer — Launch Excellence & Performance · Service Specification (https://app.notion.com/p/330345b0299e814e87bae7b29135565c)",
+      "kind": "LEX",
+      "section": "Failure modes named",
+      "page": null,
+      "text": "Gates become status meetings rather than outcome-verified decision points",
+      "url": "https://app.notion.com/p/330345b0299e814e87bae7b29135565c",
+      "access_date": "2026-11-08",
+      "access_method": "LEX note file",
+      "cue": "none",
+      "note": "Quote taken from the extraction notes (inputs/notion_system_layer_notes.md, PAGE 1, \"Failure modes named\"), which reproduce the Notion text in quotation marks."
+    },
+    {
+      "id": "VP-L-002",
+      "source_id": "LEX Notion page System Layer — Launch Excellence & Performance · Service Specification (https://app.notion.com/p/330345b0299e814e87bae7b29135565c)",
+      "kind": "LEX",
+      "section": "VERIFY + HITL (§10), HITL non-negotiables",
+      "page": null,
+      "text": "No D1–D5 decision without named RL01 authority",
+      "url": "https://app.notion.com/p/330345b0299e814e87bae7b29135565c",
+      "access_date": "2026-11-08",
+      "access_method": "LEX note file",
+      "cue": "none",
+      "note": "From the extraction notes, PAGE 1."
+    },
+    {
+      "id": "VP-L-003",
+      "source_id": "LEX Notion page System Layer — Launch Excellence & Performance · Service Specification (https://app.notion.com/p/330345b0299e814e87bae7b29135565c)",
+      "kind": "LEX",
+      "section": "Service model, 9.1.1 Gate Architecture Design",
+      "page": null,
+      "text": "Map RL01/RL02 decision authority per gate with escalation protocols",
+      "url": "https://app.notion.com/p/330345b0299e814e87bae7b29135565c",
+      "access_date": "2026-11-08",
+      "access_method": "LEX note file",
+      "cue": "none",
+      "note": "From the extraction notes, PAGE 1 (Decision Authority Mapping job)."
+    },
+    {
+      "id": "VP-L-004",
+      "source_id": "LEX Notion page LEX - Outcome-Driven Launch Excellence Framework (LEX Framework v3.3) (https://www.notion.so/325345b0299e80df8f81c6fd2ad1f753)",
+      "kind": "LEX",
+      "section": "Activity vs outcome gate criteria (examples, verbatim)",
+      "page": null,
+      "text": "When gates verify activities rather than outcomes, the organisation's governance system provides false assurance.",
+      "url": "https://www.notion.so/325345b0299e80df8f81c6fd2ad1f753",
+      "access_date": "2026-11-08",
+      "access_method": "LEX note file",
+      "cue": "none",
+      "note": "From the extraction notes, PAGE 7. The note also holds the pair: \"Evidence plan approved\" versus \"ODI on evidence gap reduced below threshold; payer advisory board confirms\" (an LEX example, not a default)."
+    },
+    {
+      "id": "VP-E-004",
+      "source_id": "Bain & Company, Rogers and Blenko, \"Who has the D?\" (28 June 2006 web version of HBR January 2006)",
+      "kind": "external",
+      "section": "body, paragraph 3",
+      "page": null,
+      "text": "Even in companies respected for decisiveness, ambiguity about who is accountable often stalls the decision-making process at one of four common bottlenecks: global versus local, center versus business unit, function versus function or inside versus outside partners.",
+      "url": "https://www.bain.com/insights/who-has-the-d/",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw HTML",
+      "cue": "none"
+    }
+  ]
+}

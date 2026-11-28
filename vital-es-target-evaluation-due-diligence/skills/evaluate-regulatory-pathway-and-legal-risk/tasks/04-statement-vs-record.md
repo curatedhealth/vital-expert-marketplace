@@ -1,0 +1,7 @@
+Input:    seller's public statements (intake item 5); regulator correspondence (item 4)
+Atom:     classify-text-labels (label per statement: matches the record / not in the record / contradicts the record / record not supplied)
+Tool:     none
+Template: none
+Output:   risk rows of category statement_vs_record, each with public_statement_ref and regulatory_record_ref (or GAP)
+Check:    each row carries a comparison label (matches / not_in_record / contradicts / record_not_supplied [D-ENG5]); a "contradicts" or "not_in_record" row quotes the statement and the record word for word with their locations, never a paraphrase [D-R26]; RL-01 is triggered only on a supplied record and is cannot tell, with a gap, when no record is supplied [D-R27]; the complete response letters are read at openFDA (VP-D-053); a statement is compared with the letter, not with a press release (VP-D-050, VP-D-080 to VP-D-082); each row has both references; "record not supplied" is a gap naming what it hides (failure mode RL-01). published counts of such gaps (VP-D-050, VP-D-080 to VP-D-082) are written as context on frequency only, with the sentence that they show nothing about this seller's intent [D-R20]; a deficiency in the evidence named by the letter sets evidence_deficiency true [D-R15]. Rule: do not infer the content of a letter that was not supplied [D-R3]
+Human:    the named regulatory reviewer (counsel for legal rows) reviews the output

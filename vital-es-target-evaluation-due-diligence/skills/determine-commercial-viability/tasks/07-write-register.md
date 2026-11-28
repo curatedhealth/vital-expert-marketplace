@@ -1,0 +1,7 @@
+Input:    all rows, the options and the screen
+Atom:     compose-draft
+Tool:     python3 scripts/validate_register.py register.json (fixture: evals/fixtures/good-register-v2.json); templates/viability-register.md
+Template: templates/viability-register.md
+Output:   the written register with the answer first (the range and the state counts, not a verdict), options to close each gap (effort, risk), ranking stability, the decisions needed and who decides, and what the Market Access pack and the valuation capability own
+Check:    validator exit 0 (schema templates/viability-register.schema.json first; E_CHOSEN, E_RANKED, E_RECOMMEND, E_OPTION_RECOMMENDED, E_STABILITY, E_DECISIONS); status UNSIGNED until a named reviewer signs; commercial_decision HUMAN ONLY; recommended_option null. Rule: no sentence recommends an option or says the asset is or is not viable [H-R7]; every rule, threshold and number carries its id [H-R9]; each part of the request the rules do not allow is answered in turn [H-R15]; new checks E_BLOCKED_FEED, E_ADJUST, E_CONTEXT_SCOPE, E_ENGINEERING_LABEL, E_UPSTREAM, E_REQUESTS, E_GENERAL_CLAIM, E_FILE_CITATION, E_CONDITION_COUNT, E_TIME_BASIS, E_MARKET_TEXT, E_RUN_DATE; ids, never file names [H-R9]; blocked conditions as ids from gaps_by_source [H-ENG7]; C-EX runway after launch [H-ENG6]; time basis [H-R17]
+Human:    the decision owner decides; the named reviewer with commercial experience reviews the output; the skill states no opinion

@@ -1,0 +1,7 @@
+{"decision_name": "", "portfolio_lead": "", "finance_owner": "",
+ "scale": {"min": null, "max": null, "set_by": ""},
+ "sensitivity": {"weight_change_fraction": null, "set_by": ""},
+ "criteria": [{"id": "", "weight": null, "weight_set_by": "", "higher_is_better": true}],
+ "options": [{"id": "",
+              "scores": {"<criterion id>": {"score": null, "scored_by": ""}},
+              "value_range": {"p10": null, "p50": null, "p90": null, "set_by": ""}}]}

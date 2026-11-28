@@ -1,0 +1,59 @@
+{
+  "asset": "FICTIONAL AX-9",
+  "markets": ["US", "DE"],
+  "reference_date": "2026-06-01",
+  "basis": "unrisked and undiscounted corner ranges from the calculator",
+  "adopted_forecast": "HUMAN ONLY",
+  "recommended_forecast": null,
+  "status": "SIGNED",
+  "reviewer": {"name": "R. Example", "date": "2026-06-02"},
+  "probability_of_success": {
+    "low": 0.08,
+    "mid": 0.12,
+    "high": 0.18,
+    "applied": false,
+    "source_ref": "FICTIONAL timeline pointer"
+  },
+  "countries": [
+    {
+      "country": "US",
+      "currency": "USD",
+      "state": "computed",
+      "launch_year": 2029,
+      "exclusivity_end_year": 2036,
+      "peak_net_range": {"low": 80000000, "mid": 120000000, "high": 160000000},
+      "years": {
+        "low": [
+          {"year": 2029, "gross": 100000000, "net": 50000000},
+          {"year": 2030, "gross": 150000000, "net": 75000000}
+        ],
+        "mid": [
+          {"year": 2029, "gross": 140000000, "net": 70000000},
+          {"year": 2030, "gross": 200000000, "net": 100000000}
+        ],
+        "high": [
+          {"year": 2029, "gross": 180000000, "net": 90000000},
+          {"year": 2030, "gross": 260000000, "net": 130000000}
+        ]
+      }
+    },
+    {
+      "country": "DE",
+      "currency": "EUR",
+      "state": "computed",
+      "launch_year": 2030,
+      "peak_net_range": {"low": 20000000, "mid": 30000000, "high": 40000000},
+      "years": {
+        "low": [{"year": 2030, "gross": 40000000, "net": 20000000}],
+        "mid": [{"year": 2030, "gross": 60000000, "net": 30000000}],
+        "high": [{"year": 2030, "gross": 80000000, "net": 40000000}]
+      }
+    }
+  ],
+  "gaps": [],
+  "failure_mode_screen": [],
+  "questions": ["FICTIONAL reviewer question"],
+  "answer_first": ["FICTIONAL"],
+  "decisions_needed": [],
+  "open_items": {}
+}

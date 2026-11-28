@@ -1,0 +1,15 @@
+{
+  "name": "vital-launch-navigator",
+  "version": "0.2.0",
+  "release_state": "Draft",
+  "description": "Plugin for capability CF-04.01.09 Portfolio & Launch Excellence (Commercial & Brand Management). Launch governance companion: strategy, portfolio, readiness, performance, operating model. Draft: 32 of 32 skills built; no back-test, no expert review; method support partial (see each skill's references).",
+  "tier": "Standard",
+  "capability_code": "CF-04.01.09",
+  "domain": "launch_navigator",
+  "depends_on": [
+    "vital-core-atoms"
+  ],
+  "generated_by": "hand-authored from docs/claude-project/launch-navigator (design package)",
+  "displayName": "Launch Navigator",
+  "icon": "./icon.png"
+}

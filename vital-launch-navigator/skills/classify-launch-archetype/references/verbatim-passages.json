@@ -1,0 +1,84 @@
+{
+  "description": "Verbatim passages relied on by classify-launch-archetype. IQVIA quotes are character for character from text extracted locally from the raw PDF; LEX quotes are from the LEX note files (class V). The McKinsey archetype article was not reachable.",
+  "skill": "classify-launch-archetype",
+  "checked_on": "2026-11-08",
+  "passages": [
+    {
+      "id": "VP-E-001",
+      "source_id": "S2",
+      "kind": "external",
+      "section": "Methodology, Excellent Launch analysis (product categories)",
+      "page": "15",
+      "text": "Specialty products, segmented in three categories based on IQVIA’s launch archetypes: » “Highly differentiated” — combines specialty “Science Sells” (high unmet need and high product differentiation) and specialty “Market shaping” (low unmet need and high product differentiation) launches into one category due to low n numbers » “Emphasise the difference” — high unmet need and low product differentiation » “Who benefits” — low unmet need and low product differentiation",
+      "url": "https://www.iqvia.com/-/media/iqvia/pdfs/emea/white-paper/launch-excellence-ix.pdf",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw PDF + pypdf",
+      "cue": "none",
+      "note": "Printed page 15 (PDF page 17). Curly quotes and the bullet marker are as extracted. IQVIA classifies on unmet need and product differentiation; this is not the McKinsey two-axis scheme."
+    },
+    {
+      "id": "VP-E-002",
+      "source_id": "S2",
+      "kind": "external",
+      "section": "Methodology, Definitions (inclusion criterion 1, steep trajectory)",
+      "page": "16",
+      "text": "Excellent products must have jumped up one or more deciles between M6 and M18 or remained consistently within the top 2 deciles.",
+      "url": "https://www.iqvia.com/-/media/iqvia/pdfs/emea/white-paper/launch-excellence-ix.pdf",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw PDF + pypdf",
+      "cue": "must",
+      "note": "Printed page 16 (PDF page 18). Sentence follows the criterion text that ranks launches by cumulative monthly sales within a country and category."
+    },
+    {
+      "id": "VP-E-003",
+      "source_id": "S2",
+      "kind": "external",
+      "section": "Findings, the six-month window",
+      "page": "7",
+      "text": "the first six months of launch is a critical time period that determines the long-term success of more than 80% of launches.",
+      "url": "https://www.iqvia.com/-/media/iqvia/pdfs/emea/white-paper/launch-excellence-ix.pdf",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw PDF + pypdf",
+      "cue": "none",
+      "note": "IQVIA reports this from its own launch cohorts; the definition of success is IQVIA's and is not pooled with other sources."
+    },
+    {
+      "id": "VP-L-001",
+      "source_id": "LEX Notion page \"LEX - Outcome-Driven Launch Excellence Framework (LEX Framework v3.3)\" (notes: inputs/notion_system_layer_notes.md, Part V context profile)",
+      "kind": "LEX",
+      "section": "Part V context profile",
+      "page": null,
+      "text": "8 archetypes A1 Mass Primary Care ... A8 Digital Therapeutic (A2 Specialty Chronic Oral).",
+      "url": "docs/claude-project/launch-navigator/inputs/notion_system_layer_notes.md",
+      "access_date": "2026-11-08",
+      "access_method": "LEX note file",
+      "cue": "none",
+      "note": "The notes elide A3 to A7 [GAP]."
+    },
+    {
+      "id": "VP-L-002",
+      "source_id": "LEX Notion page \"LEX - Outcome-Driven Launch Excellence Framework (LEX Framework v3.3)\" (notes: inputs/notion_system_layer_notes.md, Part V context profile)",
+      "kind": "LEX",
+      "section": "Part V context profile",
+      "page": null,
+      "text": "Competitive positions: First-in-Class, Best-in-Class, Fast Follower, Me-Too, Category Creator, Indication Expander, Bio-similar/Generic (7).",
+      "url": "docs/claude-project/launch-navigator/inputs/notion_system_layer_notes.md",
+      "access_date": "2026-11-08",
+      "access_method": "LEX note file",
+      "cue": "none"
+    },
+    {
+      "id": "VP-L-003",
+      "source_id": "LEX Notion page \"P1 Offering\" (notes: inputs/notion_p1_p2_notes.md, section METHOD trajectory)",
+      "kind": "LEX",
+      "section": "METHOD trajectory hypothesis",
+      "page": null,
+      "text": "Rocket (rapid uptake, sustained growth",
+      "url": "docs/claude-project/launch-navigator/inputs/notion_p1_p2_notes.md",
+      "access_date": "2026-11-08",
+      "access_method": "LEX note file",
+      "cue": "none",
+      "note": "The percentages that follow in the notes are unsourced and are not registered or used."
+    }
+  ]
+}

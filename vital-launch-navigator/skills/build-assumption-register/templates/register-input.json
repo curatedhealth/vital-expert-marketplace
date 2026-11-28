@@ -1,0 +1,28 @@
+{
+  "min_count": null,
+  "decider": "",
+  "assumptions": [
+    {
+      "id": "",
+      "statement": "",
+      "driver": "",
+      "evidence_class": "",
+      "evidence_basis": "",
+      "important": null,
+      "vulnerable": null,
+      "owner": "",
+      "status": "proposed",
+      "signposts": [
+        {
+          "text": "",
+          "threshold": "",
+          "threshold_set_by": "",
+          "feed": "",
+          "rule_ref": ""
+        }
+      ],
+      "shaping_action": "",
+      "hedging_action": ""
+    }
+  ]
+}

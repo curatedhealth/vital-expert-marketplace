@@ -1,0 +1,31 @@
+{
+  "asset": "FICTIONAL AX-9",
+  "markets": ["US", "EU"],
+  "reference_date": "2026-06-01",
+  "commercial_decision": "HUMAN ONLY",
+  "recommended_option": null,
+  "analog_range": {
+    "low": 200,
+    "median": 450,
+    "high": 900,
+    "n": 5,
+    "currency": "USD m",
+    "geography": "US",
+    "source_refs": ["FICTIONAL analog set H-1"]
+  },
+  "conditions": [{"id": "C1", "state": "met", "owner": "market", "rule_ids": ["H-R4"]}],
+  "options": [
+    {"option": "GO", "recommended": false, "evidence_for": ["FICTIONAL"], "evidence_against": [], "what_would_change_the_call": "FICTIONAL"},
+    {"option": "CONDITIONAL GO", "recommended": false, "evidence_for": [], "evidence_against": ["FICTIONAL"], "what_would_change_the_call": "FICTIONAL"},
+    {"option": "NO-GO", "recommended": false, "evidence_for": [], "evidence_against": ["FICTIONAL"], "what_would_change_the_call": "FICTIONAL"}
+  ],
+  "access_interface": {},
+  "failure_mode_screen": [],
+  "gaps": [],
+  "questions": [],
+  "ranking_stability": "FICTIONAL",
+  "decisions_needed": [],
+  "forecast_error_band": null,
+  "status": "SIGNED",
+  "reviewer": {"name": "H. Example", "date": "2026-06-02"}
+}

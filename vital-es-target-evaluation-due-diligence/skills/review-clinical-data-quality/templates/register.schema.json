@@ -1,0 +1,512 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Clinical evidence register (input to scripts/validate_register.py, skill CF-01.02.06.1.2)",
+  "description": "Shape of the machine-read register. scripts/validate_register.py checks the same fields plus the rules in its docstring; a unit test keeps the required row fields aligned with REQUIRED in the script.",
+  "type": "object",
+  "required": [
+    "asset",
+    "buyer_mode",
+    "unit",
+    "markets",
+    "clinical_go_no_go",
+    "rows",
+    "failure_mode_screen",
+    "gaps",
+    "reviewer"
+  ],
+  "properties": {
+    "asset": {
+      "type": "string"
+    },
+    "buyer_mode": {
+      "enum": [
+        "bd",
+        "investor"
+      ]
+    },
+    "unit": {
+      "enum": [
+        "asset",
+        "company"
+      ]
+    },
+    "markets": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "enum": [
+          "US",
+          "EU"
+        ]
+      }
+    },
+    "clinical_go_no_go": {
+      "const": "HUMAN ONLY"
+    },
+    "rows": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/row"
+      }
+    },
+    "failure_mode_screen": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "mode_id",
+          "state"
+        ],
+        "properties": {
+          "mode_id": {
+            "enum": [
+              "FM-01",
+              "FM-02",
+              "FM-03",
+              "FM-04",
+              "FM-05",
+              "FM-06",
+              "FM-07",
+              "FM-08",
+              "FM-09"
+            ]
+          },
+          "state": {
+            "enum": [
+              "triggered",
+              "not triggered",
+              "cannot tell"
+            ]
+          },
+          "register_ref": {
+            "type": "string"
+          },
+          "report_ref": {
+            "type": "string",
+            "pattern": "^CF-01\\.02\\.06\\.1\\.2:\\S+$"
+          },
+          "dismissal_reason": {
+            "type": "string"
+          },
+          "why": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "gaps": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/gap"
+      }
+    },
+    "options": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "gap",
+          "option",
+          "effort",
+          "risk",
+          "recommended"
+        ],
+        "properties": {
+          "recommended": {
+            "const": false
+          }
+        }
+      }
+    },
+    "decisions_needed": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "decision",
+          "deciding_role"
+        ]
+      }
+    },
+    "reviewer": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "required": [
+            "name",
+            "date"
+          ]
+        }
+      ]
+    },
+    "as_of": {
+      "description": "reference or as-of date from the inputs (YYYY-MM-DD) or GAP; never the run date (A-ENG8)",
+      "type": "string"
+    },
+    "as_of_source": {
+      "description": "the input that gives as_of (A-ENG8)",
+      "type": "string"
+    }
+  },
+  "$defs": {
+    "gap": {
+      "type": "object",
+      "required": [
+        "field",
+        "missing",
+        "why_it_matters"
+      ]
+    },
+    "gap_value": {
+      "const": "GAP"
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "type",
+        "ref"
+      ],
+      "properties": {
+        "type": {
+          "enum": [
+            "regulatory_record",
+            "peer_reviewed",
+            "registry",
+            "company_press",
+            "conference_abstract",
+            "other"
+          ]
+        }
+      }
+    },
+    "rob2_level": {
+      "enum": [
+        "low",
+        "some concerns",
+        "high"
+      ]
+    },
+    "robins_level": {
+      "enum": [
+        "low",
+        "moderate",
+        "serious",
+        "critical",
+        "no information"
+      ]
+    },
+    "row": {
+      "type": "object",
+      "required": [
+        "id",
+        "kind",
+        "source",
+        "design",
+        "phase",
+        "size_n",
+        "control",
+        "primary_endpoint",
+        "estimand",
+        "replication_status",
+        "safety_signals",
+        "regulatory_precedent"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "trial",
+            "analysis",
+            "gap"
+          ]
+        },
+        "source": {
+          "oneOf": [
+            {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/source"
+              }
+            },
+            {
+              "$ref": "#/$defs/source"
+            }
+          ]
+        },
+        "claim_quote": {
+          "type": "string"
+        },
+        "replication_status": {
+          "enum": [
+            "replicated",
+            "not replicated",
+            "single study",
+            "not applicable",
+            "GAP"
+          ]
+        },
+        "multiplicity_controlled": {
+          "enum": [
+            true,
+            false,
+            "GAP",
+            "not applicable"
+          ]
+        },
+        "stopped_early_for_benefit": {
+          "enum": [
+            true,
+            false,
+            "GAP"
+          ]
+        },
+        "sat_prespecified": {
+          "enum": [
+            true,
+            false,
+            "GAP"
+          ]
+        },
+        "effect_isolation": {
+          "enum": [
+            "unambiguous",
+            "not unambiguous",
+            "GAP"
+          ]
+        },
+        "hys_law_screen": {
+          "type": "object",
+          "required": [
+            "aminotransferase_3x_uln_imbalance",
+            "bilirubin_2x_uln_without_alp",
+            "other_cause_excluded"
+          ],
+          "additionalProperties": {
+            "enum": [
+              true,
+              false,
+              "GAP"
+            ]
+          }
+        },
+        "rob2": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/gap_value"
+            },
+            {
+              "type": "object",
+              "required": [
+                "result",
+                "effect_of_interest",
+                "domains",
+                "overall",
+                "basis"
+              ],
+              "properties": {
+                "effect_of_interest": {
+                  "enum": [
+                    "assignment",
+                    "adherence"
+                  ]
+                },
+                "overall": {
+                  "$ref": "#/$defs/rob2_level"
+                },
+                "overall_raised_reason": {
+                  "type": "string"
+                },
+                "domains": {
+                  "type": "object",
+                  "required": [
+                    "randomisation_process",
+                    "deviations_from_intended_interventions",
+                    "missing_outcome_data",
+                    "measurement_of_the_outcome",
+                    "selection_of_the_reported_result"
+                  ],
+                  "additionalProperties": {
+                    "$ref": "#/$defs/rob2_level"
+                  }
+                },
+                "judged_by": {
+                  "enum": [
+                    "reviewer draft",
+                    "agent draft"
+                  ]
+                },
+                "domain_basis": {
+                  "description": "agent draft: quoted fact and locator per domain (A-R17)",
+                  "type": "object",
+                  "additionalProperties": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "rob_tool": {
+          "type": "string"
+        },
+        "rob": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/gap_value"
+            },
+            {
+              "type": "object",
+              "required": [
+                "overall"
+              ],
+              "properties": {
+                "judged_by": {
+                  "enum": [
+                    "reviewer draft",
+                    "agent draft"
+                  ]
+                },
+                "domain_basis": {
+                  "description": "agent draft: quoted fact and locator per domain (A-R17)",
+                  "type": "object",
+                  "additionalProperties": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "regulatory_precedent": {
+          "type": "object",
+          "properties": {
+            "US": {
+              "type": "object",
+              "required": [
+                "surrogate_table_listed"
+              ],
+              "properties": {
+                "endpoint_type": {
+                  "enum": [
+                    "surrogate",
+                    "clinical",
+                    "GAP"
+                  ]
+                },
+                "surrogate_table_listed": {
+                  "enum": [
+                    true,
+                    false,
+                    "GAP"
+                  ]
+                },
+                "note": {
+                  "type": "string"
+                }
+              }
+            },
+            "EU": {
+              "type": "object",
+              "anyOf": [
+                {
+                  "properties": {
+                    "note": {
+                      "const": "[CHECK] no EU surrogate endpoint table located (M12)"
+                    }
+                  },
+                  "required": [
+                    "note"
+                  ]
+                },
+                {
+                  "required": [
+                    "qualification_opinion_ref"
+                  ]
+                },
+                {
+                  "required": [
+                    "assessment_report_ref"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "gaps": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/gap"
+          }
+        },
+        "sat_prespecified_basis": {
+          "type": "string"
+        },
+        "control_source_prespecified": {
+          "enum": [
+            true,
+            false,
+            "GAP"
+          ]
+        },
+        "control_source_prespecified_basis": {
+          "type": "string"
+        },
+        "replication_ref": {
+          "oneOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "primary_met": {
+          "enum": [
+            true,
+            false,
+            "GAP"
+          ]
+        },
+        "rob2_other_results": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "result",
+              "effect_of_interest",
+              "domains",
+              "overall",
+              "basis"
+            ]
+          }
+        },
+        "date_facts": {
+          "description": "dated facts a rule compares (A-ENG8): sap_final, first_patient, control_source_chosen, primary_data_cutoff; the script computes the day counts",
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "required": [
+              "date"
+            ],
+            "properties": {
+              "date": {
+                "type": "string",
+                "pattern": "^(\\d{4}-\\d{2}-\\d{2}|GAP)$"
+              },
+              "locator": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

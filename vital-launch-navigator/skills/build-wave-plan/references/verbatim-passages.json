@@ -1,0 +1,68 @@
+{
+ "description": "Verbatim passages for build-wave-plan. No external method for building launch waves was found; the passages register the closest country-order and asset-level statements and the only LEX wave wording.",
+ "skill": "build-wave-plan",
+ "checked_on": "2026-11-08",
+ "passages": [
+  {
+   "id": "VP-E-001",
+   "source_id": "E-MAK",
+   "kind": "external",
+   "section": "Abstract, Results",
+   "page": null,
+   "text": "Launches should commence in countries that utilise free pricing systems, which subsequently improves price setting in other reference countries downstream.",
+   "url": "https://www.ispor.org/heor-resources/presentations-database/presentation/ispor-europe-2018/a-review-of-the-influence-of-international-reference-pricing-irp-on-launch-sequencing-in-europe",
+   "access_date": "2026-11-08",
+   "access_method": "curl raw HTML (abstract page only)",
+   "cue": "should"
+  },
+  {
+   "id": "VP-E-002",
+   "source_id": "E-JCA",
+   "kind": "external",
+   "section": "Abstract, Conclusions",
+   "page": null,
+   "text": "JCA is unlikely to reorder the US-first global sequence but is expected to compress intra-EU launch waves, while CEE market standing remains constrained.",
+   "url": "https://www.ispor.org/heor-resources/presentations-database/presentation-cti/ispor-europe-2026/poster-session-5-4/will-the-eu-joint-clinical-assessment-reshape-global-launch-sequencing-for-oncology-medicines-and-atmps",
+   "access_date": "2026-11-08",
+   "access_method": "curl raw HTML (abstract page only)",
+   "cue": "none"
+  },
+  {
+   "id": "VP-E-003",
+   "source_id": "E-ZS",
+   "kind": "external",
+   "section": "What pharma leaders must do now",
+   "page": null,
+   "text": "Taking the middle ground (e.g., delaying or limiting ex-U.S. launches to only certain markets) is a losing strategy in many cases.",
+   "url": "https://www.zs.com/content/dam/global/master/pdfs/how-is-rewriting-global-whitepaper.pdf",
+   "access_date": "2026-11-08",
+   "access_method": "curl raw PDF + pypdf",
+   "cue": "none",
+   "note": "Whitespace and line breaks collapsed to single spaces, as the page or PDF renders them; no other change."
+  },
+  {
+   "id": "VP-L-001",
+   "source_id": "LEX Notion page \"LEX - Pillar 2 — Portfolio & Market Prioritisation\"",
+   "kind": "LEX",
+   "section": "Gate table, G3 exit criteria",
+   "page": null,
+   "text": "Resource allocation finalised across Tier 1/2/3 markets; Wave 1 vs Wave 2 launch plan locked",
+   "url": "inputs/notion_p1_p2_notes.md (LEX note file, design package)",
+   "access_date": "2026-11-08",
+   "access_method": "LEX note file",
+   "cue": "none"
+  },
+  {
+   "id": "VP-L-002",
+   "source_id": "LEX Notion page \"LEX - Offering - P2 - Portfolio & Market Prioritisation\"",
+   "kind": "LEX",
+   "section": "Pillar connections",
+   "page": null,
+   "text": "Demand ramp by wave",
+   "url": "inputs/notion_p1_p2_notes.md (LEX note file, design package)",
+   "access_date": "2026-11-08",
+   "access_method": "LEX note file",
+   "cue": "none"
+  }
+ ]
+}

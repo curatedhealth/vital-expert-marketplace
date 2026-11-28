@@ -1,0 +1,605 @@
+{
+ "_comment": "Exclusivity and term rules. A rule is enabled only if status is VERIFIED. The script refuses any rule whose status is not, and prints a [CHECK] message. Passages are the fragments recorded when the source was opened (see references/method-standards.md for how each was read). Every enabled rule carries passage_ids that resolve in references/verbatim-passages.json; US statutes from the govinfo U.S. Code 2024 edition; EU texts from EUR-Lex HTML. scope: asset (protects the product for every use), indication (limited to the disease, condition, conditions of approval or therapeutic indication), patent, or follows the period it extends. Status words follow anatomy v1.2 (VERIFIED replaces VERIFIED-REOPENED, 9 November 2026).",
+ "rules": [
+  {
+   "id": "US-NCE-5Y",
+   "market": "US",
+   "kind": "regulatory",
+   "years": 5,
+   "months": 0,
+   "source": "S1",
+   "passage": "New Chemical Entity Exclusivity (NCE) – 5 years; Exclusivity attaches upon approval of a drug product if the statutory requirements are met.",
+   "status": "VERIFIED",
+   "passage_ids": [
+    "VP-C-001"
+   ],
+   "scope": "asset"
+  },
+  {
+   "id": "US-NCI-3Y",
+   "market": "US",
+   "kind": "regulatory",
+   "years": 3,
+   "months": 0,
+   "source": "S1,S35",
+   "passage": "New Clinical Investigation Exclusivity – 3 years",
+   "status": "VERIFIED",
+   "passage_ids": [
+    "VP-C-001",
+    "VP-C-211",
+    "VP-C-212"
+   ],
+   "scope": "indication",
+   "scope_basis": "355(j)(5)(F)(iii),(iv): 'for the conditions of approval' / 'for a change approved in the supplement' (VP-C-211, VP-C-212)"
+  },
+  {
+   "id": "US-ODE-7Y",
+   "market": "US",
+   "kind": "regulatory",
+   "years": 7,
+   "months": 0,
+   "source": "S1,S6,S35",
+   "passage": "Orphan Drug Exclusivity (ODE) – 7 years; 21 U.S.C. 360cc(a): until the expiration of seven years from the date of the approval of the approved application or the issuance of the license.",
+   "status": "VERIFIED",
+   "passage_ids": [
+    "VP-C-001",
+    "VP-C-050",
+    "VP-C-210"
+   ],
+   "scope": "indication",
+   "scope_basis": "360cc(a): 'for the same drug for the same disease or condition' (VP-C-210)"
+  },
+  {
+   "id": "US-BIO-12Y",
+   "market": "US",
+   "kind": "regulatory",
+   "years": 12,
+   "months": 0,
+   "source": "S4",
+   "passage": "42 U.S.C. 262(k)(7)(A): Approval of an application under this subsection may not be made effective by the Secretary until the date that is 12 years after the date on which the reference product was first licensed under subsection (a).",
+   "status": "VERIFIED",
+   "passage_ids": [
+    "VP-C-030"
+   ],
+   "scope": "asset"
+  },
+  {
+   "id": "US-BIO-4Y-FILING",
+   "market": "US",
+   "kind": "filing_bar",
+   "years": 4,
+   "months": 0,
+   "source": "S4",
+   "passage": "42 U.S.C. 262(k)(7)(B): An application under this subsection may not be submitted to the Secretary until the date that is 4 years after the date on which the reference product was first licensed under subsection (a).",
+   "status": "VERIFIED",
+   "passage_ids": [
+    "VP-C-031"
+   ],
+   "scope": "asset"
+  },
+  {
+   "id": "US-PED-6M-EXCL",
+   "market": "US",
+   "kind": "pediatric_add",
+   "years": 0,
+   "months": 6,
+   "source": "S1,S3",
+   "passage": "Pediatric Exclusivity (PED) – 6 months added to existing Patents/Exclusivity; 21 U.S.C. 355a: the 5-year, 3-year and 7-year periods are each deemed to be that period and six months.",
+   "status": "VERIFIED",
+   "passage_ids": [
+    "VP-C-001",
+    "VP-C-020"
+   ],
+   "scope": "follows the period it extends"
+  },
+  {
+   "id": "US-PED-6M-PATENT",
+   "market": "US",
+   "kind": "pediatric_add_patent",
+   "years": 0,
+   "months": 6,
+   "source": "S3",
+   "passage": "21 U.S.C. 355a: shall be extended by a period of six months after the date the patent expires (including any patent extensions). Which patents this attaches to is a legal condition not verified here; the script applies it only to patents the user marks pediatric_extends=true.",
+   "status": "VERIFIED",
+   "passage_ids": [
+    "VP-C-021"
+   ],
+   "scope": "patent"
+  },
+  {
+   "id": "US-BIO-PED",
+   "market": "US",
+   "kind": "pediatric_add",
+   "years": null,
+   "months": 6,
+   "source": "S4",
+   "passage": "42 U.S.C. 262(m)(2) (govinfo, U.S. Code 2024 edition): the periods referred to in subsection (k)(7) \"are deemed to be 4 years and 6 months rather than 4 years and 12 years and 6 months rather than 12 years\" and, for an orphan-designated biological product, the 360cc(a) period \"is deemed to be 7 years and 6 months rather than 7 years\". The pediatric-study conditions (written request, accepted reports) are the user's input us.pediatric_exclusivity_granted.",
+   "status": "VERIFIED",
+   "passage_ids": [
+    "VP-C-033"
+   ],
+   "scope": "follows the period it extends"
+  },
+  {
+   "id": "US-GAIN-5Y",
+   "market": "US",
+   "kind": "regulatory_add",
+   "years": 5,
+   "months": null,
+   "source": "S1,S5",
+   "passage": "21 U.S.C. 355f(a)-(c) (govinfo): for a drug designated a qualified infectious disease product the 4- and 5-year periods, the 3-year periods and the 7-year orphan period \"shall be extended by 5 years\"; the extension is in addition to pediatric exclusivity (355f(b)); subsection (a) does not apply to an application under section 262(a) of title 42 (biologics) (355f(c)).",
+   "status": "VERIFIED",
+   "passage_ids": [
+    "VP-C-001",
+    "VP-C-040",
+    "VP-C-041",
+    "VP-C-042"
+   ],
+   "scope": "follows the period it extends"
+  },
+  {
+   "id": "US-PTE-CAP-5Y",
+   "market": "US",
+   "kind": "pte_cap",
+   "years": 5,
+   "months": 0,
+   "source": "S2",
+   "passage": "35 U.S.C. 156(g)(6)(A): If the patent involved was issued after the date of the enactment of this section, the period of extension determined on the basis of the regulatory review period determined under any such paragraph may not exceed five years.",
+   "status": "VERIFIED",
+   "passage_ids": [
+    "VP-C-017"
+   ]
+  },
+  {
+   "id": "US-PTE-CAP-14Y",
+   "market": "US",
+   "kind": "pte_cap",
+   "years": 14,
+   "months": 0,
+   "source": "S2",
+   "passage": "35 U.S.C. 156(c)(3): if the period remaining in the term of a patent after the date of the approval of the approved product ... when added to the regulatory review period as revised under paragraphs (1) and (2) exceeds fourteen years, the period of extension shall be reduced so that the total of both such periods does not exceed fourteen years.",
+   "status": "VERIFIED",
+   "passage_ids": [
+    "VP-C-013"
+   ]
+  },
+  {
+   "id": "US-PTE-TESTING-HALF",
+   "market": "US",
+   "kind": "pte_formula",
+   "source": "S2",
+   "passage": "35 U.S.C. 156(c)(2): after any reduction required by paragraph (1), the period of extension shall include only one-half of the time remaining in the periods described in paragraphs (1)(B)(i), (2)(B)(i), (3)(B)(i), (4)(B)(i), and (5)(B)(i) of subsection (g).",
+   "status": "VERIFIED",
+   "passage_ids": [
+    "VP-C-012"
+   ]
+  },
+  {
+   "id": "US-PTE-PHASES",
+   "market": "US",
+   "kind": "pte_formula",
+   "source": "S2",
+   "passage": "156(g)(1)(B)(i): the period beginning on the date an exemption under subsection (i) of section 505 ... became effective for the approved product and ending on the date an application was initially submitted ...; (ii): the period beginning on the date the application was initially submitted ... and ending on the date such application was approved.",
+   "status": "VERIFIED",
+   "passage_ids": [
+    "VP-C-016"
+   ]
+  },
+  {
+   "id": "US-PTE-DEADLINE-60D",
+   "market": "US",
+   "kind": "pte_deadline",
+   "days": 60,
+   "source": "S2",
+   "passage": "156(d)(1): such an application may only be submitted within the sixty-day period beginning on the date the product received permission ... for commercial marketing or use.",
+   "status": "VERIFIED",
+   "passage_ids": [
+    "VP-C-015"
+   ]
+  },
+  {
+   "id": "US-PTE-APPROVAL-PHASE-FULL",
+   "market": "US",
+   "kind": "pte_formula",
+   "source": "S2",
+   "passage": "156(c) lead-in: The term of a patent eligible for extension under subsection (a) shall be extended by the time equal to the regulatory review period for the approved product which period occurs after the date the patent is issued, except that—; 156(g)(1)(B): The regulatory review period for a new drug, antibiotic drug, or human biological product is the sum of— (i) and (ii). The halving clause (c)(2) names only the (B)(i) periods, so the (B)(ii) period counts in full: this is a reading of the quoted text, not a quoted sentence.",
+   "status": "VERIFIED",
+   "note": "reading of quoted text; counsel confirms",
+   "passage_ids": [
+    "VP-C-010",
+    "VP-C-016",
+    "VP-C-012"
+   ],
+   "reading": true,
+   "reading_note": "READING (counsel confirms): the statute does not state this step in so many words; the script applies a reading of the quoted text"
+  },
+  {
+   "id": "US-NCE1-4Y",
+   "market": "US",
+   "kind": "regulatory",
+   "years": 4,
+   "months": 0,
+   "source": "S19",
+   "passage": "Primary read 8 Nov 2026 (govinfo USCODE-2024 + uscode.house.gov): 355(j)(5)(F)(ii) — no ANDA referring to the NCE before five years, except after four years if it contains a paragraph IV certification (subclause IV of (2)(A)(vii)); approval follows (B), with possible extension of the 30-month stay so 7.5 years elapse from NDA approval if suit is filed in the year beginning at 48 months (VP-C-189). Status stays [CHECK]: fragment VERIFIED on S19, but automatic NCE-1 date arithmetic is not enabled (7.5y stay interaction unmodeled; C-KA-07 expects disabled/[CHECK]). Do not invent a four-year end date. Gap stated: automatic four-year end-date arithmetic remains disabled until the 7.5-year stay interaction is modeled.",
+   "status": "[CHECK]",
+   "passage_ids": [],
+   "computes": false,
+   "note": "S19 fragment VERIFIED; rule remains disabled for date computation. computes=false.",
+   "disabled_message": "[CHECK] US-NCE1-4Y filing-window arithmetic not applied; see VP-C-189 / S19",
+   "blocked_phrases": [
+    "\\bfourth\\b[^.;]{0,40}\\banniversar",
+    "\\bNCE-1\\b",
+    "\\b(four|4)[- ]years?\\s+(after|from|following)\\s+(the\\s+)?(NDA\\s+|original\\s+)?approval",
+    "\\b(48|forty-eight)\\s+months\\s+(after|from|following)",
+    "\\bfour[- ]year\\s+(paragraph\\s+IV\\s+)?(window|date|anniversary|filing\\s+date)"
+   ],
+   "blocked_note": "While this rule is disabled no output states the four-year date or any window, period or context date derived from it (C-R11; validate_register.py E_CHECK_FED)."
+  },
+  {
+   "id": "EU-DP-8Y",
+   "market": "EU",
+   "kind": "regulatory",
+   "years": 8,
+   "months": 0,
+   "source": "S9,S10",
+   "passage": "Reg 726/2004 Art 14(11), opened in full 7 Nov 2026: \"shall benefit from an eight-year period of data protection and a ten-year period of marketing protection\". Dir 2001/83/EC Art 10(1), opened in full: \"authorised under Article 6 for not less than eight years\". Both periods run from the authorisation date; they are not added.",
+   "status": "VERIFIED",
+   "passage_ids": [
+    "VP-C-070",
+    "VP-C-073"
+   ],
+   "scope": "asset"
+  },
+  {
+   "id": "EU-MP-10Y",
+   "market": "EU",
+   "kind": "regulatory",
+   "years": 10,
+   "months": 0,
+   "source": "S9,S10",
+   "passage": "Dir 2001/83/EC Art 10(1), second subparagraph (opened in full, consolidated 01/01/2025): \"A generic medicinal product authorised pursuant to this provision shall not be placed on the market until ten years have elapsed from the initial authorisation of the reference product.\"",
+   "status": "VERIFIED",
+   "passage_ids": [
+    "VP-C-070",
+    "VP-C-071"
+   ],
+   "scope": "asset"
+  },
+  {
+   "id": "EU-MP-11Y",
+   "market": "EU",
+   "kind": "regulatory",
+   "years": 11,
+   "months": 0,
+   "source": "S10",
+   "passage": "Dir 2001/83/EC Art 10(1), fourth subparagraph (opened in full): \"The ten-year period referred to in the second subparagraph shall be extended to a maximum of eleven years if, during the first eight years of those ten years, the marketing authorisation holder obtains an authorisation for one or more new therapeutic indications which, during the scientific evaluation prior to their authorisation, are held to bring a significant clinical benefit in comparison with existing therapies.\" Same wording in Reg 726/2004 Art 14(11).",
+   "status": "VERIFIED",
+   "passage_ids": [
+    "VP-C-072"
+   ],
+   "scope": "asset"
+  },
+  {
+   "id": "EU-ORPHAN-10Y",
+   "market": "EU",
+   "kind": "orphan",
+   "years": 10,
+   "months": 0,
+   "source": "S11",
+   "passage": "Reg 141/2000 Art 8(1): the Community and the Member States shall not, for a period of 10 years, accept another application or grant a marketing authorisation ... for the same therapeutic indication, in respect of a similar medicinal product.",
+   "status": "VERIFIED",
+   "passage_ids": [
+    "VP-C-080"
+   ],
+   "scope": "indication",
+   "scope_basis": "Art 8(1): 'for the same therapeutic indication, in respect of a similar medicinal product' (VP-C-080)"
+  },
+  {
+   "id": "EU-ORPHAN-12Y",
+   "market": "EU",
+   "kind": "orphan",
+   "years": 12,
+   "months": 0,
+   "source": "S8",
+   "passage": "Reg 1901/2006 Art 37: the ten-year period referred to in Article 8(1) of Regulation (EC) No 141/2000 shall be extended to twelve years.",
+   "status": "VERIFIED",
+   "passage_ids": [
+    "VP-C-065"
+   ],
+   "scope": "indication",
+   "scope_basis": "Art 8(1): 'for the same therapeutic indication, in respect of a similar medicinal product' (VP-C-080)"
+  },
+  {
+   "id": "EU-ORPHAN-6Y",
+   "market": "EU",
+   "kind": "orphan",
+   "years": 6,
+   "months": 0,
+   "source": "S11",
+   "passage": "Reg 141/2000 Art 8(2): This period may however be reduced to six years if, at the end of the fifth year, it is established ... that the criteria laid down in Article 3 are no longer met.",
+   "status": "VERIFIED",
+   "passage_ids": [
+    "VP-C-081"
+   ],
+   "scope": "indication",
+   "scope_basis": "Art 8(1): 'for the same therapeutic indication, in respect of a similar medicinal product' (VP-C-080)"
+  },
+  {
+   "id": "EU-SPC-DURATION",
+   "market": "EU",
+   "kind": "spc",
+   "years": 5,
+   "months": 0,
+   "source": "S7",
+   "passage": "Reg 469/2009 Art 13(1): The certificate shall take effect at the end of the lawful term of the basic patent for a period equal to the period which elapsed between the date on which the application for a basic patent was lodged and the date of the first authorisation to place the product on the market in the Community, reduced by a period of five years. Art 13(2): the duration of the certificate may not exceed five years from the date on which it takes effect.",
+   "status": "VERIFIED",
+   "passage_ids": [
+    "VP-C-061",
+    "VP-C-062"
+   ]
+  },
+  {
+   "id": "EU-SPC-PED-6M",
+   "market": "EU",
+   "kind": "spc_pediatric",
+   "years": 0,
+   "months": 6,
+   "source": "S7,S8",
+   "passage": "Reg 469/2009 Art 13(3): The periods laid down in paragraphs 1 and 2 shall be extended by six months in the case where Article 36 of Regulation (EC) No 1901/2006 applies. Reg 1901/2006 Art 36(3): \"the six-month extension of the period referred to in paragraph 1 shall be granted only if the product is authorised in all Member States.\" Art 36(4): They shall not apply to medicinal products designated as orphan medicinal products pursuant to Regulation (EC) No 141/2000.",
+   "status": "VERIFIED",
+   "passage_ids": [
+    "VP-C-063",
+    "VP-C-064",
+    "VP-C-066",
+    "VP-C-067",
+    "VP-C-068"
+   ]
+  },
+  {
+   "id": "EU-SPC-FILING-6M",
+   "market": "EU",
+   "kind": "spc_deadline",
+   "months": 6,
+   "source": "S7",
+   "passage": "Reg 469/2009 Art 7(1): lodged within six months of the date on which the authorisation ... was granted. Art 7(2): where the authorisation is granted before the basic patent is granted, within six months of the date on which the patent is granted.",
+   "status": "VERIFIED",
+   "passage_ids": [
+    "VP-C-060"
+   ]
+  },
+  {
+   "id": "US-PTE-AFTER-ISSUE",
+   "market": "US",
+   "kind": "pte_formula",
+   "source": "S2",
+   "passage": "156(c): the regulatory review period for the approved product which period occurs after the date the patent is issued. The script starts the testing phase at the later of the IND effective date and the patent issue date (a reading of the quoted text; counsel confirms).",
+   "status": "VERIFIED",
+   "passage_ids": [
+    "VP-C-010"
+   ],
+   "reading": true,
+   "reading_note": "READING (counsel confirms): the statute does not state this step in so many words; the script applies a reading of the quoted text"
+  },
+  {
+   "id": "US-PTE-DILIGENCE",
+   "market": "US",
+   "kind": "pte_formula",
+   "source": "S2",
+   "passage": "156(c)(1): each period of the regulatory review period shall be reduced by any period determined under subsection (d)(2)(B) during which the applicant for the patent extension did not act with due diligence during such period of the regulatory review period. The number of days is not known to the script; it is an input and, if absent, a GAP. When the input says no due-diligence petition was filed (pte.due_diligence_petition = 'none filed'), no period has been determined under (d)(2)(B), which starts with a petition (VP-C-220), so both reductions are zero on the inputs; the output says so and names the input.",
+   "status": "VERIFIED",
+   "passage_ids": [
+    "VP-C-011",
+    "VP-C-220"
+   ]
+  },
+  {
+   "id": "EU-SPC-MFG-WAIVER-NOTE",
+   "market": "EU",
+   "kind": "counsel_flag",
+   "source": "S7c",
+   "passage": "Reg 2019/933 replaced Art 5 of Reg 469/2009: conditional derogation for making for export to third countries and for making/storing no earlier than six months before expiry for post-expiry EU day-1 launch (VP-C-187); does not cover import into the Union merely for repackaging, re-export or storing (VP-C-188). Does not alter Art 13 duration (EU-SPC-DURATION). Applicability HUMAN ONLY (counsel); never an FTO conclusion.",
+   "status": "VERIFIED",
+   "computes": false,
+   "passage_ids": [
+    "VP-C-187",
+    "VP-C-188"
+   ]
+  },
+  {
+   "id": "EU-BOLAR-NOTE",
+   "market": "EU",
+   "kind": "counsel_flag",
+   "source": "S10b",
+   "passage": "Directive 2001/83/EC Art 10(6): conducting necessary studies and trials with a view to Art 10(1)-(4) applications and consequential practical requirements shall not be regarded as contrary to patent rights or SPCs (VP-C-190). Not FTO; how a Member State applies it is a question for counsel (no passage registered, C-R13).",
+   "status": "VERIFIED",
+   "computes": false,
+   "passage_ids": [
+    "VP-C-190"
+   ]
+  },
+  {
+   "id": "EU-SPC-ART3A-MEDEVA-NOTE",
+   "market": "EU",
+   "kind": "counsel_flag",
+   "source": "S30",
+   "passage": "CJEU C-322/10 Medeva: Art 3(a) precludes SPC for active ingredients not specified in the wording of the claims of the basic patent (VP-C-191). Diligence question for counsel; later cases refine functional claiming. Never AI SPC-grant or FTO prediction.",
+   "status": "VERIFIED",
+   "computes": false,
+   "passage_ids": [
+    "VP-C-191"
+   ]
+  },
+  {
+   "id": "US-PTE-ELIGIBILITY",
+   "market": "US",
+   "kind": "pte_condition",
+   "source": "S31",
+   "status": "VERIFIED",
+   "computes": false,
+   "passage": "156(a): a patent term is extended only if (1) the term has not expired before the extension application, (2) it has never been extended, (3) the owner of record or agent applies under (d)(1)-(4), (4) the product was subject to a regulatory review period, (5)(A) the approval is the first permitted commercial marketing or use of the product under the provision of law of that review period.",
+   "passage_ids": [
+    "VP-C-200",
+    "VP-C-201",
+    "VP-C-202"
+   ],
+   "inputs": {
+    "(a)(1)": "pte.application_date before the base expiry (computed)",
+    "(a)(2)": "pte.previously_extended (false needed)",
+    "(a)(3)": "pte.applicant_is_owner_of_record (true needed)",
+    "(a)(4)": "us.approval_date present (computed)",
+    "(a)(5)(A)": "pte.first_permitted_marketing (true needed)"
+   }
+  },
+  {
+   "id": "US-PTA-IN-BASE",
+   "market": "US",
+   "kind": "patent_term",
+   "source": "S31,S32",
+   "status": "VERIFIED",
+   "computes": true,
+   "passage": "156(a): the extension runs from the original expiration date, which shall include any patent term adjustment under 154(b); 154(b)(2)(B): no patent disclaimed beyond a specified date may be adjusted beyond the date in the disclaimer.",
+   "passage_ids": [
+    "VP-C-200",
+    "VP-C-203"
+   ]
+  },
+  {
+   "id": "US-TD-LIMIT",
+   "market": "US",
+   "kind": "patent_term",
+   "source": "S32",
+   "status": "VERIFIED",
+   "computes": true,
+   "passage": "253(b): a patentee may disclaim any terminal part of the term; 154(b)(2)(B): the adjustment cannot run past the disclaimer date. Whether a terminal disclaimer also limits a 156 extension is not stated in these passages: [CHECK] for counsel.",
+   "passage_ids": [
+    "VP-C-203",
+    "VP-C-204"
+   ]
+  },
+  {
+   "id": "US-PIV-30M-STAY",
+   "market": "US",
+   "kind": "challenge",
+   "source": "S33",
+   "status": "VERIFIED",
+   "computes": true,
+   "months": 30,
+   "days_to_sue": 45,
+   "scope": "patent",
+   "passage": "355(j)(5)(B)(iii): after a paragraph IV certification the approval is effective immediately unless an infringement action is brought within 45 days of receipt of the notice; if so, approval is effective on expiry of the thirty-month period from receipt of the notice, or such shorter or longer period as the court may order, 'except that—' (the exceptions that follow are not registered: [CHECK]).",
+   "passage_ids": [
+    "VP-C-205",
+    "VP-C-206"
+   ],
+   "consequence_no_timely_action": "the approval shall be made effective immediately (355(j)(5)(B)(iii), VP-C-205): no action was brought within 45 days of receipt of the notice"
+  },
+  {
+   "id": "US-BPCIA-EXCHANGE",
+   "market": "US",
+   "kind": "challenge",
+   "source": "S34",
+   "status": "VERIFIED",
+   "computes": true,
+   "scope": "asset",
+   "days": {
+    "l2_application_copy_after_acceptance_notice": 20,
+    "l3A_sponsor_patent_list_after_receipt": 60,
+    "l8A_notice_before_first_marketing": 180
+   },
+   "passage": "262(l)(2): within 20 days of FDA's acceptance notice the applicant shall provide a copy of the application; (l)(3)(A): within 60 days of receipt the sponsor shall provide its patent list; (l)(8)(A): the applicant shall give notice not later than 180 days before first commercial marketing.",
+   "passage_ids": [
+    "VP-C-207",
+    "VP-C-208",
+    "VP-C-209"
+   ]
+  },
+  {
+   "id": "US-TERM-20Y",
+   "market": "US",
+   "kind": "patent_term",
+   "years": 20,
+   "source": "S36",
+   "status": "VERIFIED",
+   "computes": true,
+   "scope": "patent",
+   "passage": "154(a)(2): subject to the payment of fees, the term ends 20 years from the US filing date or, if the application specifically refers to earlier applications under 120, 121, 365(c) or 386(c), from the earliest such filing date; 154(a)(3): priority under 119, 365(a), 365(b), 386(a) or 386(b) is not taken into account. Used only when neither the register nor the seller gives an expiry (C-R9); the output labels the date computed, not supplied.",
+   "passage_ids": [
+    "VP-C-213",
+    "VP-C-214"
+   ]
+  },
+  {
+   "id": "US-TERM-URAA",
+   "market": "US",
+   "kind": "patent_term",
+   "years": 17,
+   "months_after_enactment": 6,
+   "enactment_date": "1994-12-08",
+   "source": "S36",
+   "status": "VERIFIED",
+   "computes": true,
+   "scope": "patent",
+   "passage": "154(c)(1): a patent in force on, or resulting from an application filed before, the date 6 months after enactment of the Uruguay Round Agreements Act has the greater of the 20-year term or 17 years from grant, subject to terminal disclaimers; the enactment date is 8 December 1994 (Editorial Notes, VP-C-216).",
+   "passage_ids": [
+    "VP-C-215",
+    "VP-C-216"
+   ]
+  },
+  {
+   "id": "EP-TERM-20Y",
+   "market": "EU",
+   "kind": "patent_term",
+   "years": 20,
+   "source": "S37",
+   "status": "VERIFIED",
+   "computes": true,
+   "scope": "patent",
+   "passage": "EPC Art 63(1): the term of the European patent is 20 years from the date of filing of the application. Used only when no expiry is supplied (C-R9). Whether a PCT international filing date is the date of filing (EPC Art 153) is not registered: [CHECK] for counsel.",
+   "passage_ids": [
+    "VP-C-217"
+   ]
+  },
+  {
+   "id": "US-PTE-ONE-PATENT",
+   "market": "US",
+   "kind": "pte_scope",
+   "source": "S2",
+   "status": "VERIFIED",
+   "computes": false,
+   "scope": "patent",
+   "passage": "156(c)(4): in no event is more than one patent extended for the same regulatory review period for any product. The register shows the named patent's extension and, for every other US patent, the extension it would get if it were the one extended (ALTERNATIVE only) with its 60-day window status; which patent is extended is a decision for patent counsel and the owner (C-R4).",
+   "passage_ids": [
+    "VP-C-014"
+   ]
+  },
+  {
+   "id": "US-PTE-ENACTMENT",
+   "market": "US",
+   "kind": "pte_cap_condition",
+   "enactment_date": "1984-09-24",
+   "source": "S2",
+   "status": "VERIFIED",
+   "computes": true,
+   "scope": "patent",
+   "passage": "156(g)(6)(A) applies 'If the patent involved was issued after the date of the enactment of this section' (VP-C-017); that date is the enactment of Pub. L. 98-417, approved Sept. 24, 1984 (Editorial Notes, VP-C-219). A patent whose issue date is after 1984-09-24 is issued after enactment; the input issued_after_enactment is then not needed. Patents issued before it (156(g)(6)(B), (C)) are not modeled: [GAP].",
+   "passage_ids": [
+    "VP-C-017",
+    "VP-C-219"
+   ]
+  },
+  {
+   "id": "EP-OPP-9M",
+   "market": "EU",
+   "kind": "opposition_window",
+   "months": 9,
+   "source": "S26",
+   "status": "VERIFIED",
+   "computes": true,
+   "scope": "patent",
+   "passage": "EPC Art 99(1): 'Within nine months of the publication of the mention of the grant of the European patent in the European Patent Bulletin, any person may give notice ... of opposition' (VP-C-180). The script dates the end of the nine months from the supplied mention date (CONVENTION: calendar months); grounds are Art 100 (VP-C-181); no outcome is predicted.",
+   "passage_ids": [
+    "VP-C-180"
+   ]
+  }
+ ]
+}

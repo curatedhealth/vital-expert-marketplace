@@ -1,0 +1,17 @@
+{
+  "min_n": null,
+  "metric": "",
+  "value": null,
+  "criteria_set_by": "",
+  "analogs_chosen_by": "",
+  "percentile_levels": [],
+  "analogs": [
+    {
+      "id": "",
+      "forecast": null,
+      "actual": null,
+      "timepoint": "",
+      "source": ""
+    }
+  ]
+}

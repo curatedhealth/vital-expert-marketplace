@@ -1,0 +1,632 @@
+{
+ "$schema": "http://json-schema.org/draft-07/schema#",
+ "title": "Revenue and price register (skill forecast-revenue-and-price-ranges, CF-01.02.06.2.2)",
+ "description": "Checked by scripts/validate_register.py (E_SCHEMA) before the rule checks. House format (ENGINEERING RULE); scope rules R-R1 to R-R7 (SKILL.md).",
+ "type": "object",
+ "required": [
+  "asset",
+  "markets",
+  "reference_date",
+  "basis",
+  "adopted_forecast",
+  "recommended_forecast",
+  "probability_of_success",
+  "countries",
+  "failure_mode_screen",
+  "gaps",
+  "questions",
+  "reviewer",
+  "answer_first",
+  "decisions_needed",
+  "open_items"
+ ],
+ "properties": {
+  "asset": {
+   "type": "string"
+  },
+  "reference_date": {
+   "type": "string",
+   "description": "YYYY-MM-DD from this request's inputs, or '[GAP] not supplied; run date YYYY-MM-DD used as the as-of date for the price-date check' (R-R23, R-ENG9)"
+  },
+  "markets": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "enum": [
+     "US",
+     "DE",
+     "FR",
+     "IT",
+     "ES",
+     "UK"
+    ]
+   }
+  },
+  "basis": {
+   "type": "string",
+   "description": "must contain the words unrisked and undiscounted"
+  },
+  "adopted_forecast": {
+   "const": "HUMAN ONLY"
+  },
+  "recommended_forecast": {
+   "type": "null"
+  },
+  "horizon_years": {
+   "type": "integer"
+  },
+  "range_construction": {
+   "type": "string"
+  },
+  "answer_first": {
+   "type": "array",
+   "minItems": 1,
+   "maxItems": 3,
+   "items": {
+    "type": "string"
+   }
+  },
+  "what_would_change_the_picture": {
+   "type": "string"
+  },
+  "probability_of_success": {
+   "anyOf": [
+    {
+     "type": "object",
+     "required": [
+      "low",
+      "mid",
+      "high",
+      "applied",
+      "source_ref"
+     ],
+     "properties": {
+      "low": {
+       "type": "number"
+      },
+      "mid": {
+       "type": "number"
+      },
+      "high": {
+       "type": "number"
+      },
+      "applied": {
+       "const": false
+      }
+     }
+    },
+    {
+     "type": "object",
+     "required": [
+      "state",
+      "consequence"
+     ],
+     "properties": {
+      "state": {
+       "const": "GAP"
+      },
+      "consequence": {
+       "type": "string"
+      }
+     }
+    }
+   ]
+  },
+  "countries": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": [
+     "country",
+     "state"
+    ],
+    "properties": {
+     "country": {
+      "enum": [
+       "US",
+       "DE",
+       "FR",
+       "IT",
+       "ES",
+       "UK"
+      ]
+     },
+     "currency": {
+      "enum": [
+       "USD",
+       "EUR",
+       "GBP"
+      ]
+     },
+     "state": {
+      "enum": [
+       "computed",
+       "GAP"
+      ]
+     },
+     "peak_gross_range": {
+      "anyOf": [
+       {
+        "type": "object",
+        "required": [
+         "low",
+         "mid",
+         "high"
+        ],
+        "properties": {
+         "low": {
+          "type": "number"
+         },
+         "mid": {
+          "type": "number"
+         },
+         "high": {
+          "type": "number"
+         }
+        }
+       },
+       {
+        "type": "object",
+        "required": [
+         "state"
+        ],
+        "properties": {
+         "state": {
+          "const": "GAP"
+         }
+        }
+       }
+      ]
+     },
+     "peak_net_range": {
+      "anyOf": [
+       {
+        "type": "object",
+        "required": [
+         "low",
+         "mid",
+         "high"
+        ],
+        "properties": {
+         "low": {
+          "type": "number"
+         },
+         "mid": {
+          "type": "number"
+         },
+         "high": {
+          "type": "number"
+         }
+        }
+       },
+       {
+        "type": "object",
+        "required": [
+         "state"
+        ],
+        "properties": {
+         "state": {
+          "const": "GAP"
+         }
+        }
+       }
+      ]
+     },
+     "cumulative_gross_range": {
+      "anyOf": [
+       {
+        "type": "object",
+        "required": [
+         "low",
+         "mid",
+         "high"
+        ],
+        "properties": {
+         "low": {
+          "type": "number"
+         },
+         "mid": {
+          "type": "number"
+         },
+         "high": {
+          "type": "number"
+         }
+        }
+       },
+       {
+        "type": "object",
+        "required": [
+         "state"
+        ],
+        "properties": {
+         "state": {
+          "const": "GAP"
+         }
+        }
+       }
+      ]
+     },
+     "cumulative_net_range": {
+      "anyOf": [
+       {
+        "type": "object",
+        "required": [
+         "low",
+         "mid",
+         "high"
+        ],
+        "properties": {
+         "low": {
+          "type": "number"
+         },
+         "mid": {
+          "type": "number"
+         },
+         "high": {
+          "type": "number"
+         }
+        }
+       },
+       {
+        "type": "object",
+        "required": [
+         "state"
+        ],
+        "properties": {
+         "state": {
+          "const": "GAP"
+         }
+        }
+       }
+      ]
+     },
+     "net_price_set_by": {
+      "type": "string"
+     },
+     "net_price_label": {
+      "type": "string"
+     },
+     "sensitivity": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "driver",
+        "state"
+       ],
+       "properties": {
+        "state": {
+         "enum": [
+          "computed",
+          "GAP",
+          "not applicable"
+         ]
+        }
+       }
+      }
+     },
+     "market_access_cross_check": {
+      "type": "object",
+      "required": [
+       "shown_side_by_side_not_merged"
+      ],
+      "properties": {
+       "shown_side_by_side_not_merged": {
+        "const": true
+       }
+      }
+     },
+     "cumulative_gross_unadjusted": {
+      "anyOf": [
+       {
+        "type": "object",
+        "required": [
+         "low",
+         "mid",
+         "high"
+        ],
+        "properties": {
+         "low": {
+          "type": "number"
+         },
+         "mid": {
+          "type": "number"
+         },
+         "high": {
+          "type": "number"
+         }
+        }
+       },
+       {
+        "type": "object",
+        "required": [
+         "state"
+        ],
+        "properties": {
+         "state": {
+          "const": "GAP"
+         }
+        }
+       }
+      ],
+      "description": "cumulative revenue without erosion, shown beside the eroded cumulative when erosion is applied (R-R25)"
+     },
+     "cumulative_net_unadjusted": {
+      "anyOf": [
+       {
+        "type": "object",
+        "required": [
+         "low",
+         "mid",
+         "high"
+        ],
+        "properties": {
+         "low": {
+          "type": "number"
+         },
+         "mid": {
+          "type": "number"
+         },
+         "high": {
+          "type": "number"
+         }
+        }
+       },
+       {
+        "type": "object",
+        "required": [
+         "state"
+        ],
+        "properties": {
+         "state": {
+          "const": "GAP"
+         }
+        }
+       }
+      ],
+      "description": "as cumulative_gross_unadjusted, net (R-R25)"
+     },
+     "years": {
+      "type": "object",
+      "description": "year-by-year table per scenario from the calculator (R-R25)",
+      "properties": {
+       "low": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "required": [
+          "year",
+          "gross"
+         ],
+         "properties": {
+          "year": {
+           "type": "integer"
+          },
+          "gross": {
+           "type": "number"
+          },
+          "net": {
+           "type": [
+            "number",
+            "null"
+           ]
+          }
+         }
+        }
+       },
+       "mid": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "required": [
+          "year",
+          "gross"
+         ],
+         "properties": {
+          "year": {
+           "type": "integer"
+          },
+          "gross": {
+           "type": "number"
+          },
+          "net": {
+           "type": [
+            "number",
+            "null"
+           ]
+          }
+         }
+        }
+       },
+       "high": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "required": [
+          "year",
+          "gross"
+         ],
+         "properties": {
+          "year": {
+           "type": "integer"
+          },
+          "gross": {
+           "type": "number"
+          },
+          "net": {
+           "type": [
+            "number",
+            "null"
+           ]
+          }
+         }
+        }
+       }
+      }
+     },
+     "launch_year_basis": {
+      "type": "string",
+      "description": "the basis of the launch years as supplied, for example 'team-stated EU approval year, used as given' (R-R10)"
+     }
+    }
+   }
+  },
+  "comparison_cases": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "label",
+     "source_ref",
+     "date",
+     "shown_side_by_side_not_merged"
+    ],
+    "properties": {
+     "shown_side_by_side_not_merged": {
+      "const": true
+     },
+     "value_as_supplied": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "failure_mode_screen": {
+   "type": "array",
+   "minItems": 6,
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "state"
+    ],
+    "properties": {
+     "state": {
+      "enum": [
+       "triggered",
+       "not triggered",
+       "cannot tell"
+      ]
+     }
+    }
+   }
+  },
+  "gaps": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "field",
+     "missing",
+     "why_it_matters"
+    ]
+   }
+  },
+  "questions": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "string"
+   }
+  },
+  "options_to_close_gaps": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "gap",
+     "option",
+     "effort",
+     "risk",
+     "who_decides",
+     "recommended"
+    ],
+    "properties": {
+     "recommended": {
+      "const": false
+     },
+     "effort": {
+      "type": "string"
+     },
+     "risk": {
+      "type": "string"
+     },
+     "who_decides": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "decisions_needed": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": [
+     "decision",
+     "who_decides"
+    ],
+    "properties": {
+     "decision": {
+      "type": "string"
+     },
+     "who_decides": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "open_items": {
+   "type": "object",
+   "required": [
+    "check",
+    "gap"
+   ]
+  },
+  "reviewer": {
+   "anyOf": [
+    {
+     "type": "null"
+    },
+    {
+     "type": "object",
+     "required": [
+      "name",
+      "date"
+     ],
+     "properties": {
+      "name": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "date": {
+       "type": [
+        "string",
+        "null"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  "flags": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "description": "calculator flags carried as written (R-R20)"
+  },
+  "reference_date_basis": {
+   "enum": [
+    "input",
+    "run date (reference date not supplied)"
+   ]
+  },
+  "as_of_date": {
+   "type": "string"
+  }
+ }
+}

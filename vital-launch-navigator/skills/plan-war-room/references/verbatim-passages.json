@@ -1,0 +1,67 @@
+{
+  "description": "Verbatim-passage register built 8 November 2026. No external passage: the L.E.K. war room case page (S19) returned 404 and McKinsey (S2) was not reached. LEX passages are class V examples, never external method.",
+  "skill": "plan-war-room",
+  "checked_on": "2026-11-08",
+  "passages": [
+    {
+      "id": "VP-L-001",
+      "source_id": "LEX-SYS-SPEC",
+      "kind": "LEX",
+      "section": "HITL non-negotiables",
+      "page": null,
+      "text": "\"War Room convocations require RL01 within 24 hours of Severity 1 signal\"",
+      "url": "https://app.notion.com/p/330345b0299e814e87bae7b29135565c",
+      "access_date": "2026-11-08",
+      "access_method": "LEX note file",
+      "cue": "none"
+    },
+    {
+      "id": "VP-L-002",
+      "source_id": "LEX-SYS-SPEC",
+      "kind": "LEX",
+      "section": "SV-LS-9.2.4 War Room",
+      "page": null,
+      "text": "9.2.4 War Room: War Room Convocation (\"Convene cross-functional team within 24 hours of Severity 1 signal\" → War Room Decision Record); Response Execution Tracking (→ Resolution Confirmation).",
+      "url": "https://app.notion.com/p/330345b0299e814e87bae7b29135565c",
+      "access_date": "2026-11-08",
+      "access_method": "LEX note file",
+      "cue": "none"
+    },
+    {
+      "id": "VP-L-003",
+      "source_id": "LEX-SYS-SPEC",
+      "kind": "LEX",
+      "section": "Must not",
+      "page": null,
+      "text": "\"Allow War Room convocation without Severity 1 evidence — no false alarms\"",
+      "url": "https://app.notion.com/p/330345b0299e814e87bae7b29135565c",
+      "access_date": "2026-11-08",
+      "access_method": "LEX note file",
+      "cue": "none"
+    },
+    {
+      "id": "VP-L-004",
+      "source_id": "LEX-SYS-4A",
+      "kind": "LEX",
+      "section": "Severity response protocols",
+      "page": null,
+      "text": "\"Severity 1 — War Room: Activated within 24 hours. C-Suite + Pillar Leads + VITAL.expert System Layer Lead. Signal assessment → root cause → options → decision. Decision Trace captured.\"",
+      "url": "https://app.notion.com/p/32d345b0299e81aab202c056a792cca7",
+      "access_date": "2026-11-08",
+      "access_method": "LEX note file",
+      "cue": "none"
+    },
+    {
+      "id": "VP-L-005",
+      "source_id": "LEX-PORT",
+      "kind": "LEX",
+      "section": "Job examples",
+      "page": null,
+      "text": "L2 example: \"Weekly war room status pack\" — key tasks \"Status aggregation · dependency conflict detection · risk register update · exec summary\"",
+      "url": "https://app.notion.com/p/32d345b0299e81f8b1ebecfa8d0a1481",
+      "access_date": "2026-11-08",
+      "access_method": "LEX note file",
+      "cue": "none"
+    }
+  ]
+}

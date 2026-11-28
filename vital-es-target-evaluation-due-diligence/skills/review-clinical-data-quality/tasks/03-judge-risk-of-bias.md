@@ -1,0 +1,8 @@
+Input:    rows with design facts, trial reports
+Atom:     compare-against-criteria (randomized: the five RoB 2 domains (Table 1 of Sterne 2019), levels low / some concerns / high; non-randomized comparative: the seven ROBINS-I domains (Sterne 2016), levels low / moderate / serious / critical / no information)
+Tool:     none
+Template: none
+Output:   per randomized trial result, five RoB 2 domain judgements with a quoted basis, the result assessed, the effect of interest (assignment or adherence) and the overall judgement (with overall_raised_reason when raised to high); per non-randomized comparative result, seven ROBINS-I domain judgements, basis and overall
+Who drafts (A-R17): a reviewer's draft in the inputs is recorded as supplied (judged_by "reviewer draft"); otherwise the agent drafts each domain only from a quoted fact with a locator (judged_by "agent draft", with domain_basis giving the quote and locator for every domain; the script rejects a domain level without one); a RoB 2 domain without a quotable fact makes rob2 GAP naming the domains without a basis; a ROBINS-I domain without reported data is "no information" (VP-A-233). Each further primary result of the same trial gets its own RoB 2 in rob2_other_results (A-R12, VP-A-176).
+Check:    scripts/validate_register.py agrees with the overall (RoB 2 Table 3, VP-A-009, VP-A-010; ROBINS-I Table 2, VP-A-234, VP-A-235); the basis is a quote with a locator. Rule: a non-randomized comparative row uses rob_tool ROBINS-I; a single-arm row uses the single-arm questions of task 04; with no report, rob is GAP. Human reviews every judgement
+Human:    the clinical development reviewer judges every domain and the overall; the script only checks consistency

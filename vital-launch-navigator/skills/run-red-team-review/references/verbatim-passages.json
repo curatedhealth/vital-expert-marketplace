@@ -1,0 +1,121 @@
+{
+ "description": "Verbatim passages the skill relies on. External passages were extracted locally from raw bytes fetched with curl; LEX passages are quoted from the team LEX note files (class V).",
+ "skill": "run-red-team-review",
+ "checked_on": "2026-11-08",
+ "passages": [
+  {
+   "id": "VP-E-001",
+   "source_id": "BCG, Team B Unlocks Best-in-Class Pharma Launches (2023)",
+   "kind": "external",
+   "section": "What Is Team B?",
+   "page": null,
+   "text": "Team B is an independent, cross-functional team composed of commonly untapped resources drawn from your existing organization.",
+   "url": "https://www.bcg.com/publications/2023/team-b-unlocks-best-in-class-pharma-launches",
+   "access_date": "2026-11-08",
+   "access_method": "curl raw HTML",
+   "cue": "none"
+  },
+  {
+   "id": "VP-E-002",
+   "source_id": "BCG, Team B Unlocks Best-in-Class Pharma Launches (2023)",
+   "kind": "external",
+   "section": "Power Your Launch Team",
+   "page": null,
+   "text": "Team B members must not be affiliated with the launch team and should, from the outset, look at the market and the plan through a completely independent lens.",
+   "url": "https://www.bcg.com/publications/2023/team-b-unlocks-best-in-class-pharma-launches",
+   "access_date": "2026-11-08",
+   "access_method": "curl raw HTML",
+   "cue": "must"
+  },
+  {
+   "id": "VP-E-003",
+   "source_id": "BCG, Team B Unlocks Best-in-Class Pharma Launches (2023)",
+   "kind": "external",
+   "section": "Power Your Launch Team",
+   "page": null,
+   "text": "Team B works independently of the launch team during the initial phase of market review and insight generation, in order to maintain objectivity and enable the launch team to stay focused on launch execution.",
+   "url": "https://www.bcg.com/publications/2023/team-b-unlocks-best-in-class-pharma-launches",
+   "access_date": "2026-11-08",
+   "access_method": "curl raw HTML",
+   "cue": "none"
+  },
+  {
+   "id": "VP-L-001",
+   "source_id": "LEX Notion page \"LEX - System Layer — Organisational Intelligence\" (legacy) (https://app.notion.com/p/32d345b0299e805eb766c73b31783b1b)",
+   "kind": "LEX",
+   "section": "Launch organisation, micro-battle model (key design principles)",
+   "page": null,
+   "text": "Team B rotates externally — never part of the launch team itself",
+   "url": "https://app.notion.com/p/32d345b0299e805eb766c73b31783b1b",
+   "access_date": "2026-11-08",
+   "access_method": "LEX note file",
+   "cue": "none",
+   "note": "Quoted from the LEX note file under docs/claude-project/launch-navigator/inputs; class V, an example or method detail, never an external method source."
+  },
+  {
+   "id": "VP-L-002",
+   "source_id": "LEX Notion page \"LEX - System Layer — Organisational Intelligence\" (legacy) (https://app.notion.com/p/32d345b0299e805eb766c73b31783b1b)",
+   "kind": "LEX",
+   "section": "Bias Mitigation Protocol, Team B row",
+   "page": null,
+   "text": "3–5 members rotated from non-launch functions + 1 external advisor",
+   "url": "https://app.notion.com/p/32d345b0299e805eb766c73b31783b1b",
+   "access_date": "2026-11-08",
+   "access_method": "LEX note file",
+   "cue": "none",
+   "note": "LEX example of group size and rotation; the team sets its own. Quoted from the LEX note file; class V."
+  },
+  {
+   "id": "VP-L-003",
+   "source_id": "LEX Notion page \"LEX - Offering - System Layer - Launch Excellence & Performance\" (https://app.notion.com/p/330345b0299e81cd8deaf8a73be62535)",
+   "kind": "LEX",
+   "section": "Bias mitigation (section 7)",
+   "page": null,
+   "text": "Team B Red-Team: Independent challenge team reviews gate deliverables before every gate panel",
+   "url": "https://app.notion.com/p/330345b0299e81cd8deaf8a73be62535",
+   "access_date": "2026-11-08",
+   "access_method": "LEX note file",
+   "cue": "none",
+   "note": "Quoted from the LEX note file under docs/claude-project/launch-navigator/inputs; class V, an example or method detail, never an external method source."
+  },
+  {
+   "id": "VP-L-004",
+   "source_id": "LEX Notion page \"LEX - Layer 5: Organisational Intelligence\" (https://app.notion.com/p/325345b0299e80e8bc2adbf1fb67de75)",
+   "kind": "LEX",
+   "section": "Bias mitigation implementation (L5 version)",
+   "page": null,
+   "text": "KEY RULE: Team B is ADVISORY — decision authority stays with Launch CEO / Steering Committee.",
+   "url": "https://app.notion.com/p/325345b0299e80e8bc2adbf1fb67de75",
+   "access_date": "2026-11-08",
+   "access_method": "LEX note file",
+   "cue": "none",
+   "note": "Quoted from the LEX note file under docs/claude-project/launch-navigator/inputs; class V, an example or method detail, never an external method source."
+  },
+  {
+   "id": "VP-L-005",
+   "source_id": "LEX Notion page \"LEX - Offering - P1 - Strategy & Value Ambition\" (https://app.notion.com/p/fdcc338d9d7341a0a03bea0af88b22e6)",
+   "kind": "LEX",
+   "section": "Bias mitigation (section 7), mechanism 1",
+   "page": null,
+   "text": "All challenges must be addressed or explicitly accepted by CEO/CCO before D1 is sealed.",
+   "url": "https://app.notion.com/p/fdcc338d9d7341a0a03bea0af88b22e6",
+   "access_date": "2026-11-08",
+   "access_method": "LEX note file",
+   "cue": "must",
+   "note": "Quoted from the LEX note file under docs/claude-project/launch-navigator/inputs; class V, an example or method detail, never an external method source."
+  },
+  {
+   "id": "VP-L-006",
+   "source_id": "LEX Notion page \"LEX - Glossary of Terms & Acronyms\" (https://app.notion.com/p/f5ed37c2a60b404e9f85cfcc68d0eb32)",
+   "kind": "LEX",
+   "section": "Key Control Tower terms, Team B",
+   "page": null,
+   "text": "Independent challenge team deployed at every gate ... Composition rotates; delivers a Challenge Report at each gate.",
+   "url": "https://app.notion.com/p/f5ed37c2a60b404e9f85cfcc68d0eb32",
+   "access_date": "2026-11-08",
+   "access_method": "LEX note file",
+   "cue": "none",
+   "note": "Quoted from the LEX note file under docs/claude-project/launch-navigator/inputs; class V, an example or method detail, never an external method source."
+  }
+ ]
+}

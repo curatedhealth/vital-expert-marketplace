@@ -1,0 +1,3 @@
+# Example (good, fictional)
+Product "Marlow" (fictional). Rule N7: feed "referral intake", series rule, detector "two of three beyond k on one side" with m=2, n=3, k=2 chosen by Person B; limits center 40, sigma 4 from the team's own baseline period, set by Person B; severity act; response owner Person C; arc arc1; assumption link A3. Back-test: 1 false alarm on the baseline. Row S1: "adverse event reports", route pv, read-only pointer. Event rule E2: "competitor approval", owner Person D, logged by hand. Status: prepared for acceptance by Person A.
+Why good: numbers have named setters and a baseline; safety is a pointer; an event rule is kept as an event; nothing is marked accepted.

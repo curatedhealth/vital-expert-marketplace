@@ -1,0 +1,25 @@
+{
+  "_about": "Effects of US FDA expedited programs on time, from one registered peer-reviewed source. Context only: shown when the team states a designation, never added to the timeline range by the script. The source studies approved innovative drugs only (2010-2020) and defines clinical development time from first-in-human to approval, which is not the BIO phase-duration definition; the two are never added, subtracted or averaged. Every value carries the passage id it was read from; a unit test checks each number against that passage text.",
+  "source": {
+    "id": "B13",
+    "citation": "Brown DG, Wobst HJ, Kapoor A, Kenna LA, Southall NT. Clinical development times for innovative drugs. Nat Rev Drug Discov 2022;21(11):793-794",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9869766/",
+    "population": "440 innovative drugs approved by FDA 2010-2020; 405 analysed (VP-B-121)",
+    "method": "multiple linear regressions of clinical development time and, separately, review time (VP-B-122)",
+    "definition": "clinical development time = days from initiation of first-in-human studies to marketing authorization (VP-B-120)",
+    "limits": [
+      "approved drugs only: says nothing about the chance of approval",
+      "association from a regression, not a measured effect of granting a designation to one asset",
+      "different definition from the BIO phase durations; never combined with them",
+      "authors from a biotechnology company, NIH and FDA; two are company employees (journal disclosure)"
+    ],
+    "status": "VERIFIED"
+  },
+  "effects": {
+    "accelerated_approval": {"measure": "clinical development time", "effect_days": -1100, "ci95_days": [-1637, -563], "passage_ids": ["VP-B-123"]},
+    "breakthrough_therapy": {"measure": "clinical development time", "effect_days": -479, "ci95_days": [-953, -5], "passage_ids": ["VP-B-124"], "note": "the source states less certainty in the magnitude than for other programs"},
+    "orphan": {"measure": "clinical development time", "effect_days": 552, "ci95_days": [148, 957], "passage_ids": ["VP-B-125"]},
+    "priority_review": {"measure": "review time (submission to approval)", "effect_days": -103, "ci95_days": [-187, -19], "passage_ids": ["VP-B-126"], "note": "not significantly correlated with overall clinical development time (VP-B-126)"},
+    "fast_track": {"measure": "clinical development time", "effect_days": "not significant", "ci95_days": null, "passage_ids": ["VP-B-127"], "note": "the source found no significant correlation; no number is given"}
+  }
+}

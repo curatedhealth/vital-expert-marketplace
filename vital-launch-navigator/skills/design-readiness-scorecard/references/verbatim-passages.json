@@ -1,0 +1,46 @@
+{
+  "description": "Verbatim passages read in the original sources for the method standards of design-readiness-scorecard. Vendor material is a menu only.",
+  "skill": "design-readiness-scorecard",
+  "checked_on": "2026-11-08",
+  "passages": [
+    {
+      "id": "VP-E-001",
+      "source_id": "S4",
+      "kind": "external",
+      "section": "Closing section (page 3 of the PDF)",
+      "page": 3,
+      "text": "Each launch has its own set of success factors, and we believe companies should ensure they are exceptional at a handful of them—at a minimum—rather than merely good at everything.",
+      "url": "https://www.mckinsey.com/~/media/McKinsey/Industries/Healthcare%20Systems%20and%20Services/Our%20Insights/The%20secret%20of%20successful%20drug%20launches/The_secret_of_successful_drug_launches.pdf",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw PDF + pypdf (Internet Archive copy of the publisher PDF; the publisher URL timed out on three attempts)",
+      "cue": "should",
+      "note": "Read from https://web.archive.org/web/2020/ copy of the same PDF. Line breaks joined with a space."
+    },
+    {
+      "id": "VP-E-002",
+      "source_id": "S5",
+      "kind": "external",
+      "section": "Results heatmap legend, Dimension Maturity Rating",
+      "page": 2,
+      "text": "Dimension Maturity Rating: Behind: Doesn’t exist or significant gaps. Building: Some foundations in place, inconsistent application or quality . Benchmark: Strong standards established. Only minor areas for improvement. Best-in-Class: Sets the standard (role model); Differentiating embedded capability .",
+      "url": "https://lumanity.com/wp-content/uploads/2026/05/Lumanity.2026-05-Launch-Excellence-Health-Check-Factsheet.pdf",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw PDF + pypdf",
+      "cue": "none",
+      "note": "Vendor marketing factsheet; shown as a menu only. The stray spaces before periods are in the extracted text."
+    },
+    {
+      "id": "VP-L-001",
+      "source_id": "S6",
+      "kind": "LEX",
+      "section": "Quality discipline: activity vs outcome",
+      "page": null,
+      "text": "The most common internal quality failure in P1 delivery is producing WP04 components that describe activities rather than outcomes.",
+      "url": "https://app.notion.com/p/33987b1608524ac085da983dd07f1782",
+      "access_date": "2026-11-08",
+      "access_method": "LEX note file (inputs/notion_p1_p2_notes.md, PAGE 5)",
+      "cue": "none",
+      "note": "LEX material, class V. Not an external method source; it is about P1 work products, applied here by analogy only."
+    }
+  ]
+}

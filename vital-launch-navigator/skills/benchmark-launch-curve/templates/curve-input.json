@@ -1,0 +1,30 @@
+{
+ "analog_set": {
+  "selected_by": "<named person>",
+  "min_analogs": null
+ },
+ "analogs": [
+  {
+   "id": "<analog id>",
+   "selection_rationale": "<why comparable>",
+   "launch_t": null,
+   "peak_reached": null,
+   "series": [
+    {
+     "t": null,
+     "value": null
+    }
+   ]
+  }
+ ],
+ "actual": {
+  "launch_t": null,
+  "series": [
+   {
+    "t": null,
+    "value": null
+   }
+  ]
+ },
+ "note": "Template only. Every value is entered by the team; the script supplies no default and picks no analog."
+}

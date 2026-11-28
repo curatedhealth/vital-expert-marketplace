@@ -1,0 +1,98 @@
+{
+  "description": "Verbatim passages from original primary sources opened by the author of this register, relied on by the method standards of this skill. Each text is a character-for-character extract (whitespace collapsed as stated in note). LEX passages are class V (document assertions) quoted from the extraction notes, never external method.",
+  "skill": "monitor-lifecycle-triggers",
+  "checked_on": "2026-11-08",
+  "passages": [
+    {
+      "id": "VP-E-001",
+      "source_id": "EMA GVP Module IX Signal management (Rev 1), 9 October 2017 (PL-S43)",
+      "kind": "external",
+      "section": "IX.A.1.1 General terminology (signal management process)",
+      "page": 5,
+      "text": "The EU signal management process includes the following activities: signal detection, signal validation, signal confirmation, signal analysis and prioritisation, signal assessment and recommendation for action [IR Art 21(1)] (see IX.A.1.2.).",
+      "url": "https://www.ema.europa.eu/system/files/documents/scientific-guideline/wc500236408_en.pdf",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw PDF + pypdf",
+      "cue": "none",
+      "note": "line breaks/whitespace in the extracted text collapsed to single spaces; no other change."
+    },
+    {
+      "id": "VP-E-002",
+      "source_id": "EMA GVP Module IX Signal management (Rev 1), 9 October 2017 (PL-S43)",
+      "kind": "external",
+      "section": "IX.A.1.1 General terminology (signal validation)",
+      "page": 5,
+      "text": "Signal validation: The process of evaluating the data supporting the detected signal in order to verify that the available documentation contains sufficient evidence demonstrating the existence of a new potentially causal association, or a new aspect of a known association, and therefore justifies further analysis of the signal [IR Art 21(1)].",
+      "url": "https://www.ema.europa.eu/system/files/documents/scientific-guideline/wc500236408_en.pdf",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw PDF + pypdf",
+      "cue": "none",
+      "note": "line breaks/whitespace in the extracted text collapsed to single spaces; no other change."
+    },
+    {
+      "id": "VP-E-003",
+      "source_id": "EMA GVP Module IX Signal management (Rev 1), 9 October 2017 (PL-S43)",
+      "kind": "external",
+      "section": "IX.C.2 EU roles (marketing authorisation holders and EudraVigilance)",
+      "page": 13,
+      "text": "Marketing authorisation holders shall monitor the data available in the EudraVigilance database to the extent that they have access to the database [IR Art 18 (2)].",
+      "url": "https://www.ema.europa.eu/system/files/documents/scientific-guideline/wc500236408_en.pdf",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw PDF + pypdf",
+      "cue": "none",
+      "note": "line breaks/whitespace in the extracted text collapsed to single spaces; no other change. The modal word in the source is \"shall\" (a legal requirement, as IX.A defines it); the cue field allows only must/should/may/none."
+    },
+    {
+      "id": "VP-E-004",
+      "source_id": "EMA GVP Module IX Signal management (Rev 1), 9 October 2017 (PL-S43)",
+      "kind": "external",
+      "section": "IX.A Introduction",
+      "page": 4,
+      "text": "Individual organisations may follow alternative signal management processes and terminology but should encompass the general principles outlined in this Module.",
+      "url": "https://www.ema.europa.eu/system/files/documents/scientific-guideline/wc500236408_en.pdf",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw PDF + pypdf",
+      "cue": "should",
+      "note": "line breaks/whitespace in the extracted text collapsed to single spaces; no other change. The one sentence contains both \"may\" and \"should\"."
+    },
+    {
+      "id": "VP-L-001",
+      "source_id": "LEX Notion page LEX - Architecture + PRD - P2 - Portfolio & Market Prioritization (https://app.notion.com/p/6232fa80e32f4c14a0ccfdc3334c8350)",
+      "kind": "LEX",
+      "section": "Arc flows (P2), Arc 1 Tactical",
+      "page": null,
+      "text": "Arc 1 Tactical: \"IRP floor breach in a launched market · competitive entry accelerating in a priority geography · formulary rejection in a modelled market\" → recalibrate Geography Priority Matrix for affected market; update IRP report with actuals.",
+      "url": "https://app.notion.com/p/6232fa80e32f4c14a0ccfdc3334c8350",
+      "access_date": "2026-11-08",
+      "access_method": "LEX note file",
+      "cue": "none",
+      "note": "Class V: text of the read-only extraction notes, quoted exactly; the Notion page itself was not opened by this run. Example prompt only; no number is carried into the skill as a limit."
+    },
+    {
+      "id": "VP-L-002",
+      "source_id": "LEX Notion page LEX - Architecture + PRD - P2 - Portfolio & Market Prioritization (https://app.notion.com/p/6232fa80e32f4c14a0ccfdc3334c8350)",
+      "kind": "LEX",
+      "section": "Arc flows (P2), Arc 2 Strategic",
+      "page": null,
+      "text": "Arc 2 Strategic: \"Indication clinical failure (e.g. PsA Phase 3 miss) · cannibalisation exceeding modelled coefficient · 5+ converging signals across geography and indication domains\" → indication NPV recalculated, cannibalisation matrix updated, Portfolio Advisory Panel reconvened → PD v2.0.",
+      "url": "https://app.notion.com/p/6232fa80e32f4c14a0ccfdc3334c8350",
+      "access_date": "2026-11-08",
+      "access_method": "LEX note file",
+      "cue": "none",
+      "note": "Class V: text of the read-only extraction notes, quoted exactly; the Notion page itself was not opened by this run. Example prompt only; no number is carried into the skill as a limit."
+    },
+    {
+      "id": "VP-L-003",
+      "source_id": "LEX Notion page System Layer — Launch Excellence & Performance · Service Specification (https://app.notion.com/p/330345b0299e814e87bae7b29135565c)",
+      "kind": "LEX",
+      "section": "Client deliverables (Control Tower Design)",
+      "page": null,
+      "text": "WP03 Control Tower Design (feed configuration, signal rules, severity tiers, response SLAs)",
+      "url": "https://app.notion.com/p/330345b0299e814e87bae7b29135565c",
+      "access_date": "2026-11-08",
+      "access_method": "LEX note file",
+      "cue": "none",
+      "note": "Class V: supports that the LEX specification names signal rules, severity tiers and response SLAs; it does not give the ten-field rule grammar used in this skill."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+ "launch_lead": "",
+ "accepted_by": null,
+ "cadence": null,
+ "scale": {
+  "set_by": "",
+  "levels": [
+   {
+    "level": null,
+    "label": "",
+    "meaning": "",
+    "source": ""
+   }
+  ]
+ },
+ "dimensions": [
+  {
+   "id": "",
+   "name": "",
+   "owner": "",
+   "owner_accepted": false,
+   "outcome": "",
+   "evidence": [],
+   "weight": null,
+   "weight_set_by": "",
+   "bar": null,
+   "bar_set_by": "",
+   "gate": ""
+  }
+ ]
+}

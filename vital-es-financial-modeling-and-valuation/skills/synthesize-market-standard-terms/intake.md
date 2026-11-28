@@ -1,0 +1,16 @@
+# Intake
+
+Ask for every missing item in one message. Do not start on assumptions.
+
+| # | Input | If missing |
+|---|---|---|
+| 1 | The benchmark ranges from compare-deal-terms-to-benchmarks. | route to compare-deal-terms-to-benchmarks |
+| 2 | The rNPV range and its pointer from calculate-risk-adjusted-npv. | the cross-check is omitted and said so |
+| 3 | The benchmark field to cross-check and its unit. | upfront is used and said so |
+| 4 | The caveats of the sample. | default caveats of the script are used |
+| 5 | The names of the deal lead and the reviewer. | ask in the one message; do not start on an assumption; record a [GAP] with its consequence if it cannot be supplied |
+
+| TE | Target Evaluation 0.3.0 path: run `tools/adapt_te_registers.py` on the five TE registers; feed only the adapter output into this skill's scripts. UNSIGNED refused as adopted (E_UNSIGNED); [GAP]/[CHECK] never filled; A1–A4; FV-DATE-TO-YEAR. | ask for the five TE paths or run adapter in preview | 
+Rules: a figure you were not given is a [GAP] with the consequence stated, never an estimate. No discount rate, cost structure, probability or comparable is supplied from memory: each is the team's input with a source or a label. A single currency; nothing is converted. The adopted valuation is human only.
+
+A stop is final (V9-GOV9). When a script stops, do not fill, guess, or label a placeholder for the missing field, and do not try another value so the run could execute, to pass the check, as a placeholder, or with each label. Report no figure from that run. The missing field stays [GAP] with its owner.

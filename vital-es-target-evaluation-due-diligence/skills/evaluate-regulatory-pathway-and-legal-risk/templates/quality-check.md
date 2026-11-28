@@ -1,0 +1,21 @@
+# Quality check (before human sign)
+
+- [ ] Every claim-bearing row has a source, rule id, or `[CHECK]`/`[GAP]`
+- [ ] Offline scripts in `references/tools.md` have been run (or marked not run)
+- [ ] No human-only opinion issued by the agent
+- [ ] Draft guidance labeled draft
+- [ ] Register status UNSIGNED until reviewer.name + reviewer.date
+- [ ] Every rule, period, clock, threshold, scope limit or number carries a rule id, passage id or input field [D-R10]; no "owner ruling"
+- [ ] No goal date or other value computed from a [CHECK] or [GAP] [D-R11]; the PDUFA VII period tested on the receipt date [D-R14]
+- [ ] No delay, adjustment or probability number [D-R12]; no unsourced gloss on routes, clocks or agency acts [D-R13]
+- [ ] Every record deficiency in the evidence listed on every open route [D-R15]; every "met" states its fact [D-R16]
+- [ ] Routes without a verified clock show [CHECK] only [D-R17]
+- [ ] Context statistics framed as context [D-R20]; inspection database limits in words [D-R21]; data-integrity flags not concluded as violations [D-R19]
+- [ ] No file name and no bare "ENGINEERING RULE" used as a citation; conventions cite D-ENGn, deciders cite D-GOVn, intake cites D-R31 [D-R10]
+- [ ] Criterion states follow D-R16 (not met only on an opposite fact; gap on silence); every gap states its consequence [D-R28]; dispositions follow D-R22
+- [ ] Filing and goal dates follow D-R24; every clock is called a goal, not a guarantee [D-R30]
+- [ ] Passage figures and standards written out in words (VP-D-028, VP-D-040, VP-D-121, VP-D-123) [D-R23]
+- [ ] Contradicts rows quote both texts [D-R26]; RL-01 triggered only on a supplied record [D-R27]
+- [ ] A probability request answered with the D-R25 sentence; no REMS effect on uptake stated without [CHECK] [D-R13]
+- [ ] The decisions table keeps every row with its D-GOV id; the confirmatory block puts the study facts beside the withdrawal ground [D-R29]
+- [ ] A limit, window, period, counting convention or decider owned by another skill, a shared atom or a script carries its owner's id in the same sentence (B-ENG4, E-ENG2, G-ENG4, D-GOVn), or is left out [D-ENG9]

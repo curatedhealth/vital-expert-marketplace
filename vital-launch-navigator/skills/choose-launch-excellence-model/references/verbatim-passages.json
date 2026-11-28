@@ -1,0 +1,130 @@
+{
+  "description": "Verbatim-passage register built 8 November 2026 from originals opened with curl. External passages: Inizio vendor pages only (vendor-authored). McKinsey (S2) not reached.",
+  "skill": "choose-launch-excellence-model",
+  "checked_on": "2026-11-08",
+  "passages": [
+    {
+      "id": "VP-E-001",
+      "source_id": "Inizio-2023",
+      "kind": "external",
+      "section": "The COE structure and archetypes",
+      "page": null,
+      "text": "Outsource – This COE model is characterized by fully outsourcing the launch COE responsibilities and operations to experienced strategic partners.",
+      "url": "https://inizio.com/insights/elevate-your-pharmaceutical-launch-strategy-the-coe-advantage",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw HTML",
+      "cue": "none"
+    },
+    {
+      "id": "VP-E-002",
+      "source_id": "Inizio-2023",
+      "kind": "external",
+      "section": "The COE structure and archetypes",
+      "page": null,
+      "text": "Internal – This COE model utilizes a company’s existing experience to help build a launch COE for launch planning for a particular product.",
+      "url": "https://inizio.com/insights/elevate-your-pharmaceutical-launch-strategy-the-coe-advantage",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw HTML",
+      "cue": "none"
+    },
+    {
+      "id": "VP-E-003",
+      "source_id": "Inizio-2023",
+      "kind": "external",
+      "section": "The COE structure and archetypes",
+      "page": null,
+      "text": "Hybrid – This COE model involves a combination of internal employees and experienced external strategic partners to collaborate and execute the launch COE.",
+      "url": "https://inizio.com/insights/elevate-your-pharmaceutical-launch-strategy-the-coe-advantage",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw HTML",
+      "cue": "none"
+    },
+    {
+      "id": "VP-E-004",
+      "source_id": "Inizio-2023",
+      "kind": "external",
+      "section": "The COE's value proposition and organizational considerations",
+      "page": null,
+      "text": "More than one US and/or Global launch planned in the next 36 months.",
+      "url": "https://inizio.com/insights/elevate-your-pharmaceutical-launch-strategy-the-coe-advantage",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw HTML",
+      "cue": "none",
+      "note": "One of the vendor's listed situations in which an organization should strongly consider a launch COE model."
+    },
+    {
+      "id": "VP-E-005",
+      "source_id": "Inizio-2023",
+      "kind": "external",
+      "section": "The COE's value proposition and organizational considerations",
+      "page": null,
+      "text": "Lack of internal resources and/or expertise in launch leadership, execution, planning, or capabilities.",
+      "url": "https://inizio.com/insights/elevate-your-pharmaceutical-launch-strategy-the-coe-advantage",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw HTML",
+      "cue": "none"
+    },
+    {
+      "id": "VP-E-006",
+      "source_id": "Inizio-2023",
+      "kind": "external",
+      "section": "The COE structure and archetypes",
+      "page": null,
+      "text": "there is no one-size-fits-all answer",
+      "url": "https://inizio.com/insights/elevate-your-pharmaceutical-launch-strategy-the-coe-advantage",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw HTML",
+      "cue": "none"
+    },
+    {
+      "id": "VP-E-007",
+      "source_id": "Inizio-2026",
+      "kind": "external",
+      "section": "Case narrative",
+      "page": null,
+      "text": "To build an internal Center of Excellence (COE) to support 10+ concurrent oncology launches it would require approximately 6–10 senior full-time employees, alongside investment in onboarding, training, launch frameworks, processes, and enabling tools. Realistically, this could take 9–18 months before the COE becomes fully operational.",
+      "url": "https://inizio.com/our-businesses/ignite/insights/scaling-launch-excellence-across-10-us-oncology-launches/",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw HTML",
+      "cue": "none",
+      "note": "Vendor estimate for one case, not a benchmark."
+    },
+    {
+      "id": "VP-E-008",
+      "source_id": "Inizio-2023",
+      "kind": "external",
+      "section": "Opening",
+      "page": null,
+      "text": "Authored by: Maura Dee and Chris Cubra",
+      "url": "https://inizio.com/insights/elevate-your-pharmaceutical-launch-strategy-the-coe-advantage",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw HTML",
+      "cue": "none"
+    },
+    {
+      "id": "VP-E-009",
+      "source_id": "Inizio-2023",
+      "kind": "external",
+      "section": "The COE's value proposition and organizational considerations",
+      "page": null,
+      "text": "Internal or external partners on a launch.",
+      "url": "https://inizio.com/insights/elevate-your-pharmaceutical-launch-strategy-the-coe-advantage",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw HTML",
+      "cue": "none",
+      "note": "Listed under the heading \"An alliance launch\"."
+    },
+    {
+      "id": "VP-E-010",
+      "source_id": "Inizio-2023",
+      "kind": "external",
+      "section": "The COE's value proposition and organizational considerations",
+      "page": null,
+      "text": "Pressure to execute a flawless launch with ambitious goals and high stakeholder expectations (typically given negative feedback or performance below expectations on a previous launch).",
+      "url": "https://inizio.com/insights/elevate-your-pharmaceutical-launch-strategy-the-coe-advantage",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw HTML",
+      "cue": "none"
+    }
+  ]
+}

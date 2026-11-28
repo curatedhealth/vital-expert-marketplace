@@ -1,0 +1,33 @@
+{
+  "description": "Verbatim passages read in the original sources for the method standards of close-readiness-gaps.",
+  "skill": "close-readiness-gaps",
+  "checked_on": "2026-11-08",
+  "passages": [
+    {
+      "id": "VP-E-001",
+      "source_id": "S4",
+      "kind": "external",
+      "section": "Section on RAPID",
+      "page": null,
+      "text": "We use an approach we call RAPID®—recommend, agree, perform, input and decide—to help companies develop clear decision-making guidelines.",
+      "url": "https://bain.com/insights/who-has-the-d",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw HTML",
+      "cue": "none",
+      "note": "Bain web page read in full text; the 2006 HBR article itself was not opened."
+    },
+    {
+      "id": "VP-E-002",
+      "source_id": "S4",
+      "kind": "external",
+      "section": "Section on RAPID",
+      "page": null,
+      "text": "In the end, it comes down to one person who must decide—the single point of accountability who commits the organization to action.",
+      "url": "https://bain.com/insights/who-has-the-d",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw HTML",
+      "cue": "must",
+      "note": "Bain web page read in full text; the 2006 HBR article itself was not opened."
+    }
+  ]
+}

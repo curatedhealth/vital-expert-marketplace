@@ -1,0 +1,416 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Mechanism register (input to scripts/validate_register.py, skill CF-01.02.06.1.1)",
+  "description": "Shape of the machine-read mechanism register. scripts/validate_register.py checks the same fields plus the rules in its docstring; a unit test keeps the two aligned.",
+  "type": "object",
+  "required": [
+    "asset",
+    "unit",
+    "buyer_mode",
+    "markets",
+    "scientific_go_no_go",
+    "target_mechanism",
+    "human_evidence",
+    "preclinical_evidence",
+    "independent_reproduction",
+    "biomarkers",
+    "class_precedent",
+    "differentiation",
+    "engagement_chain",
+    "on_target_safety",
+    "failure_mode_screen",
+    "gaps",
+    "script_flags",
+    "questions",
+    "reviewer"
+  ],
+  "properties": {
+    "asset": {
+      "type": "string"
+    },
+    "unit": {
+      "enum": [
+        "asset",
+        "company"
+      ]
+    },
+    "buyer_mode": {
+      "enum": [
+        "bd",
+        "investor"
+      ]
+    },
+    "markets": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "US",
+          "EU"
+        ]
+      }
+    },
+    "scientific_go_no_go": {
+      "const": "HUMAN ONLY"
+    },
+    "target_mechanism": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/sourced_row"
+      }
+    },
+    "human_evidence": {
+      "type": "array",
+      "items": {
+        "allOf": [
+          {
+            "$ref": "#/$defs/sourced_row"
+          },
+          {
+            "properties": {
+              "kind": {
+                "enum": [
+                  "human_genetic",
+                  "clinical_pharmacology",
+                  "other"
+                ]
+              },
+              "causal_gene_confidence": {
+                "$ref": "#/$defs/causal_gene_confidence"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "preclinical_evidence": {
+      "type": "array",
+      "items": {
+        "allOf": [
+          {
+            "$ref": "#/$defs/sourced_row"
+          },
+          {
+            "required": [
+              "arrive"
+            ]
+          },
+          {
+            "properties": {
+              "source_kind": {
+                "enum": [
+                  "full_report",
+                  "summary"
+                ],
+                "description": "full_report = study report or full paper (the manuscript ARRIVE grades, VP-F-023, VP-F-024); summary = slide, abstract, poster, deck or notes: items it does not show are null (not assessable), never false (skill rule F-R3)"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "independent_reproduction": {
+      "type": "array",
+      "items": {
+        "allOf": [
+          {
+            "$ref": "#/$defs/sourced_row"
+          },
+          {
+            "properties": {
+              "original_effect": {
+                "description": "original result as the inputs give it (number on the measure named in effect_measure, or [GAP])"
+              },
+              "repeat_effect": {
+                "description": "repeat result as the inputs give it (number or [GAP])"
+              },
+              "effect_measure": {
+                "type": "string"
+              },
+              "relative_difference_pct": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "description": "round((original - repeat) / original x 100), from mechanism_check.py; null when not computed (F-R24, F-ENG7, F-R13)"
+              },
+              "ratio": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "degree": {
+                "type": "string",
+                "description": "both results and the relative difference in words, with [F-ENG7]"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "biomarkers": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/sourced_row"
+      }
+    },
+    "class_precedent": {
+      "type": "array",
+      "items": {
+        "allOf": [
+          {
+            "$ref": "#/$defs/sourced_row"
+          },
+          {
+            "properties": {
+              "outcome": {
+                "enum": [
+                  "approved",
+                  "failed_efficacy",
+                  "failed_safety",
+                  "class_safety_warning",
+                  "ongoing",
+                  "withdrawn"
+                ]
+              }
+            },
+            "required": [
+              "outcome"
+            ]
+          }
+        ]
+      }
+    },
+    "differentiation": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/sourced_row"
+      }
+    },
+    "engagement_chain": {
+      "type": "object",
+      "required": [
+        "exposure_at_site",
+        "target_binding",
+        "functional_activity"
+      ],
+      "additionalProperties": {
+        "oneOf": [
+          {
+            "const": "[GAP]"
+          },
+          {
+            "type": "object",
+            "required": [
+              "state"
+            ],
+            "properties": {
+              "state": {
+                "$ref": "#/$defs/engagement_state"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "on_target_safety": {
+      "type": "object",
+      "required": [
+        "genetic_phenotypes",
+        "tissue_expression",
+        "knockout_phenotype"
+      ],
+      "additionalProperties": {
+        "oneOf": [
+          {
+            "const": "[GAP]"
+          },
+          {
+            "type": "object",
+            "required": [
+              "finding",
+              "source"
+            ]
+          }
+        ]
+      }
+    },
+    "failure_mode_screen": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "state"
+        ],
+        "properties": {
+          "id": {
+            "enum": [
+              "FM-01",
+              "FM-02",
+              "FM-03",
+              "FM-04",
+              "FM-05",
+              "FM-06"
+            ]
+          },
+          "state": {
+            "enum": [
+              "triggered",
+              "not triggered",
+              "cannot tell"
+            ]
+          },
+          "register_ref": {
+            "type": "string"
+          },
+          "report_ref": {
+            "type": "string",
+            "pattern": "^CF-01\\.02\\.06\\.1\\.1:[a-z_]+(\\[\\d+\\])?$"
+          },
+          "dismissal": {
+            "type": "string"
+          },
+          "gap": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "gaps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "field",
+          "missing",
+          "why_it_matters"
+        ]
+      }
+    },
+    "script_flags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "every flag mechanism_check.py printed, word for word ([] when none); skill rule F-R17"
+    },
+    "questions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "options": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "gap",
+          "option",
+          "effort",
+          "risk",
+          "recommended"
+        ],
+        "properties": {
+          "recommended": {
+            "const": false
+          }
+        }
+      }
+    },
+    "decisions_needed": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "decision",
+          "deciding_role"
+        ],
+        "properties": {
+          "deciding_role": {
+            "type": "string",
+            "pattern": "F-GOV[0-9]+",
+            "description": "as an F-GOV gate gives it, with its id; otherwise 'owner not named by this skill [F-GOV9]'"
+          }
+        }
+      }
+    },
+    "reviewer": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "required": [
+            "name",
+            "date"
+          ]
+        }
+      ]
+    },
+    "as_of": {
+      "type": "string",
+      "description": "only from an input named in as_of_source; otherwise [GAP] (F-R27)"
+    },
+    "reference_date": {
+      "type": "string",
+      "description": "only from an input named in reference_date_source; otherwise [GAP] (F-R27)"
+    },
+    "valuation_date": {
+      "type": "string",
+      "description": "only from an input named in valuation_date_source; otherwise [GAP] (F-R27)"
+    }
+  },
+  "$defs": {
+    "source": {
+      "oneOf": [
+        {
+          "const": "[CHECK]"
+        },
+        {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "ref"
+            ]
+          }
+        }
+      ]
+    },
+    "sourced_row": {
+      "type": "object",
+      "required": [
+        "source"
+      ],
+      "properties": {
+        "source": {
+          "$ref": "#/$defs/source"
+        },
+        "claim_quote": {
+          "type": "string"
+        }
+      }
+    },
+    "causal_gene_confidence": {
+      "enum": [
+        "mendelian_or_coding_variant",
+        "gwas_locus_gene_mapped",
+        "gwas_locus_unmapped",
+        "[GAP]"
+      ]
+    },
+    "engagement_state": {
+      "enum": [
+        "shown_in_humans",
+        "shown_in_animals_only",
+        "not_shown",
+        "[GAP]"
+      ]
+    }
+  }
+}

@@ -1,0 +1,7 @@
+Input:    the target product profile, the clinical evidence register (A) and the mechanism register (F) (intake items 2 and 7)
+Atom:     compare-against-criteria (state set: supported / not counted)
+Tool:     scripts/market_check.py (differentiation block)
+Template: none
+Output:   differentiation rows: claim, TPP attribute, comparison type (head_to_head, indirect, cross_trial, none), comparator_kind (active, standard_of_care, placebo), for an indirect comparison anchored (true or false) and adjustment (MAIC, STC, other) with effect_modifiers_reported, basis rows, state, reason with its rule id; tpp_attributes_shown for results against placebo; totals: supported, not counted, and not counted against placebo (not_counted_placebo); only claims someone put forward are rows, a TPP attribute nobody claimed is not a claim [G-R2]
+Check:    "supported" names an A or F row and either a head-to-head comparison against an active comparator or the standard of care, or an indirect comparison that is not unanchored (VP-G-070, VP-G-071; anchoring not stated: the reviewer confirms the common comparator); a MAIC or STC is anchored and reports its effect modifiers (VP-G-072, VP-G-073); a result against placebo is listed as a TPP attribute shown, not as differentiation; every other claim shows why it is not counted [G-R2]. Rule: a sponsor statement or a cross-trial comparison never counts; market_check.py and the register agree (no override of the script by hand)
+Human:    the named reviewer with market and clinical knowledge reviews the output

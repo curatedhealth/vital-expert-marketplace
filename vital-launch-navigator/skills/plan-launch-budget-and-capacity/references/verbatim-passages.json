@@ -1,0 +1,117 @@
+{
+  "description": "Verbatim-passage register built 8 November 2026 from originals opened with curl. External passages: IQVIA blog, PMLive column, L.E.K. executive insights PDF. McKinsey (S1, S2) not reached.",
+  "skill": "plan-launch-budget-and-capacity",
+  "checked_on": "2026-11-08",
+  "passages": [
+    {
+      "id": "VP-E-001",
+      "source_id": "IQVIA-2025",
+      "kind": "external",
+      "section": "The New Launch Window: 36 Months to Success",
+      "page": null,
+      "text": "Staging investments to happen when those milestones are reached can prevent investing too far in front of market readiness.",
+      "url": "https://www.iqvia.com/ar-ae/locations/united-states/blogs/2025/10/modern-launch-the-new-playbook-for-brand-commercialization-in-pharma",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw HTML",
+      "cue": "none"
+    },
+    {
+      "id": "VP-E-002",
+      "source_id": "IQVIA-2025",
+      "kind": "external",
+      "section": "The New Launch Window: 36 Months to Success",
+      "page": null,
+      "text": "Cutting funding or scaling back promotional efforts at the 12-month mark, especially those based on outdated performance expectations, can be fatal.",
+      "url": "https://www.iqvia.com/ar-ae/locations/united-states/blogs/2025/10/modern-launch-the-new-playbook-for-brand-commercialization-in-pharma",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw HTML",
+      "cue": "none"
+    },
+    {
+      "id": "VP-E-003",
+      "source_id": "PMLive-2024",
+      "kind": "external",
+      "section": "Enhancing team capabilities and resources",
+      "page": null,
+      "text": "While 50% of respondents rated their launch team resourcing as ‘Established,’ only 13% felt they had achieved an ‘Exceptional’ level.",
+      "url": "https://pmlive.com/blogs/the-secrets-of-the-pharmaceutical-launch-a-team/",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw HTML",
+      "cue": "none",
+      "note": "Survey sample size is not stated on the page."
+    },
+    {
+      "id": "VP-E-004",
+      "source_id": "LEK-2019",
+      "kind": "external",
+      "section": "5. The right team",
+      "page": 3,
+      "text": "The complexity of a product launch means that the team must include some members with prior launch experience.",
+      "url": "https://www.lek.com/sites/default/files/insights/pdf-attachments/2177-Successful-Biopharma-Product-Launch-v2.pdf",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw PDF + pypdf",
+      "cue": "must",
+      "note": "Line-break joins only; the PDF wraps the sentence across lines. Page number is the PDF page (page 3 of 4) holding section 5."
+    },
+    {
+      "id": "VP-L-001",
+      "source_id": "LEX-L4",
+      "kind": "LEX",
+      "section": "Resourcing / capacity rule",
+      "page": null,
+      "text": "\"EXTREME (ODI > 13) — Execute first, 60% of capacity\"; \"HIGH (ODI 10–13) — Execute in parallel, 30% of capacity\"; \"MEDIUM (ODI < 10) — AI-first, 10% of capacity\"",
+      "url": "https://app.notion.com/p/325345b0299e80988ebac6f5ba9de4fb",
+      "access_date": "2026-11-08",
+      "access_method": "LEX note file",
+      "cue": "none"
+    },
+    {
+      "id": "VP-L-002",
+      "source_id": "LEX-L1",
+      "kind": "LEX",
+      "section": "Constraint inventory",
+      "page": null,
+      "text": "C5 \"Specialty pharmacy network contracts ... Must be in place by T-6; limited slots at top-3 SP networks\"",
+      "url": "https://app.notion.com/p/325345b0299e80da8814f13f2a7fe7b7",
+      "access_date": "2026-11-08",
+      "access_method": "LEX note file",
+      "cue": "none"
+    },
+    {
+      "id": "VP-L-003",
+      "source_id": "LEX-L1",
+      "kind": "LEX",
+      "section": "Constraint inventory",
+      "page": null,
+      "text": "C6 \"MLR review cycle ... 4–6 week review cycle; content must be in pipeline by T-9\"",
+      "url": "https://app.notion.com/p/325345b0299e80da8814f13f2a7fe7b7",
+      "access_date": "2026-11-08",
+      "access_method": "LEX note file",
+      "cue": "none"
+    },
+    {
+      "id": "VP-L-004",
+      "source_id": "LEX-FW33",
+      "kind": "LEX",
+      "section": "Signal rules",
+      "page": null,
+      "text": "SR-14 Budget Variance \"Spend exceeds plan by 15%+ in any pillar\"",
+      "url": "https://www.notion.so/325345b0299e80df8f81c6fd2ad1f753",
+      "access_date": "2026-11-08",
+      "access_method": "LEX note file",
+      "cue": "none"
+    },
+    {
+      "id": "VP-L-005",
+      "source_id": "LEX-FW33",
+      "kind": "LEX",
+      "section": "Engagement tiers",
+      "page": null,
+      "text": "\"Sections 6.0–6.3 detailed in v3.1 companion documentation: Phased Implementation Timeline, Resource Allocation Model, and Change Management Protocol.\"",
+      "url": "https://www.notion.so/325345b0299e80df8f81c6fd2ad1f753",
+      "access_date": "2026-11-08",
+      "access_method": "LEX note file",
+      "cue": "none"
+    }
+  ]
+}

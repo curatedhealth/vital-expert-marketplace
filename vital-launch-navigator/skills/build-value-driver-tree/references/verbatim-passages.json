@@ -1,0 +1,56 @@
+{
+  "description": "Verbatim passages relied on by build-value-driver-tree. External quotes are character for character from text extracted locally from raw downloads; LEX quotes are from the LEX note files (class V, not an external method).",
+  "skill": "build-value-driver-tree",
+  "checked_on": "2026-11-08",
+  "passages": [
+    {
+      "id": "VP-E-001",
+      "source_id": "S2",
+      "kind": "external",
+      "section": "Body, paragraph 1 (Ulwick framing as reported by the author)",
+      "page": null,
+      "text": "This occurs when the innovative product demonstrates a significant improvement on at least one core unmet need.",
+      "url": "https://hallandpartners.com/perspectives/stop-only-asking-if-patients-will-use-a-new-treatment-and-start-looking-for-their-unmet-needs",
+      "access_date": "2026-11-08",
+      "access_method": "curl raw HTML + html.parser",
+      "cue": "none",
+      "note": "Interview-based perspective article by a market-research firm; supports only the outcome-driven framing of unmet need, not a tree method."
+    },
+    {
+      "id": "VP-L-001",
+      "source_id": "LEX Notion page \"P1 Offering\" (notes: inputs/notion_p1_p2_notes.md, section METHOD Value Driver Tree)",
+      "kind": "LEX",
+      "section": "METHOD Value Driver Tree, build steps",
+      "page": null,
+      "text": "(3) VD03 Metric Sheet — every metric with baseline, target, delta, dollar impact per unit improvement",
+      "url": "docs/claude-project/launch-navigator/inputs/notion_p1_p2_notes.md",
+      "access_date": "2026-11-08",
+      "access_method": "LEX note file",
+      "cue": "none"
+    },
+    {
+      "id": "VP-L-002",
+      "source_id": "LEX Notion page \"P1 Architecture + PRD\" (notes: inputs/notion_p1_p2_notes.md, section PRD)",
+      "kind": "LEX",
+      "section": "PRD, non-functional requirements",
+      "page": null,
+      "text": "Every downstream pillar KPI must trace to a named VD03 node — orphaned KPIs are architectural violations",
+      "url": "docs/claude-project/launch-navigator/inputs/notion_p1_p2_notes.md",
+      "access_date": "2026-11-08",
+      "access_method": "LEX note file",
+      "cue": "must"
+    },
+    {
+      "id": "VP-L-003",
+      "source_id": "LEX Notion page \"P1 Offering\" (notes: inputs/notion_p1_p2_notes.md, section Gate alignment G1 to G5)",
+      "kind": "LEX",
+      "section": "Gate alignment, G1 row",
+      "page": null,
+      "text": "VDT not signed → cannot proceed",
+      "url": "docs/claude-project/launch-navigator/inputs/notion_p1_p2_notes.md",
+      "access_date": "2026-11-08",
+      "access_method": "LEX note file",
+      "cue": "none"
+    }
+  ]
+}

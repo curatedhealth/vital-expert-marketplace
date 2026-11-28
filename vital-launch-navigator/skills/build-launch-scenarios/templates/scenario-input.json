@@ -1,0 +1,3 @@
+{"asset": "", "output_unit": "", "formula": "", "decider": "", "finance_owner": "",
+ "drivers": {"": {"low": null, "base": null, "high": null, "owner": "", "range_set_by": "", "source": ""}},
+ "scenarios": [{"name": "", "driver_values": {}, "trigger": "", "move": "", "move_kind": "proactive or reactive", "move_owner": ""}]}

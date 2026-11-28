@@ -1,0 +1,175 @@
+{
+ "_comment": "Rules of skill F. A rule computes only if its status is VERIFIED (anatomy v1.2 vocabulary; formerly VERIFIED-REOPENED). Engineering rules (independence of a reproduction, link grading, class coverage, label sets) carry no external claim and are described in scripts/mechanism_check.py.",
+ "rules": [
+  {
+   "id": "ARRIVE-ESSENTIAL-10",
+   "kind": "reporting_checklist",
+   "items": [
+    "study_design",
+    "sample_size",
+    "inclusion_and_exclusion_criteria",
+    "randomisation",
+    "blinding",
+    "outcome_measures",
+    "statistical_methods",
+    "experimental_animals",
+    "experimental_procedures",
+    "results"
+   ],
+   "source": "F5",
+   "passage": "ARRIVE 2.0 (Percie du Sert et al., PLOS Biology 2020), opened in full 7 Nov 2026: the \"ARRIVE Essential 10\" \"constitutes the minimum requirement\" and the \"Recommended Set\" \"describes the research context\". Items in the page: Study design; Sample size; Inclusion and exclusion criteria; Randomisation; Blinding; Outcome measures; Statistical methods; Experimental animals; Experimental procedures; Results.",
+   "status": "VERIFIED",
+   "passage_ids": [
+    "VP-F-010",
+    "VP-F-011",
+    "VP-F-012",
+    "VP-F-013",
+    "VP-F-014",
+    "VP-F-015",
+    "VP-F-016",
+    "VP-F-017",
+    "VP-F-018",
+    "VP-F-019",
+    "VP-F-020",
+    "VP-F-021"
+   ]
+  },
+  {
+   "id": "BEST-PD-DEF",
+   "kind": "definition",
+   "source": "F10",
+   "passage": "FDA-NIH BEST glossary, opened in full 7 Nov 2026: \"Pharmacodynamic biomarker: A response biomarker that indicates biologic activity of a medical product or environmental agent without necessarily drawing conclusions about efficacy or disease outcome or necessarily linking this activity to an established mechanism of action.\"",
+   "status": "VERIFIED",
+   "passage_ids": [
+    "VP-F-075"
+   ]
+  },
+  {
+   "id": "MINIKEL-CONTEXT",
+   "kind": "context_only",
+   "source": "F1",
+   "passage": "Minikel et al., Nature 2024, opened in full 7 Nov 2026: \"only about 10% of clinical programmes eventually receiving approval\" (VP-F-001, a base rate) and \"We estimate the probability of success for drug mechanisms with genetic support is 2.6 times greater than those without.\" (VP-F-003, a relative figure). Both are population-level context; neither is applied to an asset, and they are never combined (skill rule F-R15). Competing interests as the paper discloses them (VP-F-005): \"M.R.N. is an employee of Deerfield and Genscience. C.C.D. is an employee of Deerfield. E.V.M. and J.L.P. are consultants to Deerfield.\"",
+   "status": "VERIFIED",
+   "computed": false,
+   "passage_ids": [
+    "VP-F-001",
+    "VP-F-003",
+    "VP-F-005"
+   ]
+  },
+  {
+   "id": "SEOK-MOUSE-HUMAN-R2",
+   "kind": "context_only",
+   "source": "F9",
+   "passage": "Seok et al., PNAS 2013: murine orthologs \"are close to random in matching their human counterparts (e.g., R2 between 0.0 and 0.1)\" for acute inflammatory stresses. Contested: Takao and Miyakawa 2015 reanalyzed the same datasets and report significant mouse-human correlations (F12, VP-F-180 to VP-F-182). Not applied to any model.",
+   "status": "[CHECK]",
+   "computed": false,
+   "passage_ids": [
+    "VP-F-073",
+    "VP-F-074",
+    "VP-F-180",
+    "VP-F-181",
+    "VP-F-182"
+   ]
+  },
+  {
+   "id": "REPLICABILITY-DEF",
+   "kind": "definition",
+   "source": "F18",
+   "passage": "National Academies (2019), Executive Summary: replicability is \"obtaining consistent results across studies aimed at answering the same scientific question, each of which has obtained its own data\"; the assessment of replicability \"may not result in a binary pass/fail answer; rather ... the degree to which one result replicates another\". The source does not define independence by organization; that part of the plugin rule is engineering rule F-ENG1.",
+   "status": "VERIFIED",
+   "passage_ids": [
+    "VP-F-100",
+    "VP-F-101"
+   ]
+  },
+  {
+   "id": "PSEUDOREPLICATION",
+   "kind": "reporting_check",
+   "source": "F19",
+   "passage": "ARRIVE 2.0 Explanation and Elaboration: measurements from 50 cells of one mouse represent n = 1 when the experimental unit is the mouse; reporting n = 50 \"is an example of pseudoreplication\" that \"underestimates the true variability\" and \"can lead to false positives\"; the report should state n per group and per experiment, including any independent replications.",
+   "status": "VERIFIED",
+   "passage_ids": [
+    "VP-F-110",
+    "VP-F-111",
+    "VP-F-112"
+   ]
+  },
+  {
+   "id": "CLASS-EXTRAPOLATION",
+   "kind": "interpretation",
+   "source": "F20",
+   "passage": "Radic et al. 2026 (narrative review): regulatory class-wide warnings rest on shared target biology; extrapolation \"does not prove identical toxicity across compounds\"; the arguments for a class effect \"support class-wide vigilance, not proof of uniform class toxicity\". The strongest causal evidence remains specific to one molecule; signals for others derive mainly from pharmacovigilance and less comparable datasets.",
+   "status": "VERIFIED",
+   "passage_ids": [
+    "VP-F-120",
+    "VP-F-121",
+    "VP-F-122",
+    "VP-F-123"
+   ]
+  },
+  {
+   "id": "SLC-MULTI-HOLDER",
+   "kind": "context",
+   "source": "F21",
+   "passage": "FDA draft guidance (September 2025, Revision 1; DRAFT, not final): the guidance describes how FDA reviews and acts on safety labeling changes when new safety information applies to multiple application holders and the change is issued to multiple applicants; FDA may receive multiple supplements and harmonize the language. The word 'class' is not used. Context only.",
+   "status": "VERIFIED",
+   "passage_ids": [
+    "VP-F-130",
+    "VP-F-131"
+   ]
+  },
+  {
+   "id": "GENETIC-CONFIDENCE",
+   "kind": "evidence_description",
+   "source": "F1, F15",
+   "passage": "Minikel et al. 2024: relative success \"improves with increasing confidence in the causal gene\" and was \"sensitive to the confidence in variant-to-gene mapping\" (L2G share); King et al. 2019: \"When causal genes are clear (Mendelian traits and GWAS associations linked to coding variants)\" genetic evidence increased approval more than two-fold; \"most GWAS associations are to noncoding variants\". The four labels are the plugin's; the label describes the evidence and is never a probability.",
+   "status": "VERIFIED",
+   "passage_ids": [
+    "VP-F-003",
+    "VP-F-142",
+    "VP-F-150",
+    "VP-F-152"
+   ]
+  },
+  {
+   "id": "EXPOSURE-ENGAGEMENT",
+   "kind": "evidence_chain",
+   "source": "F16, F22",
+   "passage": "GOT-IT (open full text): \"in vivo experiments should confirm that the concentration in relevant cells and tissues is adequate and linked to its efficacy\"; critical path question 32 \"Are biomarkers available to demonstrate target engagement in patients?\". Morgan et al. 2012 (abstract only, PARTIAL) name exposure at the site of action, target binding and expression of functional pharmacological activity together as the 'three Pillars of survival'; used as a prompt for the three field names only.",
+   "status": "VERIFIED",
+   "passage_ids": [
+    "VP-F-169",
+    "VP-F-172",
+    "VP-F-173",
+    "VP-F-075"
+   ]
+  },
+  {
+   "id": "GOTIT-AB2-ON-TARGET",
+   "kind": "prompt_structure",
+   "source": "F16",
+   "passage": "GOT-IT AB2 target-related safety: \"Is the target selective and not genetically linked to other diseases (or phenotypes or organ systems)?\"; review \"human and animal genetic databases to identify known loss-of-function or gain-of-function mutations in the target that may be relevant to disease or toxic effects\"; \"the broader the target expression, the higher the risk for adverse effects\"; a knockout \"may also lead to a different phenotype to that induced by pharmacological means\". Written for academic target assessment; used as prompts only.",
+   "status": "VERIFIED",
+   "passage_ids": [
+    "VP-F-164",
+    "VP-F-165",
+    "VP-F-166",
+    "VP-F-167",
+    "VP-F-168",
+    "VP-F-174"
+   ]
+  },
+  {
+   "id": "ARRIVE-FULL-REPORT",
+   "kind": "reporting_check",
+   "source": "F5",
+   "passage": "ARRIVE 2.0, opened 9 Nov 2026: the Essential 10 \"describes information that is the basic minimum to include in a manuscript, as without this information, reviewers and readers cannot confidently assess the reliability of the findings presented\" (VP-F-023); the guidelines are \"a checklist of the items that should be included in any manuscript that reports in vivo experiments\" (VP-F-024). The items are graded on the full report. That an item missing from a summary (slide, abstract, poster, deck, notes) is not assessable rather than not reported is the plugin's engineering rule F-ENG2 (skill rule F-R3): a summary is not the report the checklist applies to.",
+   "status": "VERIFIED",
+   "passage_ids": [
+    "VP-F-023",
+    "VP-F-024"
+   ]
+  }
+ ]
+}

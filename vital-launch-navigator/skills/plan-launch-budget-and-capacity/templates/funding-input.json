@@ -1,0 +1,20 @@
+{
+  "sponsor": "[name]",
+  "finance_owner": "[name]",
+  "currency": "[team-stated]",
+  "total_budget": 0,
+  "gates": [
+    {
+      "id": "[gate]",
+      "name": "[name]"
+    }
+  ],
+  "tranches": [
+    {
+      "gate": "[gate]",
+      "amount": 0,
+      "release_rule": "[text]",
+      "rule_set_by": "[name]"
+    }
+  ]
+}

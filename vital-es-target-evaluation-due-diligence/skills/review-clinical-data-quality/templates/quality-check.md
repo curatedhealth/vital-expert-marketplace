@@ -1,0 +1,21 @@
+# Quality check (before human sign)
+
+- [ ] Every claim-bearing row has a source, rule id, or `[CHECK]`/`[GAP]`
+- [ ] Offline scripts in `references/tools.md` have been run (or marked not run)
+- [ ] No human-only opinion issued by the agent
+- [ ] Draft guidance labeled draft
+- [ ] Register status UNSIGNED until reviewer.name + reviewer.date
+- [ ] Every rule, threshold, scope limit or number carries [A-Rn], VP-A-..., AG-n or an input locator; nothing cited as "owner ruling" (A-R13)
+- [ ] Flags written with the script's flag_basis text in full (A-R18); other observations under Review notes
+- [ ] No [CHECK] or GAP value used for another figure, date or label; open items say what each blocks (A-R14)
+- [ ] No discount, uplift, multiplier or correction without a source (A-R15); no general-knowledge statement (A-R16)
+- [ ] Every risk-of-bias judgement says "reviewer draft" or "agent draft" (A-R17)
+- [ ] One row per trial with all primary endpoints; replication labels name the other row (A-R11, A-R12)
+- [ ] No skill file name used as a citation; engineering rules cited as [A-ENGn], gates and owners as [A-GOVn] (A-R13)
+- [ ] No evaluative line ("puts ... at risk"); each consequence says what the gap blocks, with its id (A-R16)
+- [ ] Every agent-drafted risk-of-bias domain has a quoted fact and locator in domain_basis (A-R17)
+- [ ] EXTERNAL_CONTROL_CAUTION quotes VP-A-120, VP-A-121 and VP-A-122 whole (A-R4)
+- [ ] US precedent records endpoint_type; a clinical endpoint is "false, clinical endpoint" (A-R20)
+- [ ] FM-01 sets any supplied probability beside VP-A-072 and VP-A-074 with phase match stated (A-R22); FM-04 cites the passage for each route named (A-R23)
+- [ ] Conflicting figures: the study report's protocol-primary figure is used, the other kept in its own source entry (A-R3)
+- [ ] Dates: both dates with locators and the day count; no date invented or taken from the run date (A-ENG8)

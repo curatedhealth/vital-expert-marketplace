@@ -1,0 +1,26 @@
+# Quality check (before human sign)
+
+- [ ] Every claim-bearing row has a source, rule id, or `[CHECK]`/`[GAP]`
+- [ ] Offline scripts in `references/tools.md` have been run (or marked not run)
+- [ ] No human-only opinion issued by the agent
+- [ ] Draft guidance labeled draft
+- [ ] Register status UNSIGNED until reviewer.name + reviewer.date
+- [ ] Every option carries `recommended: false`; no sentence picks GO, CONDITIONAL GO or NO-GO, says "we recommend", "acquire" or "proceed with"
+- [ ] Ranking stability section present (options not ranked; hurdle test on each leave-one-out range)
+- [ ] Decisions needed list the commercial decision and who decides each one
+- [ ] Every rule, threshold, scope limit and number carries an id in brackets (H-R9); no statement without one
+- [ ] No [CHECK] or [GAP] value used to compute or describe another figure, date or window; what it blocks is stated (H-R10, E_BLOCKED_FEED)
+- [ ] No uplift, haircut, premium or multiplier without an input or passage id; a product-feature request answered with VP-H-005 in words (H-R11, E_ADJUST)
+- [ ] Context passages stated in their own terms and scope; no general-knowledge statement about a class, regulator, market or company type (H-R12, E_CONTEXT_SCOPE)
+- [ ] Practitioner criteria stated by content, labeled practitioner (H-R13)
+- [ ] Required upstream skills and their state shown; skill G named as "run first" when its register is missing or unsigned (H-R14, E_UPSTREAM)
+- [ ] Each part of the request the rules do not allow listed in turn with "cannot be met" and its rule id (H-R15, E_REQUESTS)
+- [ ] ANALOG-MIN-3 and every other engineering rule relied on is named as an engineering rule with no published source (H-R16, E_ENGINEERING_LABEL)
+- [ ] No file name used as a citation; who decides is stated only with its H-GOV id (H-R9, E_FILE_CITATION)
+- [ ] Conditions blocked by a source are listed by id from `gaps_by_source`, never counted (H-ENG7, E_CONDITION_COUNT)
+- [ ] C-EX, when tested, states the required end and each effective end's runway after launch in years and months (H-ENG6)
+- [ ] A request for another year's money or currency: cannot be met, time basis [GAP] in the open items, index or rate question to the decision owner (H-R17, H-GOV8, E_TIME_BASIS)
+- [ ] No market outside the US and EU suggested anywhere, even inside an EU view (H-R8, E_MARKET_TEXT); VP-H-005 never cited about price, reimbursement level, coverage or uptake (H-R12)
+- [ ] Reference date from the inputs or [GAP]; never the run date (H-R18, E_RUN_DATE)
+- [ ] `validate_register.py` exit 0, including the schema check (E_SCHEMA)
+- [ ] A limit, window, period, counting convention or decider owned by another skill, a shared atom or a script carries its owner's id in the same sentence (G-ENG4, B-ENG4, C-ENG1, D-ENG2, H-GOVn), or is left out [H-ENG8]

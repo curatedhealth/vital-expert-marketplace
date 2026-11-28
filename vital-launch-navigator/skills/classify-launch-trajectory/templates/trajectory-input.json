@@ -1,0 +1,4 @@
+{"outcome_definition": {"text": "", "frozen_before_launch": false, "frozen_by": ""},
+ "benchmarks": {"breadth_pct": null, "return_writing_pct": null, "depth_pct": null, "depth_min_patients": null, "set_by": ""},
+ "counts": {"priority_targets": null, "targets_prescribing": null, "writers": null, "writers_writing_again": null, "writers_at_min_patients": null, "depth_min_patients_used": null},
+ "classification": null}

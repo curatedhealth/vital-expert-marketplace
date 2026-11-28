@@ -1,0 +1,7 @@
+{"settings": {"set_by": "", "required_items": [], "premortem_gates": [], "red_team_gates": []},
+ "gate": {"code": "", "decision_on_the_table": "", "decider": "", "panel": [], "framework_ref": "",
+          "pack": {"<item the team listed>": {"present": false, "ref": ""}},
+          "scores_locked_before_discussion": null,
+          "verdict": null, "verdict_by": "",
+          "dissent": {"person_name": "", "text": ""},
+          "conditions": [{"action": "", "owner": "", "closure_evidence": "", "deadline_set_by_team": ""}]}}

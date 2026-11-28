@@ -1,0 +1,109 @@
+{
+ "description": "Verbatim passages the skill relies on. External passages were extracted locally from raw bytes fetched with curl; LEX passages are quoted from the team LEX note files (class V).",
+ "skill": "prepare-go-no-go",
+ "checked_on": "2026-11-08",
+ "passages": [
+  {
+   "id": "VP-E-001",
+   "source_id": "IQVIA blog, Modern Launch: The New Playbook for Brand Commercialization in Pharma (Greenwalt and Lasky)",
+   "kind": "external",
+   "section": "Optimized launch investment (budget section)",
+   "page": null,
+   "text": "Cutting funding or scaling back promotional efforts at the 12-month mark, especially those based on outdated performance expectations, can be fatal.",
+   "url": "https://www.iqvia.com/ar-ae/locations/united-states/blogs/2025/10/modern-launch-the-new-playbook-for-brand-commercialization-in-pharma",
+   "access_date": "2026-11-08",
+   "access_method": "curl raw HTML",
+   "cue": "none"
+  },
+  {
+   "id": "VP-E-002",
+   "source_id": "IQVIA blog, Modern Launch: The New Playbook for Brand Commercialization in Pharma (Greenwalt and Lasky)",
+   "kind": "external",
+   "section": "Invest strategically",
+   "page": null,
+   "text": "Invest strategically: Don’t cut funding prematurely, rather align spend with uptake curves, market dynamics, and stage investment based upon milestones.",
+   "url": "https://www.iqvia.com/ar-ae/locations/united-states/blogs/2025/10/modern-launch-the-new-playbook-for-brand-commercialization-in-pharma",
+   "access_date": "2026-11-08",
+   "access_method": "curl raw HTML",
+   "cue": "none"
+  },
+  {
+   "id": "VP-L-001",
+   "source_id": "LEX Notion page \"P1 — Strategy & Value Ambition · Service Specification\" (https://app.notion.com/p/32d345b0299e8126ac51fda9a93ec516)",
+   "kind": "LEX",
+   "section": "G1 gate (illustrative), hard stops",
+   "page": null,
+   "text": "explicitly defined per engagement (no invented thresholds)",
+   "url": "https://app.notion.com/p/32d345b0299e8126ac51fda9a93ec516",
+   "access_date": "2026-11-08",
+   "access_method": "LEX note file",
+   "cue": "none",
+   "note": "Quoted from the LEX note file under docs/claude-project/launch-navigator/inputs; class V, an example or method detail, never an external method source."
+  },
+  {
+   "id": "VP-L-002",
+   "source_id": "LEX Notion page \"LEX - Layer 5: Organisational Intelligence\" (https://app.notion.com/p/325345b0299e80e8bc2adbf1fb67de75)",
+   "kind": "LEX",
+   "section": "Bias mitigation implementation (L5 version), G4 challenge question",
+   "page": null,
+   "text": "Should we launch? What's our Plan B?",
+   "url": "https://app.notion.com/p/325345b0299e80e8bc2adbf1fb67de75",
+   "access_date": "2026-11-08",
+   "access_method": "LEX note file",
+   "cue": "none",
+   "note": "Quoted from the LEX note file under docs/claude-project/launch-navigator/inputs; class V, an example or method detail, never an external method source."
+  },
+  {
+   "id": "VP-L-003",
+   "source_id": "LEX Notion page \"LEX - System Layer — Organisational Intelligence\" (legacy) (https://app.notion.com/p/32d345b0299e805eb766c73b31783b1b)",
+   "kind": "LEX",
+   "section": "Gate Decision Protocol, hard stops, G4",
+   "page": null,
+   "text": "FDA not approved → delay launch",
+   "url": "https://app.notion.com/p/32d345b0299e805eb766c73b31783b1b",
+   "access_date": "2026-11-08",
+   "access_method": "LEX note file",
+   "cue": "none",
+   "note": "LEX hard-stop prompt; conflicts with the same gate on another LEX page (C-LEX-07). Shown as a prompt only."
+  },
+  {
+   "id": "VP-L-004",
+   "source_id": "LEX Notion page \"System Layer — Launch Operating Framework · Service Specification\" (legacy) (https://app.notion.com/p/32d345b0299e81aab202c056a792cca7)",
+   "kind": "LEX",
+   "section": "Gate exit criteria and hard stops, G4",
+   "page": null,
+   "text": "Supply not at 120% → no launch",
+   "url": "https://app.notion.com/p/32d345b0299e81aab202c056a792cca7",
+   "access_date": "2026-11-08",
+   "access_method": "LEX note file",
+   "cue": "none",
+   "note": "LEX hard-stop prompt; conflicts with another LEX page (C-LEX-07). The number is a LEX example and never a default."
+  },
+  {
+   "id": "VP-L-005",
+   "source_id": "LEX Notion page \"LEX - System Layer — Organisational Intelligence\" (legacy) (https://app.notion.com/p/32d345b0299e805eb766c73b31783b1b)",
+   "kind": "LEX",
+   "section": "Gate Decision Protocol, conditional proceed, G4",
+   "page": null,
+   "text": "conditional proceed with mitigation plan",
+   "url": "https://app.notion.com/p/32d345b0299e805eb766c73b31783b1b",
+   "access_date": "2026-11-08",
+   "access_method": "LEX note file",
+   "cue": "none",
+   "note": "Quoted from the LEX note file under docs/claude-project/launch-navigator/inputs; class V, an example or method detail, never an external method source."
+  },
+  {
+   "id": "VP-L-006",
+   "source_id": "LEX Notion page \"LEX - Outcome-Driven Launch Excellence Framework (LEX Framework v3.3)\" (https://www.notion.so/325345b0299e80df8f81c6fd2ad1f753)",
+   "kind": "LEX",
+   "section": "Gate exits, G4",
+   "page": null,
+   "text": "Compliance gates clear GMP/GDP audit ready serialisation validated",
+   "url": "https://www.notion.so/325345b0299e80df8f81c6fd2ad1f753",
+   "access_date": "2026-11-08",
+   "access_method": "LEX note file",
+   "cue": "none",
+   "note": "LEX hard-stop prompt only."
+  }
+ ]
+}

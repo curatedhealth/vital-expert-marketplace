@@ -1,0 +1,68 @@
+{
+ "description": "Verbatim passages registered for build-launch-scenarios. External passages were quoted from raw pages fetched with curl and extracted locally; LEX passages are quoted from the extraction notes and are class V (asserted by a document), never external method evidence.",
+ "skill": "build-launch-scenarios",
+ "checked_on": "8 November 2026",
+ "passages": [
+  {
+   "id": "VP-E-001",
+   "source_id": "PMLive (Uptake), Lopez, \"The secrets of the pharmaceutical launch A-team\", 1 November 2024",
+   "kind": "external",
+   "section": "The vital role of scenario planning",
+   "page": null,
+   "text": "Another important finding is the concerning trend of inadequate scenario planning in many organisations. With 47% of respondents rating their capabilities as ‘Foundational’, it’s clear that numerous teams are not fully prepared for varying market conditions or unexpected challenges.",
+   "url": "https://pmlive.com/blogs/the-secrets-of-the-pharmaceutical-launch-a-team/",
+   "access_date": "8 November 2026",
+   "access_method": "curl raw HTML, text extracted with html.parser",
+   "cue": "none",
+   "note": "Vendor first-party benchmark (LExLevel Pulse); sample size not stated on the page; the page does not rank scenario planning against the other levers."
+  },
+  {
+   "id": "VP-E-002",
+   "source_id": "BioPharma Dive, \"Why Novartis' new heart med could reverse slow start\", 17 June 2016",
+   "kind": "external",
+   "section": "Negotiating with payers",
+   "page": null,
+   "text": "Six months after launch, Entresto still had not cracked many formularies, as payers now increasingly wait at least six months before covering new specialty drugs.",
+   "url": "https://www.biopharmadive.com/news/why-novartis-new-heart-med-could-reverse-slow-start/421149",
+   "access_date": "8 November 2026",
+   "access_method": "curl raw HTML, text extracted with html.parser",
+   "cue": "none"
+  },
+  {
+   "id": "VP-E-003",
+   "source_id": "pharmaphorum, Hargreaves, \"Aduhelm and an expensive failure to launch\", 26 March 2024",
+   "kind": "external",
+   "section": "Introduction",
+   "page": null,
+   "text": "For Biogen, this led to questions over the approval and eventually a lack of coverage of the treatment, leading to low sales.",
+   "url": "https://pharmaphorum.com/market-access/aduhelm-and-expensive-failure-launch",
+   "access_date": "8 November 2026",
+   "access_method": "curl raw HTML, text extracted with html.parser",
+   "cue": "none"
+  },
+  {
+   "id": "VP-L-001",
+   "source_id": "LEX Notion page \"P1 — Strategy & Value Ambition · Service Specification\" (https://app.notion.com/p/32d345b0299e8126ac51fda9a93ec516)",
+   "kind": "LEX",
+   "section": "Delivery blueprint, failure modes if steps skipped",
+   "page": null,
+   "text": "\"Scenarios exist but are disconnected from operating choices and monitoring thresholds\"",
+   "url": "https://app.notion.com/p/32d345b0299e8126ac51fda9a93ec516",
+   "access_date": "8 November 2026",
+   "access_method": "LEX note file (inputs/notion_p1_p2_notes.md)",
+   "cue": "none"
+  },
+  {
+   "id": "VP-L-002",
+   "source_id": "LEX Notion page \"LEX - Offering - P1 - Strategy & Value Ambition\" (https://app.notion.com/p/fdcc338d9d7341a0a03bea0af88b22e6)",
+   "kind": "LEX",
+   "section": "METHOD, Scenario Architecture P10/P50/P90",
+   "page": null,
+   "text": "Three probabilistic scenarios with full parameter transparency; every downstream practice knows which scenario it plans for and \"what it would take to move between them\".",
+   "url": "https://app.notion.com/p/fdcc338d9d7341a0a03bea0af88b22e6",
+   "access_date": "8 November 2026",
+   "access_method": "LEX note file (inputs/notion_p1_p2_notes.md)",
+   "cue": "none"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "triggers": [
+  {
+   "rule_id": "<id>",
+   "asset": "<asset>",
+   "metric": "<metric>",
+   "detector": "threshold_above | threshold_below | event",
+   "limit": null,
+   "limit_set_by": "<named person>",
+   "window": null,
+   "severity": "watch | act | escalate",
+   "response": {
+    "owner": "<named person>",
+    "forum": "<forum>"
+   },
+   "arc": "arc1 | arc2 | none",
+   "route": "commercial | pv",
+   "source": "<feed or cited rule>",
+   "assumption_link": "<register id or empty>"
+  }
+ ],
+ "readings": {
+  "<rule_id>": [
+   "oldest",
+   "...",
+   "newest"
+  ]
+ },
+ "note": "Template only. Every value is entered by the team; the script supplies no default."
+}

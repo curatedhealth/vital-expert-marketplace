@@ -1,0 +1,49 @@
+{
+  "name": "vital-es-financial-modeling-and-valuation",
+  "version": "0.4.0",
+  "description": "Financial Modeling & Valuation (CF-01.02.02). Nine skills, a valuation summary and a Target Evaluation 0.3.0 adapter. Draft. Result of record 0.4.0 (11 November 2026): 5 of 9 skills pass all seven pass-bar items. Fail: build-dcf-model, calculate-risk-adjusted-npv, analyze-valuation-sensitivity, synthesize-market-standard-terms (known limits). Reviewer Hicham Naim; practitioner review not yet done. Ranges only; no fairness view, recommendation or adopted valuation.",
+  "author": {
+    "name": "Vital.Expert",
+    "url": "https://vital.expert"
+  },
+  "license": "Proprietary",
+  "release_state": "Draft",
+  "tier": "Standard",
+  "tier_proof_status": "draft_result_of_record_0_4_0_5_of_9_pass_reviewer_hicham_naim_review_pending",
+  "capability_code": "CF-01.02.02",
+  "domain": "enterprise_strategy_portfolio",
+  "depends_on": [
+    "vital-core-atoms",
+    "vital-es-target-evaluation-due-diligence"
+  ],
+  "skills": "./skills",
+  "keywords": [
+    "valuation",
+    "financial-modeling",
+    "rnpv",
+    "dcf",
+    "deal-terms",
+    "pharma-bd",
+    "vital",
+    "CF-01.02.02"
+  ],
+  "generated_by": "scripts/due_diligence/valuation/build_kit.py (kit generator; not produced by the capability factory)",
+  "userConfig": {
+    "navigator_key": {
+      "type": "string",
+      "title": "Ontology Navigator key",
+      "description": "The vont_ key from your VITAL purchase. The host sends it only to mcp.vital.expert. Optional for offline script-first runs.",
+      "required": false,
+      "sensitive": true
+    },
+    "verify_key": {
+      "type": "string",
+      "title": "VITAL Verify key",
+      "description": "Optional vvfy_ / verify key for qualify_source / check_claim. Omit for offline-only runs.",
+      "required": false,
+      "sensitive": true
+    }
+  },
+  "displayName": "Deal Valuation",
+  "icon": "./icon.png"
+}

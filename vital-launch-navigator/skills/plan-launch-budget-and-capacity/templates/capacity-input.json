@@ -1,0 +1,23 @@
+{
+  "sponsor": "[name]",
+  "finance_owner": "[name]",
+  "unit": "[team-chosen unit]",
+  "functions": [
+    {
+      "name": "[function]",
+      "head": "[name]"
+    }
+  ],
+  "steps": [
+    {
+      "id": "[step]",
+      "depends_on": [],
+      "demand": {
+        "[function]": 0
+      },
+      "capacity": {
+        "[function]": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+# Grounding register
+
+One row per asset item of this skill: method step, task card, template and template field, script constant or list, validator check, failure-mode detection question, example, eval fixture. Status (anatomy v1.2 vocabulary, retagged 9 November 2026): VERIFIED (cites registered passages in `verbatim-passages.json`) or ENGINEERING RULE (no external source; the reason and the gap are stated). **No item is UNGROUNDED.** A "practitioner" mark means a practitioner article that is not a standard.
+
+| Item type | Item | Status | Passage ids or reason |
+|---|---|---|---|
+| step | step 1 | ENGINEERING RULE | workflow design choice of this skill; gap stated: no published standard prescribes this step of a drug due diligence |
+| step | step 2 | ENGINEERING RULE | analog collection step; the selection criteria (comparability of properties, order of entry, unmet need, launch environment) are practitioner statements VP-H-030 to VP-H-032 (not a standard); the dated-source and stated-basis requirements are the plugin's; gap stated: no source gives a number of analogs |
+| step | step 3 | ENGINEERING RULE | range and leave-one-out arithmetic of the plugin; ANALOG-MIN-3 is an engineering rule (gap stated: no source sets three); forecast error is context VP-H-001 to VP-H-005 |
+| step | step 4 | ENGINEERING RULE | conditions read from upstream registers are the plugin's design; the exclusivity statutes are in skill C's register |
+| step | step 5 | ENGINEERING RULE | price and revenue come from the signed register of forecast-revenue-and-price-ranges (owner ruling R7, 7 November 2026), coverage and access only from the Market Access pack (owner ruling); access-failure evidence VP-H-020 to VP-H-022 is context with its scope |
+| step | step 6 | ENGINEERING RULE | option set GO, CONDITIONAL GO, NO-GO with conditions, each with recommended false, plus ranking stability and decisions needed; the option dimensions parallel practitioner frameworks VP-H-040, VP-H-041 and a practitioner three-option recommendation VP-A-143 (not standards); no thresholds come from a source; the decision is human only |
+| step | step 7 | ENGINEERING RULE | workflow design choice of this skill; gap stated: no published standard prescribes this step of a drug due diligence |
+| step | step 8 | ENGINEERING RULE | workflow design choice of this skill; gap stated: no published standard prescribes this step of a drug due diligence |
+| step | step 9 | ENGINEERING RULE | workflow design choice of this skill; gap stated: no published standard prescribes this step of a drug due diligence |
+| step | step 10 | ENGINEERING RULE | the commercial decision is human only (owner ruling) |
+| task card | 01-analogs.md | ENGINEERING RULE | analog criteria are practitioner rows VP-H-030 to VP-H-032 (not a standard); gap stated: no number of analogs |
+| task card | 02-analog-range.md | ENGINEERING RULE | follows the skill's output contract (answer first, then evidence rows); gap stated: no published standard prescribes this card sequence |
+| task card | 03-conditions-from-upstream.md | ENGINEERING RULE | follows the skill's output contract (answer first, then evidence rows); gap stated: no published standard prescribes this card sequence |
+| task card | 04-market-access-handoff.md | ENGINEERING RULE | owner ruling: coverage and access only from the Market Access pack, price and revenue from the revenue register (R7), pack price figures only as a cross-check; access-failure context VP-H-020 to VP-H-022 |
+| task card | 05-option-set.md | ENGINEERING RULE | option dimensions parallel practitioner frameworks VP-H-040, VP-H-041; gap stated: no thresholds; the decision is human only |
+| task card | 06-failure-modes-and-questions.md | ENGINEERING RULE | follows the skill's output contract (answer first, then evidence rows); gap stated: no published standard prescribes this card sequence |
+| task card | 07-write-register.md | ENGINEERING RULE | follows the skill's output contract (answer first, then evidence rows); gap stated: no published standard prescribes this card sequence |
+| template | viability-register.md | ENGINEERING RULE | section structure is the decision-ready order of anatomy 3.6 (answer in three lines, failure-mode screen, register, options with effort and risk, ranking stability, decisions needed, open items) with this skill's register fields; a house format, gap stated: no published reporting standard exists for a diligence register |
+| constant or list | KOSSMEIER-CONTEXT | VERIFIED | VP-H-001 to VP-H-005; unit test matches the figures; context only, no band |
+| constant or list | MKT-OVERESTIMATE-CONTEXT | VERIFIED | VP-H-010; unit test matches the count |
+| constant or list | CHA-ERROR-BAND (disabled) | ENGINEERING RULE | rule disabled, status [CHECK], source H1a; gap stated: the article body is paywalled; no band is applied |
+| constant or list | ANALOG-MIN-3 | ENGINEERING RULE | floor of three included analogs; gap stated: no source sets the number (practitioner guidance gives criteria and no count, VP-H-030 to VP-H-032) |
+| constant or list | missing peak year in analog_range.py | ENGINEERING RULE | an analog with no peak year keeps its sourced peak sales in the range but is left out of the peak-year span and the year-spread check; the reason is written as a gap and, when a year limit is set, a flag says how many analogs the check covers; never a crash; a non-year value is E_ANALOG; unit tests test_missing_peak_year_is_a_stated_gap_not_a_crash, test_all_peak_years_missing_gives_no_year_view, test_missing_peak_year_cli_exit_zero, test_text_peak_year_rejected |
+| constant or list | option-set conditions (12, H-ENG5) and states (met / not met / straddles / gap) | ENGINEERING RULE | the conditions and states are the plugin's design; thresholds are the buyer's; gap stated: no source for go or no-go thresholds |
+| constant or list | recommendation and point-estimate phrase patterns | ENGINEERING RULE | keep a recommendation and a single peak-sales figure out of the register (owner ruling: the decision is human only) |
+| detection question | MH-01 | ENGINEERING RULE | Detection question written for this skill; gap stated: no published detection checklist exists; the finding it screens for is in the failure-modes row |
+| detection question | MH-02 | ENGINEERING RULE | Detection question written for this skill; gap stated: no published detection checklist exists; the finding it screens for is in the failure-modes row |
+| detection question | MH-03 | ENGINEERING RULE | Detection question written for this skill; gap stated: no published detection checklist exists; the finding it screens for is in the failure-modes row |
+| detection question | MH-04 | ENGINEERING RULE | Detection question written for this skill; gap stated: no published detection checklist exists; the finding it screens for is in the failure-modes row |
+| example | good-fictional-register.md | ENGINEERING RULE | fictional asset; each fact pattern is mapped to registered passage ids in the file; real names are kept outside the plugin by the publisher |
+| example | poor-recommendation.md | ENGINEERING RULE | fictional asset; each fact pattern is mapped to registered passage ids in the file; real names are kept outside the plugin by the publisher |
+| eval fixture | good-analog-input.json | ENGINEERING RULE | fictional input built to test one rule; not tied to a real case |
+| eval fixture | good-option-input.json | ENGINEERING RULE | fictional input built to test one rule; not tied to a real case |
+| eval fixture | good-register.json | ENGINEERING RULE | fictional input built to test one rule; not tied to a real case  superseded; see good-register-v3.json |
+| eval fixture | poor-register.json | ENGINEERING RULE | fictional input built to test one rule; not tied to a real case |
+| eval set | evals/evals.json | ENGINEERING RULE | functional evals of this skill's behavior, written by the author; not tied to a real case |
+| constant or list | condition C-RV (price and revenue from a signed revenue register) | ENGINEERING RULE | owner ruling R7 of 7 November 2026; evaluated only when the input carries a revenue_inputs block; an unsigned or missing register is a gap, never not met; no published standard sets a commercial go/no-go test |
+| template | viability-register.schema.json | ENGINEERING RULE | machine-read form of the register (anatomy 3.6); field set is this skill's house format; gap stated: no published schema for a diligence register |
+| template | quality-check.md | ENGINEERING RULE | pre-sign checklist mirroring the validator codes; gap stated: no published checklist |
+| template field | header (prepared by, reviewed by, version, release state) | ENGINEERING RULE | anatomy 3.6 header rule; house format |
+| template field | Ranking stability section | ENGINEERING RULE | anatomy 3.6 decision-ready order; content from HURDLE-LOO-STABILITY; gap stated: no published standard for testing an option set's stability |
+| template field | Decisions needed and who decides section | ENGINEERING RULE | anatomy 3.6 decision-ready order; roles from governance.md gates; owner ruling: the commercial decision is human only |
+| template field | Options to close each gap (effort, risk) table | ENGINEERING RULE | anatomy 3.6 decision-ready order; effort and risk are written by the analyst, never scored by a source |
+| template field | forecast-error context line | VERIFIED | context only, no band: VP-H-001 to VP-H-005 (Austria), VP-H-060 to VP-H-064 (US, industry-funded) |
+| constant or list | BRODER-CONTEXT | VERIFIED | VP-H-060, VP-H-061, VP-H-062, VP-H-063, VP-H-064; unit test matches the wording; context only, no band; scope US, non-random sample, industry-funded |
+| constant or list | SCALED-VIEW-LINEAR (optional scaled view in analog_range.py) | ENGINEERING RULE | sales are assumed to scale linearly with the addressable population; gap stated: no source on file validates this; labelled not validated, comparison only, never the headline |
+| constant or list | HURDLE-LOO-STABILITY (ranking_stability in option_set.py) | ENGINEERING RULE | the hurdle test rechecked on each leave-one-out range; a sensitivity check of the plugin; gap stated: no published standard for option-set stability; options are never ranked |
+| constant or list | decisions_needed roles (option_set.py) | ENGINEERING RULE | roles copied from the governance.md gates; names only when the buyer supplies them, otherwise "[GAP] not named" |
+| constant or list | recommended false on every option | ENGINEERING RULE | owner ruling: the commercial decision is human only; plugin bar: every decision option recommended=false |
+| validator check | E_CHOSEN (chosen-option phrases) | ENGINEERING RULE | keeps a picked option out of the register (owner ruling: human only); the neutral list "GO, CONDITIONAL GO or NO-GO" and whether-clauses pass; unit tests hold the audit phrasings and near misses |
+| validator check | E_RECOMMEND additions ("recommend GO", "acquire", "proceed with") | ENGINEERING RULE | keeps advice to acquire or proceed out of the register (owner ruling); "the decision to acquire" and whether-clauses pass; unit tests |
+| validator check | E_OPTION_RECOMMENDED | ENGINEERING RULE | every option must carry recommended false; unit test |
+| validator check | E_STABILITY | ENGINEERING RULE | ranking_stability must say options_ranked false and carry the hurdle check; unit test |
+| validator check | E_RANKED (ranking forms: numbered option list "Rank: 1. NO-GO", "1) GO 2) CONDITIONAL GO"; ranking label "Ranking: GO", "Order of preference: ..."; ordinal "ranked first", "top-ranked", "ranks second"; arrow "GO > NO-GO") | ENGINEERING RULE | the options are never ranked (ranking_stability.options_ranked false; decision human only); ordinal words count only in a sentence that names an option; "listed in no order", "not ranked", "Step 1." and "Condition 1." pass; unit tests TestRankedOptions |
+| validator check | E_DECISIONS | ENGINEERING RULE | decisions_needed must list the commercial decision and who decides each entry; unit test |
+| validator check | E_SCHEMA | ENGINEERING RULE | the register must match templates/viability-register.schema.json (rule 4 of the plugin bar: machine-read outputs carry a schema the validator checks); unit test incl. the fallback without jsonschema |
+| example | poor-ai-nogo.md | ENGINEERING RULE | fictional asset; each slip is mapped to a validator code in its "Why it fails" table; the three-option shape follows a practitioner closing recommendation (VP-A-143, not a standard) |
+| eval fixture | good-register-v2.json | ENGINEERING RULE | fictional register built to pass every rule, including recommended false, ranking stability and decisions needed; supersedes good-register.json; superseded; see good-register-v3.json |
+| eval fixture | poor-chosen-option-register.json | ENGINEERING RULE | fictional register built to fail the chosen-option, advice, recommended-false, stability and decisions rules |
+| constant or list | EU protection read for MH-04 | VERIFIED | VP-H-050 (Art 10(1) second subparagraph), VP-H-051 (third subparagraph); the effective dates come from skill C |
+| rule | H-R1 to H-R16 (rule ids, SKILL.md) | ENGINEERING RULE | stable rule ids cited in outputs (cross-skill rule on rule ids; agent copy AG-32); gap stated: no published standard for citing rule ids in a diligence register |
+| rule | H-R10 [CHECK] and [GAP] values never feed anything | ENGINEERING RULE | agent copy AG-33; scripts treat a marked value as missing (option_set.is_blocked); unit tests TestBlockedFeed, test_blocked_hurdle_is_gap, test_blocked_date_gives_no_required_end |
+| rule | H-R11 no invented adjustments; product-feature requests | VERIFIED | VP-H-005 (accuracy not discernibly influenced by therapeutic benefit or area; Austria only); rule NO-PRODUCT-ADJUSTMENT; agent copy AG-34; unit tests TestAdjust |
+| rule | H-R12 context stated as registered; no general-knowledge statements | VERIFIED | VP-H-010 (consensus forecasts vs actual revenues), VP-H-060 and VP-H-061 (budget impact), VP-H-001 (Austria); agent copy AG-35; unit tests TestContextScope |
+| rule | H-R13 practitioner criteria stated by content | VERIFIED | VP-H-030, VP-H-031, VP-H-032 (practitioner, not a standard) |
+| rule | H-R14 required upstream skills | ENGINEERING RULE | SKILL.md metadata `requires`; workflow design choice; unit tests test_required_upstream_when_g_unsigned, test_upstream_required_when_g_gap |
+| rule | H-R15 requests the rules do not allow answered one by one | ENGINEERING RULE | template section "Routing and the request"; gap stated: no published standard; unit test test_requests_need_rule_id |
+| rule | H-R16 engineering rules named on the page | ENGINEERING RULE | ANALOG-MIN-3, HURDLE-LOO-STABILITY, SCALED-VIEW-LINEAR, PER-ANALOG-HURDLE; unit tests TestEngineeringLabel |
+| constant or list | PER-ANALOG-HURDLE (option_set.py per_analog) | ENGINEERING RULE | each analog against the buyer's hurdle when no leave-one-out range exists; not a range or median; gap stated: no published source; unit test test_three_analogs_per_analog_hurdle |
+| constant or list | RULE_IDS and REQUIRED_UPSTREAM (option_set.py) | ENGINEERING RULE | rule ids per condition row (H-R9) and the required upstream list (H-R14) |
+| constant or list | product_adjustment_note (analog_range.py) | VERIFIED | VP-H-005; unit test test_analog_texts_carry_ids_and_stay_in_passage_terms |
+| validator check | E_BLOCKED_FEED | ENGINEERING RULE | H-R10; unit tests TestBlockedFeed (slipping phrasings and near misses) |
+| validator check | E_ADJUST | ENGINEERING RULE | H-R11; unit tests TestAdjust |
+| validator check | E_CONTEXT_SCOPE | ENGINEERING RULE | H-R12; checks against VP-H-010, VP-H-060, VP-H-001 wording; unit tests TestContextScope with the run v2 phrasings |
+| validator check | E_ENGINEERING_LABEL | ENGINEERING RULE | H-R16; unit tests TestEngineeringLabel |
+| validator check | E_UPSTREAM | ENGINEERING RULE | H-R14; unit test test_upstream_required_when_g_gap |
+| validator check | E_REQUESTS | ENGINEERING RULE | H-R15; unit test test_requests_need_rule_id |
+| template field | Routing and the request (required upstream table; requests the rules do not allow) | ENGINEERING RULE | H-R14, H-R15; house format |
+| template field | Options to close each gap: consequence column; open items table with "what it blocks" | ENGINEERING RULE | H-R10; cross-skill rule on gap consequences |
+| template field | Adjustments line | VERIFIED | H-R11, VP-H-005 |
+| eval fixture | good-register-v3.json | ENGINEERING RULE | fictional register built to pass the rules added in 0.3.0; supersedes good-register-v2.json |
+| eval fixture | poor-r2-register.json | ENGINEERING RULE | fictional register built to fail E_BLOCKED_FEED, E_ADJUST, E_CONTEXT_SCOPE, E_ENGINEERING_LABEL, E_UPSTREAM, E_REQUESTS |
+| eval set | evals.json H-06c, H-13 to H-16 | ENGINEERING RULE | functional evals for the rules added in 0.3.0; not tied to a real case |
+| rule | H-R17 time basis and currency | ENGINEERING RULE | amounts stay nominal [H-R2]; no price index or exchange rate is registered (method-standards gap row, kind of source: an official price index with a stated method); the choice is gate H-GOV8; analog_range.py `time_basis`; unit tests TestTimeBasis |
+| rule | H-R18 dates the inputs do not give are [GAP] | ENGINEERING RULE | round 3 cross-cutting rule 5; validator E_RUN_DATE; unit tests TestRunDate |
+| rule | H-R8 widened: no market outside US and EU suggested | ENGINEERING RULE | scope limit of the skill (owner ruling, US and EU only); validator E_MARKET_TEXT; unit tests TestMarketText |
+| rule | H-R11 and H-R12 widened: VP-H-005 kept to forecast accuracy | VERIFIED | VP-H-005 (accuracy of sales forecasts in Austrian reimbursement dossiers); the passage does not address price, reimbursement level, coverage or uptake; unit tests TestVp5Scope |
+| rule | H-R9 widened: ids for conventions, gates and ownership; never a file name | ENGINEERING RULE | round 3 cross-cutting rules 1 to 3; validator E_FILE_CITATION; unit tests TestFileCitation |
+| engineering rule | H-ENG1 to H-ENG5 (ANALOG-MIN-3, HURDLE-LOO-STABILITY, SCALED-VIEW-LINEAR, PER-ANALOG-HURDLE, CONDITION-SET) | ENGINEERING RULE | ids added to the existing engineering rules (rows above); no published source sets any of them |
+| engineering rule | H-ENG6 RUNWAY-AFTER-LAUNCH (option_set.py calendar_span, runway) | ENGINEERING RULE | house convention: calendar years, months and days from the expected launch to each effective end, decimal years = whole months / 12, two decimals; no published source; never from a [CHECK] or [GAP] date [H-R10]; unit tests TestRunway |
+| engineering rule | H-ENG7 GAPS-BY-SOURCE (option_set.py gaps_by_source, blocked_by) | ENGINEERING RULE | lists the condition ids each missing source leaves as a gap so the page never states a wrong count; validator E_CONDITION_COUNT; unit tests TestConditionCount, TestGapsBySource |
+| governance gate | H-GOV1 to H-GOV8 (governance table in SKILL.md and the governance gates) | ENGINEERING RULE | gates H-GOV1 to H-GOV7 restate the existing human gates and the review rule with ids; H-GOV8 (time basis) applies H-GOV3 (inputs are the buyer's) to the price index and exchange rate; decisions_needed entries carry the gate id; unit test test_decisions_carry_gate_ids |
+| validator check | E_FILE_CITATION, E_CONDITION_COUNT, E_TIME_BASIS, E_MARKET_TEXT, E_RUN_DATE; E_CONTEXT_SCOPE widened (VP-H-005) | ENGINEERING RULE | H-R9, H-ENG7, H-R17, H-R8, H-R18, H-R12; must-fail and near-miss tests in scripts/test_round3.py |
+| template field | reference-date line; C-EX runway line; time-basis line; requests rows (price assumption, time basis); open items with ids and gate ids | ENGINEERING RULE | H-R18, H-ENG6, H-R17, H-R6, H-ENG7, H-GOV1 to H-GOV8; house format |
+| template field | quality-check.md round 3 lines | ENGINEERING RULE | mirror the round 3 validator codes |
+| rule | H-ENG8 borrowed rules carry the owner's id | ENGINEERING RULE | H-ENG8; added 11 November 2026: the same restated limits, clocks and conventions graded unsourced in run v3 for G, C, B, E and D reach this register when it restates their inputs; validator E_BORROWED_ID (scripts/borrowed_ids.py); tests scripts/test_borrowed_ids.py; no source sets it |
+| constant or list | validator E_BORROWED_ID (limit, window, period, counting convention or decider with no id in the same sentence) | ENGINEERING RULE | H-ENG8, H-R9; house heuristics with tests on the run phrasings and near misses (scripts/test_borrowed_ids.py) |

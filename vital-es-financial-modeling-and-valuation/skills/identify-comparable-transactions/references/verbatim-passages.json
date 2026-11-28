@@ -1,0 +1,140 @@
+{
+ "register": "verbatim-passages",
+ "built": "2026-11-11",
+ "method": "extracted by scripts/due_diligence/verbatim/build_register.py (spec V_spec.json); whitespace collapsed to single spaces is the only change; ids VP-V-nnn",
+ "skill": "identify-comparable-transactions",
+ "passages": [
+  {
+   "id": "VP-V-020",
+   "source_id": "wipo_market",
+   "source_title": "WIPO. Intellectual Property Valuation in Biotechnology and Pharmaceuticals, chapter 2: The market approach (web publication; a guide, not a standard)",
+   "section": "Market approach, summary",
+   "page": null,
+   "text": "Its strength lies in grounding valuations in real world data, but its usefulness is constrained by the scarcity of publicly available or truly comparable deals, especially for early stage assets.",
+   "url": "https://www.wipo.int/web-publications/intellectual-property-valuation-in-biotechnology-and-pharmaceuticals/en/2-the-market-approach.html",
+   "access_date": "2026-11-07",
+   "cue": "none",
+   "source_text_sha256": "5f7034f44f08eb077d0c335c1410dd74ca9c8d469526696548e692445f07e07a"
+  },
+  {
+   "id": "VP-V-021",
+   "source_id": "wipo_market",
+   "source_title": "WIPO. Intellectual Property Valuation in Biotechnology and Pharmaceuticals, chapter 2: The market approach (web publication; a guide, not a standard)",
+   "section": "Comparing deals",
+   "page": null,
+   "text": "Comparing recent relevant deals is essential because it provides real-world transactional data that reflects the value of similar assets.",
+   "url": "https://www.wipo.int/web-publications/intellectual-property-valuation-in-biotechnology-and-pharmaceuticals/en/2-the-market-approach.html",
+   "access_date": "2026-11-07",
+   "cue": "none",
+   "source_text_sha256": "5f7034f44f08eb077d0c335c1410dd74ca9c8d469526696548e692445f07e07a"
+  },
+  {
+   "id": "VP-V-034",
+   "source_id": "ivs2025",
+   "source_title": "IVSC. International Valuation Standards effective 31 January 2025, RED-LINE EDITION (copy hosted by ICAEW; each registered passage also appears word for word in the January 2022 edition, so it is unchanged text)",
+   "section": "IVS 210 Intangible Assets, market approach",
+   "page": 100,
+   "text": "The guideline transactions method is generally the only market approach method that can be applied to intangible assets.",
+   "url": "https://icaew.com/-/media/corporate/files/technical/corporate-finance/valuation/ivs-effective-31-january-2025-redline-edition.ashx",
+   "access_date": "2026-11-07",
+   "cue": "none",
+   "source_text_sha256": "7b8ed5398c4148cebb7a584f3532d8664fdceaf5149c5c7ac24c3e49e13c8e09"
+  },
+  {
+   "id": "VP-V-035",
+   "source_id": "ivs2025",
+   "source_title": "IVSC. International Valuation Standards effective 31 January 2025, RED-LINE EDITION (copy hosted by ICAEW; each registered passage also appears word for word in the January 2022 edition, so it is unchanged text)",
+   "section": "IVS 103, market approach",
+   "page": 48,
+   "text": "When comparable market information does not relate to the exact or substantially the same asset, the valuer must perform a comparative analysis of qualitative and quantitative similarities and differences between the comparable assets and the subject asset.",
+   "url": "https://icaew.com/-/media/corporate/files/technical/corporate-finance/valuation/ivs-effective-31-january-2025-redline-edition.ashx",
+   "access_date": "2026-11-07",
+   "cue": "must",
+   "source_text_sha256": "7b8ed5398c4148cebb7a584f3532d8664fdceaf5149c5c7ac24c3e49e13c8e09"
+  },
+  {
+   "id": "VP-H-001",
+   "source_id": "kossmeier",
+   "source_title": "Kossmeier A et al. Sales forecasts in reimbursement submission dossiers in Austria. Front Pharmacol 2021 (PMC8414520; CC BY). SCOPE: 102 drugs in Austrian reimbursement applications 2005 to 2014",
+   "section": "Abstract, results",
+   "page": null,
+   "text": "corresponding to a median overestimation of actual sales by 33%. Forecasts of actual sales for 55.9% of all examined products either overestimated actual sales by more than 100% or underestimated them by more than 50%.",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8414520/",
+   "access_date": "2026-11-11",
+   "cue": "re-opened 11 November 2026",
+   "source_text_sha256": "ca711d6d944177b0c574c2fc1ae3f162c37aee7ce24a9f2f3e12380eaa2ad358"
+  },
+  {
+   "id": "VP-H-002",
+   "source_id": "kossmeier",
+   "source_title": "Kossmeier A et al. Sales forecasts in reimbursement submission dossiers in Austria. Front Pharmacol 2021 (PMC8414520; CC BY). SCOPE: 102 drugs in Austrian reimbursement applications 2005 to 2014",
+   "section": "Abstract, conclusion",
+   "page": null,
+   "text": "in Austria were highly inaccurate and were on average too optimistic. This is in line with published results for other jurisdictions and highlights the need for caution when using such forecasts for reimbursement procedures.",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8414520/",
+   "access_date": "2026-11-11",
+   "cue": "re-opened 11 November 2026",
+   "source_text_sha256": "39de5ea2f6d801f68115e097afc7cb654b9e72d40f4b807ac93ec0e940da4e9f"
+  },
+  {
+   "id": "VP-H-010",
+   "source_id": "cha_supp",
+   "source_title": "Cha M, Rifai B, Sarraf P (McKinsey and Company). Pharmaceutical forecasting: throwing darts? Nat Rev Drug Discov 2013, supplementary information (Box S1: data sources and methodology). The article body is behind a paywall and was not read",
+   "section": "Box S1",
+   "page": 1,
+   "text": "Of the 260 drugs used in the analysis above, 54 \u2018outliers\u2019 \u2014drugs whose consensus forecasts were >160% higher than actual revenues \u2014 were excluded from subsequent analyses. Variance in consensus versus actual sales over time.",
+   "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fnrd4127/MediaObjects/41573_2013_BFnrd4127_MOESM32_ESM.pdf",
+   "access_date": "2026-11-11",
+   "cue": "re-opened 11 November 2026",
+   "source_text_sha256": "403bc6f28f7db0591d1ffa6b3d2bf73a4454255fe2aecece15fceebee04b1508"
+  },
+  {
+   "id": "VP-V-040",
+   "source_id": "finra5150",
+   "source_title": "FINRA. Rule 5150 Fairness Opinions (rulebook page)",
+   "section": "Rule 5150(a) Disclosures",
+   "page": null,
+   "text": "If at the time a fairness opinion is issued to the board of directors of a company the member issuing the fairness opinion knows or has reason to know that the fairness opinion will be provided or described to the company's public shareholders, the member must disclose in the fairness opinion:",
+   "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/5150",
+   "access_date": "2026-11-11",
+   "cue": "re-opened 11 November 2026",
+   "source_text_sha256": "aa3056c31c344d0a97f7eafa62ead1b64a6b8524d3bccec464cbf20cd22e33f9"
+  },
+  {
+   "id": "VP-V-041",
+   "source_id": "finra5150",
+   "source_title": "FINRA. Rule 5150 Fairness Opinions (rulebook page)",
+   "section": "Rule 5150(a)(1)",
+   "page": null,
+   "text": "(1) if the member has acted as a financial advisor to any party to the transaction that is the subject of the fairness opinion, and, if applicable, that it will receive compensation that is contingent upon the successful completion of the transaction, for rendering the fairness opinion and/or serving as an advisor;",
+   "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/5150",
+   "access_date": "2026-11-11",
+   "cue": "re-opened 11 November 2026",
+   "source_text_sha256": "fcc345785d70dfa986c9d406e741045e5abfa70ef8bda1ba3540650506285295"
+  },
+  {
+   "id": "VP-V-050",
+   "source_id": "cfr1015",
+   "source_title": "17 CFR 229.1015 (Item 1015 of Regulation M-A): Reports, opinions, appraisals and negotiations (eCFR; scope: Rule 13e-3 transactions and the cross-referenced proxy items)",
+   "section": "Item 1015(a)",
+   "page": null,
+   "text": "(a) Report, opinion or appraisal. State whether or not the subject company or affiliate has received any report, opinion (other than an opinion of counsel) or appraisal from an outside party that is materially related to the Rule 13e-3 transaction, including, but not limited to: Any report, opinion or appraisal relating to the consideration or the fairness of the consideration",
+   "url": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-17?part=229&section=229.1015",
+   "access_date": "2026-11-11",
+   "cue": "re-opened 11 November 2026",
+   "source_text_sha256": "1ade44b6deb1931b41fe9ad403bd0184d4ccb732a0531421b18a3aafa40c0dfc"
+  },
+  {
+   "id": "VP-V-051",
+   "source_id": "cfr1015",
+   "source_title": "17 CFR 229.1015 (Item 1015 of Regulation M-A): Reports, opinions, appraisals and negotiations (eCFR; scope: Rule 13e-3 transactions and the cross-referenced proxy items)",
+   "section": "Item 1015(b)(6)",
+   "page": null,
+   "text": "(6) Furnish a summary concerning the negotiation, report, opinion or appraisal. The summary must include, but need not be limited to, the procedures followed; the findings and recommendations; the bases for and methods of arriving at such findings and recommendations; instructions received from the subject company or affiliate; and any limitation imposed by the subject company or affiliate on the scope of the investigation.",
+   "url": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-17?part=229&section=229.1015",
+   "access_date": "2026-11-11",
+   "cue": "re-opened 11 November 2026",
+   "source_text_sha256": "6874c8c4c325bf5557d41ade0c91d5c972ea0578c430c87998f8b2ce4228ac99"
+  }
+ ]
+}

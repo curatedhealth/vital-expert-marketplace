@@ -1,0 +1,23 @@
+{
+ "scale": {
+  "min": null,
+  "max": null,
+  "set_by": ""
+ },
+ "weights": {},
+ "weights_set_by": "",
+ "bars": {},
+ "bars_set_by": "",
+ "index_bar": null,
+ "index_bar_set_by": null,
+ "owners": {},
+ "scores_locked_before_discussion": false,
+ "scores": [
+  {
+   "dimension": "",
+   "scorer_name": "",
+   "score": null,
+   "evidence_class": "M|V|O|H|none"
+  }
+ ]
+}

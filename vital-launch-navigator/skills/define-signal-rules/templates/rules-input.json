@@ -1,0 +1,1 @@
+{"safety_feeds": [], "rules": [{"rule_id": "", "feed": "", "kind": "series", "detector": "", "params": {}, "limits": {"center": null, "sigma": null, "set_by": ""}, "severity": "", "route": "commercial", "owner": "", "response": "", "arc": "", "assumption_link": ""}], "series": {}, "baseline": {}}

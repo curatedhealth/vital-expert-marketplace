@@ -1,0 +1,19 @@
+# Method standards: sequence-launch-countries
+
+Evidence class: V = asserted by a document; H = design proposal; S = secondary summary or vendor source. Passage ids point to references/verbatim-passages.json. Anything stated as a rule below without a registered passage is [CHECK].
+
+| ID | Standard | Class | Passage | Status |
+|---|---|---|---|---|
+| SC-1 | Many countries set prices by referencing the average, or some other metric, of other countries; the cascade is modeled across a basket before a sequence is chosen. | S (conference abstract) | VP-E-001, VP-L-001 | PARTIAL abstract only; the model itself was not seen |
+| SC-2 | In one ten-year model, launching first in free-pricing countries and later in countries that reference a minimum or 90% of the lowest 3 prices preserved price better. | S (conference abstract) | VP-E-002, VP-E-003 | PARTIAL abstract only; shown as a prompt, no must or should is drawn from it |
+| SC-3 | Referencing rules are of three types in the script: minimum, average, and a factor applied to the lowest three. The reading of the lowest-three rule as a factor times the mean of the lowest three is the design package's, not the abstract's. | H (design package 05 C3) | VP-E-003 | [CHECK] the abstract names "90% of the lowest 3 prices" without defining the calculation |
+| SC-4 | Identical list prices can still erode through referencing (up to 12 percent in some markets in that model). | S (conference abstract) | VP-E-004 | PARTIAL abstract only |
+| SC-5 | Simulating the cascade matters for sequence choice, and some erosion should not take priority over patient access. | S (conference abstract) | VP-E-005 | PARTIAL abstract only. CORRECTED wording: the abstract says erosion "is unavoidable and should not be prioritised over patient access"; the package paraphrase is aligned to it |
+| SC-6 | Access time is compared with a benchmark the team enters; one published median is 532 days (56 days in Germany to 1,201 days in Romania). | S (industry association press page) | VP-E-006 | VERIFIED read in the original page; an association's indicator, shown as an example |
+| SC-7 | A most-favored-nation layer is added per market; the choice between a U.S.-focused path and full global launch is made per asset; partial ex-U.S. launches are a losing strategy in many cases; ex-U.S. delay beyond about two to three years risks missing peak. | S (vendor white paper) | VP-E-007, VP-E-008, VP-E-009 | VERIFIED read in the original PDF; vendor source, prompts only. CORRECTED wording: the package said "weak middle path"; the white paper says "a losing strategy in many cases" |
+| SC-8 | Reference pricing explains about half of launch delays in lower-income European countries, about one year per drug and country. | S (university news summary; AEA abstract) | VP-E-010, VP-E-011 | PARTIAL summary page and abstract only; the paper's text was not reachable (HTTP 403 on both repository copies) |
+| SC-9 | The effect of the EU joint clinical assessment on launch order is anticipated, not measured. | S (conference abstract) | VP-E-012 | PARTIAL abstract only |
+| SC-10 | Decisions are not made market by market; the hardest HTA body is not approached first without cross-reference evidence; decisions are confirmed by the Market Access lead and the portfolio lead decides. | V (LEX statements; owner rulings Q-03, Q-09) | VP-L-001, VP-L-003 | UNVERIFIED LEX class V and owner rulings, no external source |
+
+Gate verdict words (owner ruling Q-01): Pass, Conditional, Hold, Escalate. Other decisions use Proceed, Investigate first, Handle it internally.
+Not used: the two conflicting estimates of the size of the most-favored-nation effect in the package (one vendor, one data provider). The data-provider source was not opened and the vendor figures were not registered; they are [CHECK] and are not combined.

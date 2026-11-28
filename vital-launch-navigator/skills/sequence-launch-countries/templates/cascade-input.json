@@ -1,0 +1,7 @@
+{"asset": "", "portfolio_lead": "", "market_access_lead": "", "currency": "",
+ "markets": {"<market id>": {"net_price": null, "price_set_by": "", "caps_at_reference": true,
+                             "rule": null,
+                             "rule_example": {"type": "minimum | average | lowest_three", "factor": "lowest_three only, 0 to 1", "basket": ["<other market id>"], "source": ""},
+                             "time_to_access_days": null, "mfn_exposure": "yes | no | unknown"}},
+ "benchmark": {"median_days": null, "source": ""},
+ "sequences": [{"name": "", "order": [["<market id>"]]}]}

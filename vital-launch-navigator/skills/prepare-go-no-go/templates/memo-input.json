@@ -1,0 +1,11 @@
+{
+  "decision_question": "[the decider's question]",
+  "decider": "[name]",
+  "markets": [{"market": "[market]", "options": ["go", "hold", "withdraw"]}],
+  "hard_stops": [
+    {"id": "H1", "text": "[written by the team before the evidence]", "set_by": "[name]",
+     "state": "unknown", "state_evidence": [], "state_checked_by": ""}
+  ],
+  "plan_b": {"text": "[named by the team]", "named_by": "[name]"},
+  "pointers": {"pre_mortem": "[pointer or empty]", "red_team": "[pointer or empty]"}
+}

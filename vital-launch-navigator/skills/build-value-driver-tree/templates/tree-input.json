@@ -1,0 +1,24 @@
+{
+  "value_target": {
+    "name": "",
+    "unit": ""
+  },
+  "strategy_lead": "",
+  "finance_owner": "",
+  "leaves": [
+    {
+      "id": "",
+      "dimension": "",
+      "lever": "",
+      "name": "",
+      "owner": "",
+      "baseline": null,
+      "target": null,
+      "unit_impact": null,
+      "low": null,
+      "high": null,
+      "source": "",
+      "evidence_class": ""
+    }
+  ]
+}
